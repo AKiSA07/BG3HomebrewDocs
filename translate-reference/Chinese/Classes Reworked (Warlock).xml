@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">WARLOCK</content>
+<content contentuid="he13e2e47g0014g44cdgbf7cg9e295d712db3" version="3">你获得&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;，这些法术位在进行&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;后恢复，并允许你以可能的最高环阶施放法术。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf56sd8552e5" version="5">誓约联结</content>
+<content contentuid="9b7b811b9c3043e189f945540bawes4d8e568" version="1">契约能将一名邪术师的灵魂与某个生物、物体或概念紧密绑定。你将灵魂献给了谁或什么？</content>
+<content contentuid="hcbb02b5238r79we8fu384983487f48f48d01" version="6">至高妖精</content>
+<content contentuid="hcbb02b5238r79we8fu384983487f48f48d0a" version="1">向一位古老的精类灵体宣誓效忠，融入其瑰丽而可怖的非凡领域。</content>
+<content contentuid="hcbb02b5238r79we8fu384983487f48f48d02" version="6">邪魔</content>
+<content contentuid="hcbb02b5238r79we8fu384983487f48f48d0b" version="1">将你的灵魂献给地狱，换取其致命而邪恶的奥术武库。</content>
+<content contentuid="hcbb02b5238r79we8fu384983487f48f48d03" version="6">远古邪物</content>
+<content contentuid="hcbb02b5238r79we8fu384983487f48f48d0c" version="1">将你的灵魂献给某种不可名状之物——一个古老到无法言喻、掌控熵与支配的实体。</content>
+<content contentuid="hcbb02b5238r79we8fu384983487f48f48d04" version="6">暗影</content>
+<content contentuid="hcbb02b5238r79we8fu384983487f48f48d0d" version="1">将你的灵魂献给堕影冥界——一股寄宿于有知觉的黑暗中的力量。</content>
+<content contentuid="hb0fbe645ge1dbg4106g99bege9cf3922358a" version="3">召唤一道噼啪作响的能量束。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74699dld8" version="6">玄秘知识</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af59666q32d" version="1">你知晓宇宙中难以言喻的恐怖，因此能够引导其一丝影响力。你获得&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c7ss600001" version="5">锯刃血祭祈唤</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5dd20000a" version="1">向一个异界邪魔献祭你总生命值的10%，以恢复一个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;当你遵循刃之魔契时，你的装备武器将被&lt;LSTag Type="Status" Tooltip="HELLFIRE"&gt;地狱火&lt;/LSTag&gt;缠绕，持续三回合。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c7ss600002" version="5">缚约血祭祈唤</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5dd20000b" version="1">向一个异界邪魔献祭你总生命值的10%，以恢复一个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;当你遵循链之魔契时，你恢复1点&lt;LSTag Type="ActionResource" Tooltip="ChainedBonds"&gt;缚约之链&lt;/LSTag&gt;充能。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c7ss600003" version="5">幽影血祭祈唤</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5dd20000c" version="1">向一个异界邪魔献祭你总生命值的10%，以恢复一个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;当你遵循半影魔契时，你当前的&lt;LSTag Type="Status" Tooltip="PENUMBRA_LIGHT"&gt;半影之光&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="PENUMBRA_DARK"&gt;半影之暗&lt;/LSTag&gt;状态延长一回合，同时引爆附近的&lt;LSTag Type="Status" Tooltip="ELDRITCH_BOMB"&gt;魔能炸弹&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c7ss600004" version="5">典籍血祭祈唤</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5dd20000d" version="1">向异界邪魔献祭你10%总生命值，以恢复一个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;若你遵循书之魔契，可免费施放一次&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c7ss600005" version="5">原初血祭祈唤</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5dd20000e" version="1">向奥秘邪魔献祭你10%总&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;，以恢复一个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;若你遵循原初契约，将立即转变为&lt;LSTag Type="Status" Tooltip="DEMONIC_VISAGE"&gt;恶魔之相&lt;/LSTag&gt;。</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5dd222254" version="1">&lt;LSTag Type="Image" Info="SoftWarning"/&gt;以这种方式交易生命将使你的最大生命值降低，直至你进行下一次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;或死亡为止。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c7ss65d6f6" version="5">血祭祈唤</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5dd222d64" version="1">受影响生物每有一层血祭祈唤，其最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;降低10%。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;当层数达到十层时，该生物将立即死亡。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c7ss600006" version="5">断离血契祈唤</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5dd20000f" version="1">向魔能异怪献祭你最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;的10%，以恢复一个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;遵循断离契约时，你跨越生死之界，并&lt;LSTag Type="Status" Tooltip="SEVERED"&gt;断离&lt;/LSTag&gt;自身。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c746993kd8" version="5">玄奥秘法</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596601lss" version="1">在任何战斗遭遇开始时，恢复一个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb76a6655d2f5" version="5">魔能强化</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af59sdfsd88" version="1">当你使用&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;造成伤害时，额外造成+1d12伤害。</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af59sd6a212" version="1">当你使用&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;造成伤害时，额外造成+1d12伤害。此效果可随时切换开启或关闭。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c746993kd9" version="5">深化奥秘</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596601lst" version="1">在任何战斗遭遇开始时，恢复两个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb75a66d852ff" version="5">精通魔能强化</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0affsdfs99fe" version="1">当你使用&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;造成伤害时，额外造成+2d12伤害。</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0affsdfdd2f5" version="1">当你使用&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;造成伤害时，额外造成+2d12伤害。此效果可随时切换开启或关闭。</content>
+<content contentuid="h0da46890gdf01g4aafg8838g448555deb977" version="3">魔能惯性</content>
+<content contentuid="h02b7f6d6gab29g416dgbb6bge805faa146ca" version="3">受影响的生物在对抗施加此状态的邪术师所造成的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。每回合，该生物将进行一次基于魅力的豁免检定，以尝试移除该状态。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">PACT OF THE BLADE</content>
+<content contentuid="h7fd64569g90e0g4b80g8709g57bc86f29fdf" version="1">刃之魔契</content>
+<content contentuid="hea96e5bfg6fabg48e3g81b0gc950ae10556f" version="1">刃之魔契</content>
+<content contentuid="hdaab7880g17afg4e6bg92a2gefb96ec722ca" version="1">你的誓约以纯粹的力量形式显现，化作一件与你自身紧密绑定的专属武器。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a913" version="5">刃之魔契</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jjm" version="1">获得&lt;LSTag Type="Spell" Tooltip="Shout_PactOfTheBlade_Bind"&gt;绑定&lt;/LSTag&gt;所装备武器的能力。当你使用该武器击杀其他生物或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，武器将被地狱火缠绕。</content>
+<content contentuid="h3b3b7fcbg4167g4f90gb900g842334ea59c8" version="2">魔契武器</content>
+<content contentuid="h65110eecgba48g4172g8b63g84426af8b77c" version="4">你的近战或远程武器变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用你的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法能力&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;当你用魔契武器击杀一个生物或造成一次&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，该武器将被火焰缠绕，持续三回合。</content>
+<content contentuid="h3b3b7fcbg4167g4f90gb900g84233afsdf2d" version="2">魔契武器 (近战)</content>
+<content contentuid="h65110eecgba48g4172g8b63g84426asdfa68" version="4">你的近战武器变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用你的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法能力&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;当你用魔契武器击杀一个生物或造成一次&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，该武器将被火焰缠绕，持续三回合。</content>
+<content contentuid="h3b3b7fcbg4167g4f90gb900g842334s33s55" version="2">魔契武器 (远程)</content>
+<content contentuid="h65110eecgba48g4172g8b63g84426s3s5881" version="4">你的远程武器变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用你的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法能力&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;当你用魔契武器击杀一个生物或造成一次&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，该武器将被火焰缠绕，持续三回合。</content>
+<content contentuid="h7ac40bcag9679g46f0gb54fg093c562a9b66" version="2">魔契武器</content>
+<content contentuid="hb5821feag2ff1g4781gbae9g883a69741d6a" version="10">受影响的武器已变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用其拥有者的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法能力&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;当你击杀一个生物或造成一次&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，此武器将被火焰缠绕，持续三回合。</content>
+<content contentuid="h7ac40bcag9679g46f0gb54fg093c5629a784" version="3">地狱火</content>
+<content contentuid="hb5821feag2ff1g4781gbae9g883a6976a454" version="2">受影响生物的武器被火焰缠绕，现在会造成额外伤害。</content>
+<content contentuid="hecba1ef0g88beg401bg869dg6de6ba5eba40" version="1">黑暗之子的祝福</content>
+<content contentuid="hf690b23dg039ag4befg90a1g18e279b05184" version="2">每回合一次，当你造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，你的宗主将赐予你等同于你的&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;加上你角色等级的&lt;LSTag Tooltip="TemporaryHitPoints"&gt;临时生命值&lt;/LSTag&gt;，然后移除一层&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation"&gt;血祭祈唤&lt;/LSTag&gt;。</content>
+<content contentuid="h2d527f55g3322g4492g9b6eg692418bac609" version="2">地狱之刃共鸣</content>
+<content contentuid="ha736d140g3d03g4279g8386g07f2a1cd07ad" version="2">对敌人或物体造成伤害时，你无视所有形式的火焰&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你的武器附有&lt;LSTag Type="Status" Tooltip="HELLFIRE"&gt;地狱火&lt;/LSTag&gt;时，使用主手武器造成伤害会使你周围[1]范围内的所有目标受到等同于你邪术师等级的火焰伤害。</content>
+<content contentuid="h0527734cgb2d7g4989ga2dfg7797774aa33e" version="2">魔能焚世</content>
+<content contentuid="h41857a35g9f0fg44f6gadaagc1a4b73a7ab1" version="3">每三回合，你将爆发一次魔能焚世，对[2]范围内的所有敌人造成[1]。当你造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，爆发所需时间减少一回合。</content>
+<content contentuid="h0527734cgb2d7g4989ga2dfg779777465452" version="2">魔能焚世</content>
+<content contentuid="h41857a35g9f0fg44f6gadaagc1a4b7dfd885" version="3">当此状态结束时，受影响的生物将爆发一次魔能焚世，对[2]范围内的所有敌人造成[1]。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">PACT OF THE CHAIN</content>
+<content contentuid="h77ad8d20g255bg475egbfcfgf3a5ea0dc4d0" version="1">你被某种不可知而凶暴的存在所束缚，如今你的力量体现在召唤并操控来自地狱的仆从——从魔精到亡灵巨龙，皆听你号令。</content>
+<content contentuid="hffaccf0ag0569g4b24gb7bfg483838d99a85" version="1">邪术师魔宠</content>
+<content contentuid="hffaccf0ag0569g4b24gb7bfg483838da6a88" version="1">邪术师魔宠标签，用于邪术师系统重制</content>
+<content contentuid="791a0319eeed4e25949847ad3a0d5s65d4fs5" version="4">缚约之链</content>
+<content contentuid="791a0319eeed4e25949847ad3a0d9s8df879s" version="4">用于召唤&lt;LSTag Type="Spell" Tooltip="Target_PactOfTheChain_Container"&gt;缚约魔宠&lt;/LSTag&gt;。使用&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation"&gt;血祭祈唤&lt;/LSTag&gt;将恢复一次使用次数。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd16a95211" version="4">链主赋能</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1aaa69a5" version="4">受影响的生物正从其召唤者邪术师提供的一个或多个被动能力中获益。</content>
+<content contentuid="66706bd4b60a4ca88b703f3a2sdf1s2fd1545" version="4">缚约宿命</content>
+<content contentuid="66706bd4b60a4ca88b703as8d79f4s5d54854" version="4">当前战斗结束时，受影响的生物将死亡。</content>
+<content contentuid="h0caa271dg838fg43cfgbb0bg029e8f6a9522" version="1">链主赋能</content>
+<content contentuid="hf2d30149g1349g4008g9807g5325699a99ef" version="1">一种契约将你和你的&lt;LSTag Type="Spell" Tooltip="Target_PactOfTheChain_Container"&gt;缚约魔宠&lt;/LSTag&gt;紧密联系，使你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;不会伤害到他们。他们的属性会随着你的邪术师等级提升而增强。它们消失时，恢复[1]点&lt;LSTag Type="ActionResource" Tooltip="ChainedBonds"&gt;缚约之链&lt;/LSTag&gt;充能。&lt;br&gt;&lt;br&gt;此外，你的缚约魔宠将根据你升级时获得的被动能力，获得各种不同的被动效果。</content>
+<content contentuid="h226b878egbd1cg4ce3g8390g1dfe09e916bc" version="1">链之魔契</content>
+<content contentuid="h452aaefagda0eg4269gb4bbg773479ca789f" version="1">链之魔契</content>
+<content contentuid="h90e380a7g9f24g4ee6gb1a1g34eac5619afa" version="1">链之魔契</content>
+<content contentuid="hb0fbe645ge1dbg4106g99bege9idkss97621" version="3">缚约魔宠</content>
+<content contentuid="hd5d7ec65g330cg4e29g9de6g8bdd40911245" version="1">召唤缚约魔宠</content>
+<content contentuid="h1dafa968g4a9eg4b70g824cg440060e66d54" version="2">召唤一个被束缚于你意志之下的灵体魔宠。你的魔宠会随着你链之魔契的等级提升而变得更加强大。</content>
+<content contentuid="hd5d7ec65g330cg4e29g9de6g8bdd409318c2" version="1">次等缚约魔宠：小魔鬼</content>
+<content contentuid="h1dafa968g4a9eg4b70g824cg440060efb16f" version="2">召唤一个以小魔鬼形态出现的灵体魔宠。</content>
+<content contentuid="hb5ba3466g5481g4063g9d80gd705e7009323" version="1">次等缚约魔宠：夸塞魔</content>
+<content contentuid="h010ce391gad3dg4d82g89e3g30d9938fcac6" version="3">召唤一个以夸塞魔形态出现的灵体魔宠。</content>
+<content contentuid="h2a5824beg994bg4bdcg9519gad472f453a0a" version="3">召唤顽皮夸塞魔</content>
+<content contentuid="h010ce391gad3dg4d82g89e3g30d9dd5f6d8f" version="3">召唤一个顽皮且口无遮拦的夸塞魔形态灵体魔宠。</content>
+<content contentuid="hb5ba3466g5481g4063g9d80gd705e7022d58" version="1">次等缚约魔宠：地狱野猪</content>
+<content contentuid="h010ce391gad3dg4d82g89e3g30d9938ffd87" version="3">召唤一个以地狱野猪形态出现的灵体魔宠。</content>
+<content contentuid="hb5ba3466g5481g4063g9d80gd73s6d5f9s78" version="1">中等缚约魔宠：坎比翁</content>
+<content contentuid="h010ce391gad3dg4d82g89e3g302389d8fsdf" version="3">召唤一个以坎比翁形态出现的灵体魔宠。</content>
+<content contentuid="hb5ba3466g5481g4063g9d80gd73s6d4f5d84" version="1">中等缚约魔宠：火矮人</content>
+<content contentuid="h010ce391gad3dg4d82g89e3g30kkdif9d98e" version="3">召唤一个以火矮人形态出现的灵体魔宠。</content>
+<content contentuid="hb5ba3466g5481g4063g9d80gd7ff6s9d8f55" version="1">中等缚约魔宠：魅魔</content>
+<content contentuid="h010ce391gad3dg4d82g89e3g30332d8f4599" version="3">召唤一个以魅魔形态出现的灵体魔宠。</content>
+<content contentuid="hb5ba3466g5481g4063g9d80gd73s6d522588" version="1">高等缚约魔宠：血甲魔</content>
+<content contentuid="h010ce391gad3dg4d82g89e3g302389d6s999" version="3">召唤一个以血甲魔形态出现的灵体魔宠。&lt;br&gt;&lt;br&gt;维持这种生物存在的力量消耗极其巨大，因此该生物只能持续到战斗结束。</content>
+<content contentuid="h010ce391gad3dg4d82g89e3g302389d6s789" version="3">血甲魔</content>
+<content contentuid="hb5ba3466g5481g4063g9d80gd73s6d4ff884" version="1">高等缚约魔宠：观察者眼魔</content>
+<content contentuid="h010ce391gad3dg4d82g89e3g30kkdifsfsd3" version="3">召唤一个以观察者眼魔形态出现的灵体魔宠。&lt;br&gt;&lt;br&gt;维持这种生物存在的力量消耗极其巨大，因此该生物只能持续到战斗结束。</content>
+<content contentuid="he3c73709gd2a7g4d10g891bg171sd56f5s4d" version="1">催眠射线</content>
+<content contentuid="h71c35c37g9a71g432fgbe3cg2asdf954s654" version="2">发射一道眼部射线，使目标陷入&lt;LSTag Type="Status" Tooltip="SLEEP"&gt;睡眠&lt;/LSTag&gt;状态。</content>
+<content contentuid="hb5ba3466g5481g4063g9d80gd7ff6s93t366" version="1">高等缚约魔宠：亡灵雏龙</content>
+<content contentuid="h010ce391gad3dg4d82g89e3g30332d80s9ff" version="3">召唤一个以亡灵雏龙形态出现的灵体魔宠。&lt;br&gt;&lt;br&gt;维持这种生物存在的力量消耗极其巨大，因此该生物只能持续到战斗结束。</content>
+<content contentuid="h24144025ge24dg4b06g97dagc738147a3eb0" version="2">骇人威仪</content>
+<content contentuid="h712faea8g25bfg4a09gb5adg887012616ea6" version="2">使附近的敌人陷入&lt;LSTag Type="Status" Tooltip="FEARED"&gt;恐慌&lt;/LSTag&gt;状态。</content>
+<content contentuid="h27a32ad9gba6ag4889g91ebga0357c5a3531" version="1">囤积能量</content>
+<content contentuid="h1ae6286dg90d4g40f0g820bg3b299d6e83a8" version="2">受影响的生物正在空中聚集能量，且对所有伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="h151ce1c6gcd31g484cgb6b5geb1643f23154" version="2">龙之怒火</content>
+<content contentuid="he69665e0g0282g4cffgbcbag2d4084a13a62" version="5">火花</content>
+<content contentuid="h111ae255g55f1g4a55gb958g517af226a545" version="4">投掷出一小团火花。</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0a1234567890" version="1">由于其邪术师所立契约的特性，此法术获得了魔法强化，无需消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;，但每场战斗仅能施放一次。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb700000000a1" version="5">契约魔法： 灼热射线</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb700000000b1" version="5">契约魔法： 哈达之臂</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb700000000a2" version="5">契约魔法： 黑暗术</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb700000000b2" version="5">契约魔法： 迷踪步</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb700000000a3" version="5">契约魔法： 火球术</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb700000000b3" version="5">契约魔法： 致伤术</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a910" version="5">链之魔契</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jjj" version="1">获得召唤&lt;LSTag Type="Spell" Tooltip="Target_PactOfTheChain_Container"&gt;缚约魔宠&lt;/LSTag&gt;的能力，这些由你的魔能之力强化并受你意志束缚的魔族与异怪会随着你一同成长。随着你的力量日益强大，你将能束缚更为恐怖的生物为你效力。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb70000000001" version="5">邪魔成长 I</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0a000000000a" version="1">随着你所立契约的加深，你的灵体魔宠也愈发强大。你的&lt;LSTag Type="Spell" Tooltip="Target_PactOfTheChain_Container"&gt;缚约魔宠&lt;/LSTag&gt;学会了新的能力。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb70000000002" version="5">破碎之链</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0a000000000b" version="1">你的&lt;LSTag Type="Spell" Tooltip="Target_PactOfTheChain_Container"&gt;缚约魔宠&lt;/LSTag&gt;在使用&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;攻击时，额外投掷一个伤害骰。此外，他们获得了&lt;LSTag Type="Passive" Tooltip="ExtraAttack"&gt;额外攻击&lt;/LSTag&gt;被动能力。每次造成伤害时，你的缚约魔宠现在都会施加一层&lt;LSTag Type="Status" Tooltip="ELDRITCH_STRIKE"&gt;魔能惯性&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb700000000c2" version="5">召唤惯性</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0a00000000cc" version="1">当你造成伤害时，会施加一层&lt;LSTag Type="Status" Tooltip="ELDRITCH_STRIKE"&gt;魔能惯性&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb70000000003" version="5">邪魔成长 II</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0a000000000c" version="1">你所立契约的力量变得更为强大，释放出更强大的魔能。你的&lt;LSTag Type="Spell" Tooltip="Target_PactOfTheChain_Container"&gt;缚约魔宠&lt;/LSTag&gt;获得了更多的能力。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb70000000004" version="5">邪魔狂怒</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0a000000000d" version="1">你的&lt;LSTag Type="Spell" Tooltip="Target_PactOfTheChain_Container"&gt;缚约魔宠&lt;/LSTag&gt;在使用&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;攻击时，额外投掷两个伤害骰。此外，他们获得了&lt;LSTag Type="Passive" Tooltip="ExtraAttack_2"&gt;额外攻击：武艺激涌&lt;/LSTag&gt;被动能力。每次造成伤害时，你的召唤物现在会同时施加一层&lt;LSTag Type="Status" Tooltip="ELDRITCH_STRIKE"&gt;魔能惯性&lt;/LSTag&gt;和一层&lt;LSTag Type="Status" Tooltip="CURSEOFHELLFIRE"&gt;地狱火诅咒&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb700000000d4" version="5">召唤地狱火</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0a00000000dd" version="1">当你造成伤害时，会为目标施加一层&lt;LSTag Type="Status" Tooltip="CURSEOFHELLFIRE"&gt;地狱火诅咒&lt;/LSTag&gt;。随后，你和召唤你的邪术师对该目标进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb70000000005" version="5">邪魔成长 III</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0a000000000e" version="1">将你与契约紧密相连的血液已变得无比坚定。你的&lt;LSTag Type="Spell" Tooltip="Target_PactOfTheChain_Container"&gt;缚约魔宠&lt;/LSTag&gt;已达到其潜力的巅峰。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">原初魔契</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r9000000" version="1">原初魔契</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u300000" version="1">你已将灵魂与某种古老而奥秘的存在缔结契约，以换取晦暗莫测的力量。在你意识的角落，你能感受到它的抓挠与哀求，渴望被释放。于是，你踏上了喂养它的旅程……</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r9000001" version="1">原初魔契</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u30000a" version="3">战斗中每回合，你有33%的几率进入持续一回合的&lt;LSTag Type="Status" Tooltip="DEMONIC_VISAGE"&gt;恶魔之相&lt;/LSTag&gt;状态。</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r90000z1" version="1">恶魔之相</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u3000za" version="3">受影响生物正从未知原初之地引导恶魔能量。其&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;与伤害掷骰均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，且施法时无需消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。但每次施法都会累积一层&lt;LSTag Type="Status" Tooltip="HEMATICINVOCATION"&gt;血祭祈唤&lt;/LSTag&gt;。</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r9000002" version="1">魔鬼代言</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u30000b" version="3">获得从周围[1]范围内类人生物尸体汲取生命精华的能力，立即移除一层&lt;LSTag Type="Status" Tooltip="HEMATICINVOCATION"&gt;血祭祈唤&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;处于&lt;LSTag Type="Status" Tooltip="DEMONIC_VISAGE"&gt;恶魔之相&lt;/LSTag&gt;时无法使用。</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r90000z2" version="1">魔鬼代言</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u3000zb" version="3">从周围[1]范围内的尸体中汲取生命精华，立即移除一层&lt;LSTag Type="Status" Tooltip="HEMATICINVOCATION"&gt;血祭祈唤&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;处于&lt;LSTag Type="Status" Tooltip="DEMONIC_VISAGE"&gt;恶魔之相&lt;/LSTag&gt;时无法使用。</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r9000003" version="1">亵渎蜕变</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u30000c" version="3">当你没有&lt;LSTag Type="Status" Tooltip="HEMATICINVOCATION"&gt;血祭祈唤&lt;/LSTag&gt;层数时，对尸体施展&lt;LSTag Type="Spell" Tooltip="Target_AdvocatusDiaboli"&gt;魔鬼代言&lt;/LSTag&gt;可获得一个&lt;LSTag Type="ActionResource" Tooltip="CollectedSoul"&gt;收集的灵魂&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;收集的灵魂可在施展&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation_Primordial"&gt;原初血祭祈唤&lt;/LSTag&gt;或处于&lt;LSTag Type="Status" Tooltip="DEMONIC_VISAGE"&gt;恶魔之相&lt;/LSTag&gt;时，替代你的生命值消耗。此功能可随时切换启用或禁用。&lt;br&gt;&lt;br&gt;你最多可同时携带七个收集的灵魂。战斗结束后，所有收集的灵魂将消失。</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r90000z3" version="1">收集的灵魂</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u3000zc" version="3">沿途从尸体中收集的灵魂。可在施展&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation_Primordial"&gt;原初血祭祈唤&lt;/LSTag&gt;时替代生命值消耗……或许还能用于更加险恶的目的。&lt;br&gt;&lt;br&gt;你最多可同时携带七个收集的灵魂。战斗结束后，所有收集的灵魂将消失。</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r9000004" version="1">血契升华</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u30000d" version="3">你的&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation_Primordial"&gt;原初血祭祈唤&lt;/LSTag&gt;现在会对你周围[1]范围内的敌人造成[2]。以此方式击杀生物将立即移除一层&lt;LSTag Type="Status" Tooltip="HEMATICINVOCATION"&gt;血祭祈唤&lt;/LSTag&gt;，并获得一个&lt;LSTag Type="ActionResource" Tooltip="CollectedSoul"&gt;收集的灵魂&lt;/LSTag&gt;以供后续使用。</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r9000005" version="1">代行屠戮</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u30000e" version="3">在&lt;LSTag Type="Status" Tooltip="DEMONIC_VISAGE"&gt;恶魔之相&lt;/LSTag&gt;状态下，若使用&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation_Primordial"&gt;原初血祭祈唤&lt;/LSTag&gt;击杀另一生物，则恶魔之相持续时间延长至三回合，并获得&lt;LSTag Type="Status" Tooltip="SURROGATE_SLAUGHTER"&gt;代行屠戮&lt;/LSTag&gt;效果。</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r90000z5" version="1">代行屠戮</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u3000ze" version="3">受影响的生物造成的所有伤害额外增加[1]。此外，其体型与肌肉大幅增强，全面提升身体能力，并使其所有&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;以及徒手攻击额外造成[2]。</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r9000006" version="1">恶魔神化</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u30000f" version="3">当同时处于&lt;LSTag Type="Status" Tooltip="DEMONIC_VISAGE"&gt;恶魔之相&lt;/LSTag&gt;与&lt;LSTag Type="Status" Tooltip="SURROGATE_SLAUGHTER"&gt;代行屠戮&lt;/LSTag&gt;状态时，你可以消耗全部七个&lt;LSTag Type="ActionResource" Tooltip="CollectedSoul"&gt;收集的灵魂&lt;/LSTag&gt;，化身为原初恶魔。</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r90000z6" version="1">恶魔神化</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u3000zf" version="3">当同时处于&lt;LSTag Type="Status" Tooltip="DEMONIC_VISAGE"&gt;恶魔之相&lt;/LSTag&gt;与&lt;LSTag Type="Status" Tooltip="SURROGATE_SLAUGHTER"&gt;代行屠戮&lt;/LSTag&gt;状态时，消耗全部七个&lt;LSTag Type="ActionResource" Tooltip="CollectedSoul"&gt;收集的灵魂&lt;/LSTag&gt;，化身为原初恶魔。</content>
+<content contentuid="h7fd64569g909283ur9seud9fs8u3r9000zz6" version="1">恶魔神化</content>
+<content contentuid="h7fd64569g90928320398r9se8fu09u300zzf" version="3">受影响的生物已献祭七个灵魂，化身为原初恶魔，额外造成[1]。</content>
+<content contentuid="h8df49fb1g13acg4b8asdfwe968f4s6ezzzz1" version="1">恶魔跃迁</content>
+<content contentuid="h6bdfd618g15b3g40w843r98fe7983urzzzza" version="3">传送至你能看见的一个未被占据的空间，并灼烧周围[1]范围内的所有目标。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">PACT OF PENUMBRA</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1adad49a" version="1">半影魔契</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g4854276893f2" version="1">你已向一位陷入疯狂的天界存在立下誓言，借取其混乱的力量。你被光与暗交织的半影概念本身所束缚，二者协同运作，形成一种对立的统一。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad00001" version="1">半影魔契</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g48542760000a" version="1">每回合战斗中，你都会在&lt;LSTag Type="Status" Tooltip="PENUMBRA_LIGHT"&gt;半影之光&lt;/LSTag&gt;和&lt;LSTag Type="Status" Tooltip="PENUMBRA_DARK"&gt;半影之暗&lt;/LSTag&gt;两种状态之间交替。每种状态都有其独特的好处，并且会随着你的等级提升而增强。施放血祭祈唤可将任一状态的持续时间延长一回合。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad06661" version="1">半影之暗</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g48542760666a" version="1">受影响的生物已将其周围环境的光线吞噬，其&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast_Penumbral_Container"&gt;半影魔能爆&lt;/LSTag&gt;造成黯蚀伤害。造成伤害时，额外造成[1]。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad09991" version="1">半影之光</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g48542760999a" version="1">受影响的生物在[1]半径范围内散发光芒，其&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast_Penumbral_Container"&gt;半影魔能爆&lt;/LSTag&gt;造成光耀伤害。当治疗其他生物时，目标额外恢复+1d4&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad000z1" version="1">半影魔能爆</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g4854276000za" version="1">召唤一道黯蚀或光耀能量的光束。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad00az1" version="1">黯蚀魔能爆</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g485427600aza" version="1">召唤一道黯蚀光束。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad00bz1" version="1">光耀魔能爆</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g485427600bza" version="1">召唤一道光耀能量光束。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1addark1" version="1">半影之暗</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g4854276darka" version="1">使你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast_Penumbral_Container"&gt;半影魔能爆&lt;/LSTag&gt;造成黯蚀伤害。造成伤害时，额外造成[1]。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1alight1" version="1">半影之光</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g485427lighta" version="1">在[1]半径范围内散发光芒，使你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast_Penumbral_Container"&gt;半影魔能爆&lt;/LSTag&gt;造成光耀伤害。当治疗其他生物时，目标额外恢复+1d4&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad00003" version="1">落日之破晓</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g48542760000c" version="1">在战斗中处于&lt;LSTag Type="Status" Tooltip="PENUMBRA_DARK"&gt;半影之暗&lt;/LSTag&gt;状态下时，用你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast_Penumbral_Container"&gt;半影魔能爆&lt;/LSTag&gt;攻击一具尸体，将创造一个幽影，持续至战斗结束。幽影的强度取决于你目标敌人的体型。&lt;br&gt;&lt;br&gt;此外，在战斗中处于&lt;LSTag Type="Status" Tooltip="PENUMBRA_LIGHT"&gt;半影之光&lt;/LSTag&gt;状态下时，你可以选择队友为目标进行治疗，而非造成伤害。任何增强你伤害效果的增益不会提升你恢复的生命值数量。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad00002" version="1">半影引导</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g48542760000b" version="1">你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast_Penumbral_Container"&gt;半影魔能爆&lt;/LSTag&gt;现在会额外跳跃到距离原目标[1]范围内的另一个生物身上。&lt;br&gt;&lt;br&gt;产生的弹道会根据你的初始目标不同而以不同方式跳跃。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad00005" version="1">半影协律</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g48542760000e" version="1">当你回合开始时处于&lt;LSTag Type="Status" Tooltip="PENUMBRA_DARK"&gt;半影之暗&lt;/LSTag&gt;状态下，你将进入&lt;LSTag Type="Status" Tooltip="INVISIBILITY"&gt;隐形&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;当你回合开始时处于&lt;LSTag Type="Status" Tooltip="PENUMBRA_LIGHT"&gt;半影之光&lt;/LSTag&gt;状态下，你获得一回合&lt;LSTag Type="Status" Tooltip="DISPEL_EVIL_AND_GOOD"&gt;反制善恶&lt;/LSTag&gt;状态。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad00004" version="1">碎裂之光</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g48542760000d" version="1">你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;现在最多可跳跃到两个额外目标，而非一个。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad00006" version="1">迈向黎明</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g48542760000f" version="1">你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast_Penumbral_Container"&gt;半影魔能爆&lt;/LSTag&gt;可将敌人转化为&lt;LSTag Type="Status" Tooltip="ELDRITCH_BOMB"&gt;魔能炸弹&lt;/LSTag&gt;。三回合后，被影响的敌人及其[1]范围内的所有敌人将受到[2]或[3]，具体数值取决于施加该状态时使用的半影魔能爆类型。魔能炸弹的效果会受到任何影响你魔能爆效果的增益影响，并且可以通过施放&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation_Penumbra"&gt;血祭祈唤&lt;/LSTag&gt;立即引爆。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad000z6" version="1">魔能炸弹</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g4854276000zf" version="1">受影响的生物及其[1]范围内的所有其他生物，在此状态结束时将受到[2]伤害。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad00xz6" version="1">魔能炸弹</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g485427600xzf" version="1">受影响的生物及其[1]范围内的所有其他生物，在此状态结束时将受到巨大伤害。</content>
+<content contentuid="hac0c681cg54a1g4a2egbeebgfa3a1ad00zz6" version="1">迈向黎明</content>
+<content contentuid="h1d4478b3g7acdg450fg82d4g485427600zzf" version="1">你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast_Penumbral_Container"&gt;半影魔能爆&lt;/LSTag&gt;将敌人转化为&lt;LSTag Type="Status" Tooltip="ELDRITCH_BOMB"&gt;魔能炸弹&lt;/LSTag&gt;。魔能炸弹可以通过施放&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation"&gt;血祭祈唤&lt;/LSTag&gt;立即引爆。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">PACT OF THE TOME</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e00000" version="1">断离契约</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1ezzzzz" version="1">你与帷幕彼端的力量订下契约。舍弃血肉与存在后，你行走在生与死的边界。</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e00001" version="1">化为幽影</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e0000a" version="1">造成伤害时，额外造成等同于你邪术师等级的寒冷伤害。此加值不适用于副手武器造成的伤害。</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e000z1" version="1">断离魔能爆</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e000za" version="1">召唤一道寒冷能量射线。使用此动作造成伤害后，目标获得一层&lt;LSTag Type="Status" Tooltip="MAG_FROST"&gt;覆霜&lt;/LSTag&gt;。</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e00zz1" version="1">断离</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e00zza" version="1">受影响生物正行走在生与死的边界。其无法被选为目标，无敌，并处于可穿透状态。此外，也可传送到[1]范围内的一处空间。</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e00002" version="1">幽魂诅咒</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e0000b" version="1">造成寒冷伤害会施加一层&lt;LSTag Type="Status" Tooltip="MAG_FROST"&gt;覆霜&lt;/LSTag&gt;。击杀覆霜状态的生物时，移除一层&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation"&gt;血祭祈唤&lt;/LSTag&gt;。</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e00003" version="1">断离决意</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e0000c" version="1">使用&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation_Severing"&gt;断离血契祈唤&lt;/LSTag&gt;后，恢复你的&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;。</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e00004" version="1">苦寒</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e0000d" version="1">造成寒冷伤害会施加一层&lt;LSTag Type="Status" Tooltip="FROSTBITE"&gt;寒冻&lt;/LSTag&gt;。</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e00005" version="1">幽魂重生</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e0000e" version="1">战斗中被击杀时，你改为以1点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;存活，并获得一层&lt;LSTag Type="Status" Tooltip="HEMATICINVOCATION"&gt;血契祈唤&lt;/LSTag&gt;。</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e000z5" version="1">幽魂重生</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e000ze" version="1">受影响生物若在战斗中被击杀，将以1点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;存活。复苏后，其获得一层&lt;LSTag Type="Status" Tooltip="HEMATICINVOCATION"&gt;血契祈唤&lt;/LSTag&gt;。</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e00006" version="1">绝对零度</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e0000f" version="1">使用&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation_Severing"&gt;断离血契祈唤&lt;/LSTag&gt;后，你下一次伤害将造成最大可能的伤害值。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">PASSIVES</content>
+<content contentuid="h751d5f52g977fg43a0g913bg536fdb5a87f7" version="2">狂乱而诡异的力量在你掌心盘旋，一次次轰向那冷漠的虚空，一发又一发，接连不断……</content>
+<content contentuid="h8c57592eg4e92g4ccdgb43fgaa16b26d6ac0" version="2">狂乱而诡异的力量在你掌心盘旋，一次次轰向那冷漠的虚空，一发又一发，接连不断……</content>
+<content contentuid="hf27dd66eg769fg465egbad7g7efebcd30e81" version="1">狂乱而诡异的力量在你掌心盘旋，一次次轰向那冷漠的虚空，一发又一发，接连不断……</content>
+<content contentuid="h0e551ff3ga6e6g41e5g8702g272bde8f58b0" version="1">书之魔契</content>
+<content contentuid="h1ddc9804g4d3eg450fgb46cg8c10926de1cd" version="1">书之魔契</content>
+<content contentuid="ha9cadfc2g5dbcg4e6bgb410gb25e02e77263" version="1">书之魔契</content>
+<content contentuid="hc5506949g2e54g47b0gb8b6g69dffdd1ac1e" version="3">若你的&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;为正，则将其加到你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;所造成的伤害中。此外，你现在可以使用&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;施放魔能爆。此能力可随时切换启用或关闭。</content>
+<content contentuid="ha9cadfc2g5dbcg4e6bgb410gb25e02e00005" version="1">魔能惯性</content>
+<content contentuid="hc5506949g2e54g47b0gb8b6g69dffdd0000e" version="3">当你使用&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;造成伤害时，为目标施加一层&lt;LSTag Type="Status" Tooltip="ELDRITCH_STRIKE"&gt;魔能惯性&lt;/LSTag&gt;。此外，以魔能爆击杀时，移除一层&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation"&gt;血祭祈唤&lt;/LSTag&gt;。</content>
+<content contentuid="ha9cadfc2g5dbcg4e6bgb410gb25e02e00002" version="1">魔能溢流</content>
+<content contentuid="hc5506949g2e54g47b0gb8b6g69dffdd0000b" version="3">将你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;分裂为两道独立的光束。每道光束造成1d12力场伤害。此效果可随时切换开启或关闭。</content>
+<content contentuid="ha9cadfc2g5dbcg4e6bgb410gb25e02e00001" version="1">奥秘精准</content>
+<content contentuid="hc5506949g2e54g47b0gb8b6g69dffdd0000a" version="3">当你施放&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;时，触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的最低投骰数值减少2点。</content>
+<content contentuid="ha9cadfc2g5dbcg4e6bgb410gb25e02e00004" version="1">魔能涌动</content>
+<content contentuid="hc5506949g2e54g47b0gb8b6g69dffdd0000d" version="3">将你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;分裂为三道独立的光束。每道光束造成1d12力场伤害。此效果可随时切换开启或关闭。</content>
+<content contentuid="ha9cadfc2g5dbcg4e6bgb410gb25e02e00003" version="1">深渊荒芜</content>
+<content contentuid="hc5506949g2e54g47b0gb8b6g69dffdd0000c" version="3">造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，额外投掷两个伤害骰。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">TOOLTIPS</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e00011" version="5">魔能赐福</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e0000k" version="1">在最深的秘密中缔结的契约孕育出混乱而古老的魔能。&lt;br&gt;当契约得到满足，便将赋予你全新的力量形式。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a953" version="5">契约之灾</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jjc" version="1">使用你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;造成伤害时，为目标施加持续三回合的&lt;LSTag Type="Status" Tooltip="BANE"&gt;灾祸术&lt;/LSTag&gt;。此效果可随时切换开启或关闭。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a954" version="5">束缚置换</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jjd" version="1">当你使用&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;对一个大型或更小体型的生物成功进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;后，立即与该生物交换位置。此效果可随时切换开启或关闭。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c7469356aa" version="5">束缚驱策</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5966asd66" version="1">每回合一次，当你造成击杀或打出&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，[1]范围内的所有敌人必须进行一次基于感知的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;，失败者将在其下一回合被&lt;LSTag Type="Status" Tooltip="COMPELLED_DUEL"&gt;强令对决&lt;/LSTag&gt;，强制与你决斗。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a955" version="5">元素束缚</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jje" version="1">施放法术后，你将在一回合内获得对所有伤害类型的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a6a9" version="5">元素束缚</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5966939f8" version="1">当你施放一个法术时，获得对所有伤害类型的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，持续至你的下个回合开始。</content>
+<content contentuid="h01df4ac5gf4d1g4ceegb638g85f1f4fa6822" version="5">元素束缚</content>
+<content contentuid="h00eb249bg343bg48bag9bb2g7cf8e5aaff48" version="1">受影响的生物在下一回合开始前对所有伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a956" version="5">地狱火诅咒</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jjf" version="1">当你的近战&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;成功时，为目标施加一层&lt;LSTag Type="Status" Tooltip="CURSEOFHELLFIRE"&gt;地狱火诅咒&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a852" version="5">地狱火诅咒</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af59661a654" version="1">受影响的生物每回合受到[1]。施加此状态者对该目标进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a957" version="5">黑暗反击</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jjg" version="1">当一名敌人对你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，你可以消耗一次免费的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;，在[1]范围内制造一片&lt;LSTag Type="Spell" Tooltip="Target_Darkness"&gt;黑暗&lt;/LSTag&gt;云雾。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696aoao" version="5">黑暗反击</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af59669392i" version="1">当一名敌人对你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，制造一片[1]大小的&lt;LSTag Type="Spell" Tooltip="Target_Darkness"&gt;黑暗&lt;/LSTag&gt;云雾。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a497" version="5">魔能耗弱</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5966939ff" version="1">使用你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;造成伤害时，回复等于你&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;的生命值。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c7469928ii" version="5">魔能长枪</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596699987" version="1">获得发射一种浓缩版&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;的能力——该攻击可穿透敌人，并消耗1个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;所有能强化你魔能爆的邪术师被动能力，同样适用于你的&lt;LSTag Type="Spell" Tooltip="Zone_EldritchLance"&gt;魔能长枪&lt;/LSTag&gt;。</content>
+<content contentuid="h5b41e534gf582g4d6bgb33cg06086s45d6f8" version="5">魔能长枪</content>
+<content contentuid="hb0fbe645ge1dbg4106g99bege9w9er7d5685" version="1">发射一种浓缩版&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;，可穿透敌人。&lt;br&gt;&lt;br&gt;所有能强化你魔能爆的被动能力，同样适用于你的魔能长枪。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c7469212aa" version="5">魔能击</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596666799" version="1">获得将你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;灌注至主手武器中的能力，消耗1个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;当你以魔能击命中目标时，诡术能量爆发，自动向[1]范围内的另一名敌人发射一道魔能爆。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74s56df2e" version="5">魔能击</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5689ed568" version="1">将你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;灌注至主手武器中并攻击目标。&lt;br&gt;&lt;br&gt;当你以魔能击命中目标时，诡术能量爆发，自动向[1]范围内的另一名敌人发射你的魔能爆。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a699" version="5">地狱反驳</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af59669333f" version="1">当一名敌人使用&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;对你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，你获得&lt;LSTag Type="Status" Tooltip="TRUE_STRIKE"&gt;克敌机先&lt;/LSTag&gt;效果，直至你下一次造成伤害为止。此外，你所召唤的生物无视所有类型的物理伤害&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c746969149" version="5">地狱反驳</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af59668d95f" version="1">当敌人使用&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;对你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，对自己施放&lt;LSTag Type="Spell" Tooltip="Target_TrueStrike"&gt;克敌机先&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a987" version="5">地狱之视</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596696a9g" version="1">当你使用&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;造成伤害时，使目标进入&lt;LSTag Type="Status" Tooltip="BLINDED"&gt;目盲&lt;/LSTag&gt;状态一回合。此效果可随时切换开启或关闭。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a958" version="5">魔鬼幸运</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jjh" version="1">每回合一次，当你对敌人造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h43129b8dgfb5fg4dfbg897agd5399175a485" version="1">混沌主宰</content>
+<content contentuid="h4755962fg43abg48efg9e2fg3bcb1bc64982" version="2">当你使用&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;成功进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，目标可能会触发一次负面的&lt;LSTag Type="Passive" Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;涌动。若处于半影魔契状态，对盟友使用&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast_Penumbral_Container"&gt;光耀魔能爆&lt;/LSTag&gt;则可能触发一次正面的涌动。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a959" version="5">融身入影</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jji" version="1">当你击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，你将获得持续3回合的&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态。此外，若你的召唤生物位于你[1]范围内，它们也将与你一同变为隐形。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a911" version="5">血债重负</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jjk" version="1">使用&lt;LSTag Type="Spell" Tooltip="Shout_HematicInvocation"&gt;血祭祈唤&lt;/LSTag&gt;时，将恢复2个&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;，而非1个。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a912" version="5">契约重击</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jjl" version="1">当你成功进行一次&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;时，为目标施加一层&lt;LSTag Type="Status" Tooltip="ELDRITCH_STRIKE"&gt;魔能惯性&lt;/LSTag&gt;。</content>
+<content contentuid="hf6a72bdfg5022g4befg86c2g9382c643da51" version="2">斥力魔爆</content>
+<content contentuid="h37c1bb57g04fag4e45g8953gb5bec46f0c48" version="3">当你使用&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;命中一个生物时，可将该生物从你身边推开最多[1]距离。此被动效果可随时切换开启或关闭。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a914" version="5">坚韧役使</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jjn" version="1">你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;增加数值等同于你等级×2。此外，你的召唤生物也会获得此效果，并额外获得+4的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;加值。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a915" version="5">暗影行者</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af596693jjo" version="1">获得能力：通过施放&lt;LSTag Type="Spell" Tooltip="Target_Shadewalker"&gt;暗影行者&lt;/LSTag&gt;，进行短距离传送。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c74696a9a8" version="5">暗影行者</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5966932d1" version="1">传送到你视线范围内的一个短距离区域。</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5dd222569" version="3">&lt;LSTag Type="Image" Info="SoftWarning"/&gt;同一时间只能有一种魔能赐福影响你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;。</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5dd222005" version="3">&lt;LSTag Type="Image" Info="SoftWarning"/&gt;当&lt;LSTag Type="Passive" Tooltip="PactOfTheTome"&gt;书之魔契&lt;/LSTag&gt;效果激活时，你的&lt;LSTag Type="Spell" Tooltip="Projectile_EldritchBlast"&gt;魔能爆&lt;/LSTag&gt;不能分裂为多道光束。</content>
+
+<content contentuid="14bed17029204bdb895648e0a8ddaf380000" version="1">你最多只能同时拥有一名高等缚约魔宠。</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e0zzz1" version="1">断离迷步</content>
+<content contentuid="041cd1a196fc4de4b58ab1f6e9c92d1e0zzza" version="1">传送至[1]范围内一处指定的空间。不需要具有视线。</content>
+</contentList>

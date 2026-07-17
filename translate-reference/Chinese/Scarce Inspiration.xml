@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+		<content contentuid="hf263d6cdg4a2eg4769gaf58g39fa06df6c56" version="1">当角色执行一个符合其背景的行动时，将获得经验值并获得一次&lt;LSTag Tooltip="Inspiration"&gt;激励点&lt;LSTag Type="Image" Info="Inspiration"/&gt;&lt;/LSTag&gt;。激励点可用于重投一次&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;。你只能持有一次激励点。一旦拥有激励点，完成背景目标将只获得经验值，不再额外获得激励点。</content>
+</contentList>

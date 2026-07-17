@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">BARD</content>
+<content contentuid="h4c3e4729g5750g4cd6g8cc6g14dad43c269a" version="2">乐器</content>
+<content contentuid="h4c613264gb41123r6egb997g838a6s54dfef" version="4">诗人激励次数：3</content>
+<content contentuid="h50416111g8a61g43ffe823fg88107fwe56f4" version="2">每经历一次&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;，你获得三次诗人激励，可用于激励盟友，提升他们的掷骰结果。</content>
+<content contentuid="hc9735187g68cag427ag8680g4eff5dkkdkf1" version="1">表演之力</content>
+<content contentuid="h843e9f50g1485g4d5dgbc14g6bss6f9ss6fa" version="2">战斗中进行&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;时，可激活多种被动效果，其强度随回合数递增。结束表演后，若消耗一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;，可重新开始表演并恢复至中断前的等级。&lt;br&gt;&lt;br&gt;当表演达到&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;华彩乐章&lt;/LSTag&gt;阶段时，你将根据当前的吟游诗人子职业获得一个独特的专属动作。</content>
+<content contentuid="hc9735187g68cag427ag8680g4eff5d800001" version="1">表演前奏</content>
+<content contentuid="h843e9f50g1485g4d5dgbc14g6bss6f90000a" version="2">目标生物的表演刚刚开始！所有与表演相关的被动效果均已激活。若该生物受到伤害，其表演将立即结束。</content>
+<content contentuid="hc9735187g68cag427ag8680g4eff5d800002" version="1">表演主歌</content>
+<content contentuid="h843e9f50g1485g4d5dgbc14g6bss6f90000b" version="2">目标生物的表演已逐步升温！所有与表演相关的被动效果均已增强！若该生物受到伤害，其表演将立即结束。</content>
+<content contentuid="hc9735187g68cag427ag8680g4eff5d800003" version="1">表演华章</content>
+<content contentuid="h843e9f50g1485g4d5dgbc14g6bss6f90000c" version="2">目标生物的表演已达到最高潮！所有与表演相关的被动效果已大幅增强！若该生物受到伤害，其表演将立即结束。</content>
+<content contentuid="hc9735187g68cag427ag8680g4eff5d8f55d8" version="1">安可 (表演主歌)</content>
+<content contentuid="h843e9f50g1485g4d5dgbc14g6bss6f99d5f8" version="2">目标生物可消耗一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;，使其表演恢复至中断前的等级。若选择如此，其诗人激励将在三回合后恢复。</content>
+<content contentuid="hc9735187g68cag427ag8680g4eff5d8f55d9" version="1">安可 (表演华章)</content>
+<content contentuid="h843e9f50g1485g4d5dgbc14g6bss6f99d5f9" version="2">目标生物可消耗一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;，使其表演恢复至中断前的等级。若选择如此，其诗人激励将在三回合后恢复。</content>
+<content contentuid="hb117050dg0016g4833g87f0g8d22d6f4d5f2" version="1">第一音符</content>
+<content contentuid="h893450deg4af3g43f4gad83g7bss6d5f4548" version="1">当此状态结束时，目标生物将恢复一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;。</content>
+<content contentuid="hb117050dg0016g4833g87f0g8d2222d3d5f4" version="1">第二音符</content>
+<content contentuid="h893450deg4af3g43f4gad83g7bss5d4f4845" version="1">当此状态结束时，目标生物将恢复一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;。</content>
+<content contentuid="hb117050dg0016g4833g87f0g8d22d6ffs6d9" version="1">第三音符</content>
+<content contentuid="h893450deg4af3g43f4gad83g7bss6d522d6f" version="1">当此状态结束时，目标生物将恢复一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;。</content>
+<content contentuid="hc9735187g68cag427ag8ff9d8f8dff800001" version="1">加速节拍</content>
+<content contentuid="h843e9f50g1485g4d5dgb338f8df33d90000a" version="2">提前进入表演的下一阶段。</content>
+<content contentuid="hc9735187g68cag427ag8ff9d8f8dff800002" version="1">减缓节拍</content>
+<content contentuid="h843e9f50g1485g4d5dgb338f8df33d90000b" version="2">退回到表演的前一阶段。</content>
+<content contentuid="hc9735187g68cag427ag8ff9d8f8dff800003" version="1">尾声</content>
+<content contentuid="h843e9f50g1485g4d5dgb338f8df33d90000c" version="2">结束你的安可表演。</content>
+<content contentuid="hc9735187g68cag427ag8ff9d8f8dff800004" version="1">尾声</content>
+<content contentuid="h843e9f50g1485g4d5dgb338f8df33d90000d" version="2">退回到安可表演的前一阶段。</content>
+<content contentuid="hc9735187g68cag427ag8ff9d8f8dff800005" version="1">高潮</content>
+<content contentuid="h843e9f50g1485g4d5dgb338f8df33d90000e" version="2">以辉煌的胜利结束你的表演！你的下一个法术不会消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="hc9735187g68cag427ag8ff9d8f8dff8000z5" version="1">高潮</content>
+<content contentuid="h843e9f50g1485g4d5dgb338f8df33d9000ze" version="2">目标生物可在施放下一个法术时不消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="hc9735187g68cag427ag8ff9d8f8dff800006" version="1">高潮</content>
+<content contentuid="h843e9f50g1485g4d5dgb338f8df33d90000f" version="2">以辉煌的胜利结束你的表演！你直到回合结束前使自己&lt;LSTag Type="Status" Tooltip="HASTE"&gt;加速&lt;/LSTag&gt;。</content>
+<content contentuid="hc9735187g68cag427ag8ff9d8f8dff8000z6" version="1">高潮</content>
+<content contentuid="h843e9f50g1485g4d5dgb338f8df33d9000zf" version="2">目标生物已获得一次额外的&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;。</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5fz000" version="1">高潮</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5fz00z" version="2">以辉煌的高潮终结你的表演！召唤三具舞动的骷髅，使距离它们[1]范围内的敌人陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;状态。</content>
+<content contentuid="h17df6462g1bf8g454dg87aeg3d80fs5d5e6f" version="1">死亡之诅咒</content>
+<content contentuid="h79198be7g46c4g4c7bgb6aegb16s8e5f8e54" version="1">受此诅咒影响的生物将被迫永世起舞。其周围[1]范围内的生物将在一回合内陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;状态。</content>
+<content contentuid="hc9735187g68cag427ag8ff9d8f8dff800008" version="1">高潮终章</content>
+<content contentuid="h843e9f50g1485g4d5dgb338f8df33d90000h" version="2">以凯旋的高潮终结你的演出！对[1]范围内的所有敌人造成雷鸣伤害。</content>
+<content contentuid="hc9735187g68cag427ag8ff9d8f8dff800007" version="1">高潮</content>
+<content contentuid="h843e9f50g1485g4d5dgb338f8df33d90000g" version="2">以辉煌的胜利结束你的表演！为你自身及周围[1]范围内的所有盟友提供&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;。</content>
+<content contentuid="hc9735187g68cag427ag8ff9d8f66d9f25484" version="1">高潮</content>
+<content contentuid="h843e9f50g1485g4d5dgb338f8ddd5f8e6f98" version="2">以辉煌的胜利结束你的表演！为你自身及周围[1]范围内的所有盟友施加&lt;LSTag Type="Status" Tooltip="COVEROFCAPTIVATION"&gt;魅惑之幕&lt;/LSTag&gt;。</content>
+<content contentuid="hc9735187g68cag427ag8680g4ec1859432dc" version="1">吟游诗人攻击</content>
+<content contentuid="h843e9f50g1485g4d5dgbc14g6b21f6689a0a" version="2">为你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;增加+[1]的加值。</content>
+<content contentuid="h21b3aaeeg4994g4506gb44fg648ca1ffd977" version="1">吟游诗人防御</content>
+<content contentuid="hb23ba16cgb6e1g4202gb629gdaed9614cb1b" version="2">为你的下一次&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;增加+[1]的加值。</content>
+<content contentuid="h22af06bagd2d2g4b30ga1adg8e1cdfa85c72" version="2">吟游诗人掷骰</content>
+<content contentuid="hd8bd4b9fg59a5g4295g9ab0g1915746c3a53" version="1">为你的下一次&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;增加+[1]的加值。</content>
+<content contentuid="h14ae10b8g4dfbg4ad7g9f30gdf2a7c164a84" version="1">休憩曲</content>
+<content contentuid="h52a66fd1g9928g4369ga3c3gcbefefb21a98" version="1">每&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;一次，为你自身及附近的盟友提供相当于一次&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;的益处。</content>
+<content contentuid="hc7c96e5bgcb0bg4c21ga2bbg41e48d1e4fa2" version="1">精通诗人激励</content>
+<content contentuid="h83cf5455g3702g4d14g81d6gf9c5394d3ae4" version="1">你为盟友提供&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;时，其提供的加值提升至+[1]。</content>
+<content contentuid="hb117050dg0016g4833g87f0g8d614082da8d" version="2">激励之泉</content>
+<content contentuid="h893450deg4af3g43f4gad83g7b35893b360c" version="2">在任何战斗遭遇开始时，恢复全部三次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;充能。</content>
+<content contentuid="h88a5bdddge82eg43d4g9657gcace3c25649a" version="2">可靠才能</content>
+<content contentuid="hf634a0fagca4dg4bb4g858cg5bb1ba080907" version="3">当你使用你已&lt;LSTag Tooltip="Proficiency"&gt;熟练&lt;/LSTag&gt;的&lt;LSTag Tooltip="Skill"&gt;技能&lt;/LSTag&gt;进行&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;时，你掷出的最低结果视为[1]。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">COLLEGE OF CAPTIVATION</content>
+<content contentuid="h79dd9125g6a8cg4291g876eg5e7d08443ad4" version="1">迷惑学院</content>
+<content contentuid="h0840706bg6708g4f1eg95b9g9ce13ff77983" version="2">在妖精生物的教导下，你已精通了魅惑的艺术——无论是积极的还是消极的。你的存在本身便令人无法忽视。</content>
+<content contentuid="habfab1deg96a3g4928gbb99g29b61ef00001" version="2">激励光环</content>
+<content contentuid="hacc1d957g1ef1g4debg9f26gc25bcf40000a" version="1">在战斗中&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;时，你将为周围[1]范围内的盟友注入一种迷人而富有魅力的风采，使其每回合恢复等同于其&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。若一名处于你&lt;LSTag Type="Status" Tooltip="MANTLEOFINSPIRATION"&gt;激励光环&lt;/LSTag&gt;效果下的盟友遭到&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;命中，则攻击者会立即在其余该回合内陷入&lt;LSTag Type="Status" Tooltip="CHARMED"&gt;魅惑&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;当你进入&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;表演华章&lt;/LSTag&gt;状态时，你可以令自己及周围[2]范围内的所有盟友免疫下一次所受到的伤害。</content>
+<content contentuid="habfab1deg96a3g4928gbb99g29b61ef000a1" version="2">激励光环</content>
+<content contentuid="hacc1d957g1ef1g4debg9f26gc25bcf4000aa" version="1">目标生物每回合恢复等同于其&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的生命值。若被&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;命中，攻击者将立即在该回合剩余时间内陷入&lt;LSTag Type="Status" Tooltip="CHARMED"&gt;魅惑&lt;/LSTag&gt;状态。</content>
+<content contentuid="habfab1deg96a3g4928gbb99g29b61ef00002" version="2">游行进行曲</content>
+<content contentuid="hacc1d957g1ef1g4debg9f26gc25bcf40000b" version="1">处于你表演范围内的敌人所进行的所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;都将承受-5的减值，除非其攻击目标是你。此效果生效期间，你将被视为优先攻击目标。</content>
+<content contentuid="habfab1deg96a3g4928gbb99g29b61ef00003" version="2">魅惑之幕</content>
+<content contentuid="hacc1d957g1ef1g4debg9f26gc25bcf40000c" version="1">当你即将受到伤害时，可消耗一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;，以完全抵消此次伤害。</content>
+<content contentuid="habfab1deg96a3g4928gbb99g29b61ef000z3" version="2">魅惑之幕</content>
+<content contentuid="hacc1d957g1ef1g4debg9f26gc25bcf4000zc" version="1">当你即将受到伤害时，消耗一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;，以完全抵消此次伤害。</content>
+<content contentuid="habfab1deg96a3g4928gbb99g29b61ef00zz3" version="2">魅惑之幕</content>
+<content contentuid="hacc1d957g1ef1g4debg9f26gc25bcf400zzc" version="1">目标生物将抵消下一次受到的伤害。</content>
+<content contentuid="habfab1deg96a3g4928gbb99g29b61ef00004" version="2">魅惑回响</content>
+<content contentuid="hacc1d957g1ef1g4debg9f26gc25bcf40000d" version="1">当[1]范围内的生物在战斗中陷入&lt;LSTag Type="Status" Tooltip="CHARMED"&gt;魅惑&lt;/LSTag&gt;状态时，你立即恢复一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;。</content>
+<content contentuid="habfab1deg96a3g4928gbb99g29b61ef00005" version="2">表演护盾</content>
+<content contentuid="hacc1d957g1ef1g4debg9f26gc25bcf40000e" version="1">在战斗中进行&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;时，你对所有类型的伤害获得&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="habfab1deg96a3g4928gbb99g29b61ef00006" version="2">不动如山</content>
+<content contentuid="hacc1d957g1ef1g4debg9f26gc25bcf40000f" version="1">进行&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;时，你的&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;无法被打破。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">COLLEGE OF LORE</content>
+<content contentuid="h279a572bg826ag49e3g9223g665c354e3de1" version="1">逸闻学院</content>
+<content contentuid="h4d45858cg3653g4192g8076g08327ea38dc5" version="1">你追寻美与真理，从深奥的典籍到乡野的传说中汲取知识，并运用你的天赋使观众乃至敌人都为之入迷。</content>
+<content contentuid="he0912b6fge4b5g4b8fgbc26ge66a9a5a8a44" version="1">秘中之秘</content>
+<content contentuid="hbf18c5f4g3952g4e08gaeb6ga9228e458848" version="1">每提升一级，从魔法秘密法术池中学习两个法术，而非一个。&lt;br&gt;&lt;br&gt;当你进入&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;华彩乐章&lt;/LSTag&gt;状态时，你可以施放一个法术而不消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="he0912b6fge4b5g4b8fgbc26ge66a9a59a555" version="1">秘闻之智</content>
+<content contentuid="hbf18c5f4g3952g4e08gaeb6ga9228e41a354" version="1">当你将&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;赋予一名盟友后，你的下一个法术将不消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="he0912b6fge4b5g4b8fgbc26ge66a9a99a555" version="1">秘闻之智</content>
+<content contentuid="hbf18c5f4g3952g4e08gaeb6ga9228e22a654" version="1">目标生物下一次施放的法术不会消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="he0912b6fge4b5g4b8fgbc26ge66a9a53a332" version="1">神秘回响</content>
+<content contentuid="hbf18c5f4g3952g4e08gaeb6ga9228e4sdf55" version="1">当一名敌人对你的法术豁免检定失败时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;充能。此效果每回合最多触发一次。</content>
+<content contentuid="he0912b6fge4b5g4b8fgbc26ge66a9a55d222" version="1">誓约束缚</content>
+<content contentuid="hbf18c5f4g3952g4e08gaeb6ga9228e49a998" version="1">你施放的法术的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;提高2点。</content>
+<content contentuid="he0912b6fge4b5g4b8fgbc26ge66a9a5adsf2" version="1">阴森秘闻</content>
+<content contentuid="hbf18c5f4g3952g4e08gaeb6ga9228e4asdf9" version="1">当你使用法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;对敌人造成击杀时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;。此效果每回合只能触发一次。</content>
+<content contentuid="he0912b6fge4b5g4b8fgbc26ge66a9a23343d" version="1">守密誓言</content>
+<content contentuid="hbf18c5f4g3952g4e08gaeb6ga9228e4a66d8" version="1">当一名敌人在对抗你的法术时&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;失败，你将恢复一个六环&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">COLLEGE OF MORIENDI</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f0000" version="1">死亡学院</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f000z" version="1">死亡的钟声随你脚步敲响，令坟墓也为之动摇。你的歌声是狂野的死灵魔法，是对敢于细听者发出的金属般警告。</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f0001" version="1">不得安生</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f000a" version="1">当你对敌人造成伤害时，额外造成等同于你诗人等级的黯蚀伤害。此加成不适用于副手武器造成的伤害。&lt;br&gt;&lt;br&gt;当你进入&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;表演华章&lt;/LSTag&gt;状态时，你可以召唤三具骷髅，它们将永远被诅咒，随你的节奏起舞，并使附近敌人陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;。</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f0002" version="1">墓穴寒意</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f000b" version="1">处于你&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;范围内的敌人将染上&lt;LSTag Type="Status" Tooltip="CHILL_TOUCH"&gt;冻寒之触&lt;/LSTag&gt;。</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f0003" version="1">人终有死</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f000c" version="1">击杀一名染有&lt;LSTag Type="Status" Tooltip="CHILL_TOUCH"&gt;冻寒之触&lt;/LSTag&gt;的生物将恢复一次你的&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;充能。此效果每回合最多触发一次。</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f0004" version="1">葬礼进行曲</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f000d" version="1">在战斗中&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;时，击杀敌人会从其尸体中生成一具骷髅护甲。</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f0005" version="1">诗性蚀亡</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f000e" version="1">所有死灵系法术与&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;在进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害掷骰时均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f0006" version="1">赴死之艺</content>
+<content contentuid="h279a572b5d5e5f6e8f5e3g62e52f2e5f000f" version="1">所有死灵系法术与&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可额外指定一个目标。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">COLLEGE OF STEEL</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b00000" version="1">怀旧学院</content>
+<content contentuid="e334c34320a546bea6b4e7636363749bzzzzz" version="1">音乐之中，怀旧之心仍在跃动。力量植育于毕生之所得，你唯以音乐将这原始的响震具现。</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b00001" version="1">苦厄见证</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b0000a" version="1">当你对敌人造成伤害时，额外造成[1]。此加值不适用于副手武器造成的伤害。&lt;br&gt;&lt;br&gt;当你达到&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;华彩乐章&lt;/LSTag&gt;时，你可以对[3]范围内的所有敌人造成[2]，并可能使其陷入&lt;LSTag Type="Status" Tooltip="MAG_THUNDER_REVERBERATION"&gt;回响&lt;/LSTag&gt;。</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b00002" version="1">侧体</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b0000b" version="1">造成雷鸣伤害时，施加一层&lt;LSTag Type="Status" Tooltip="MAG_THUNDER_REVERBERATION"&gt;回响&lt;/LSTag&gt;。</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b00003" version="1">流星圣殿</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b0000c" version="1">你无视所有基于雷鸣伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b00004" version="1">庄园试炼录</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b0000d" version="1">当你使一名敌人陷入&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;时，目标周围[1]范围内的所有生物额外受到[2]。</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b00005" version="1">落入凡间</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b0000e" version="1">当你使一名敌人陷入&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;时，目标周围[1]范围内的所有盟友获得你的&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;效果。</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b00006" version="1">亡者巡行</content>
+<content contentuid="e334c34320a546bea6b4e7636363749b0000f" version="1">造成雷鸣伤害时，你可能使目标陷入一回合的&lt;LSTag Type="Status" Tooltip="LURING_SONG"&gt;诱引&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">COLLEGE OF VALOR</content>
+<content contentuid="hc308e037g13c2g40e4g8997gfd8641745ea8" version="1">剑刃学院</content>
+<content contentuid="hdbbc023cg8d01g479ag895dg5b8ab719ec0a" version="2">作为一名技艺高超、训练有素的战士，你以言辞与武艺并重，在战斗与表演中同样游刃有余。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf9a5422aaa1" version="1">诗人华舞</content>
+<content contentuid="9b7b811b9c3043e189f945540bf939dkkdjje" version="1">习得两种独特的诗人战斗技巧。</content>
+<content contentuid="h044a8a17g48efg4beeg928dgab0da805d9f8" version="4">防御华舞 (近战)</content>
+<content contentuid="h8a371d2dg2e4ag40f6ga81fgdc54201ae616" version="7">快速攻击并摆出防御姿态，使你的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;提高+[1]。</content>
+<content contentuid="h1d68bdddgab35g467bgad0dg4a8e07d9d83e" version="4">移动华舞 (近战)</content>
+<content contentuid="hc329d774gdabeg476agab5eg226cc81dd318" version="4">以足够的力量突刺你的武器，将目标击退[1]。随后，你可以&lt;LSTag Type="Spell" Tooltip="Target_BladeFlourish_Mobile_FollowUp"&gt;传送&lt;/LSTag&gt;至一个你能看见的区域。</content>
+<content contentuid="h6185b26agbf8ag4568g8c59ga2dc9a92bce5" version="2">灵动剑花：传送</content>
+<content contentuid="h9c3bed2cg0b7dg4032g9cbagf7a5df33e52a" version="6">传送至一个你能看见的区域。</content>
+<content contentuid="hd10ce415gd4b5g478dgb2a5ga762aea981dd" version="5">挥砍华舞 (近战)</content>
+<content contentuid="h220ea5ebg4051g43e3ga04age5adb1149822" version="4">攻击一个生物，使其陷入&lt;LSTag Type="Status" Tooltip="BLADE_FLOURISH_SLASHING_TARGET"&gt;剑刃拒斥&lt;/LSTag&gt;状态。随后，你可以以一个免费动作对另一个生物发动一次额外的&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;。</content>
+<content contentuid="h6185b26agbf8ag4568g8c59ga2dc95d82542" version="2">斩击剑花：追击</content>
+<content contentuid="h9c3bed2cg0b7dg4032g9cbagf7a56d9f5e84" version="6">攻击一个未受&lt;LSTag Type="Status" Tooltip="BLADE_FLOURISH_SLASHING_TARGET"&gt;剑刃拒斥&lt;/LSTag&gt;影响的生物。</content>
+<content contentuid="h6185b26agbf8ag4568g8c59ga2dc95d2d858" version="2">剑刃追击</content>
+<content contentuid="h9c3bed2cg0b7dg4032g9cbagf7a56d9ff6s9" version="6">受影响的生物可以以一个免费动作，对一名未受&lt;LSTag Type="Status" Tooltip="BLADE_FLOURISH_SLASHING_TARGET"&gt;剑刃拒斥&lt;/LSTag&gt;影响的生物发动一次额外的&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;。</content>
+<content contentuid="h6185b26agbf8ag4568g8c59ga2dc95d99d56" version="2">剑刃拒斥</content>
+<content contentuid="h9c3bed2cg0b7dg4032g9cbagf7a56d9ffd54" version="6">受影响的生物无法被敌方吟游诗人的&lt;LSTag Type="Spell" Tooltip="Zone_BladeFlourish_Slashing_Followup"&gt;斩击剑花：追击&lt;/LSTag&gt;选为目标。</content>
+<content contentuid="h9425b988gfa9fg4032g9858g68069eb341a2" version="3">防御华舞 (远程)</content>
+<content contentuid="h13e4b442gcfacg4213g8a47gc852e5d82796" version="7">快速射击并摆出防御姿态，使你的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;提高+[1]。</content>
+<content contentuid="h91b9b587gbf8ag4c6eg9702g3c00e2aaa512" version="3">移动华舞 (远程)</content>
+<content contentuid="h10a8c9aeg528cg4e75g8eabg75a40280d77d" version="2">以足够的力量射击目标，将其击退[1]。之后，你可以&lt;LSTag Type="Spell" Tooltip="Target_BladeFlourish_Mobile_FollowUp"&gt;传送&lt;/LSTag&gt;至你能看见的区域。</content>
+<content contentuid="heb634e12g0cefg4e3eg98d1ge9640cf537ae" version="3">挥砍华舞 (远程)</content>
+<content contentuid="h41a799d2gcfaag4f5cga5caga114345edb03" version="4">从远处攻击最多两个敌人。</content>
+<content contentuid="he66189d8gb49cg45e6gb166ga25dc834fc5c" version="2">防御华舞</content>
+<content contentuid="hf3a82a90gedbdg47f9gbc05ga76dff48fcbf" version="4">受影响生物的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;提高+[1]。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e000z2" version="1">钢铸华舞</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e000zb" version="3">获得钢铁咏奏技艺，使你能够专精于近战与远程战斗。&lt;br&gt;&lt;br&gt;当你进入&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;表演华章&lt;/LSTag&gt;状态时，你使自身&lt;LSTag Type="Status" Tooltip="HASTE"&gt;加速&lt;/LSTag&gt;一回合。</content>
+<content contentuid="439cb1c55ce44da8b8f3ccd2e23204f59488d" version="1">旋律钢锋</content>
+<content contentuid="439cb1c55ce44da8b8f3ccd2e23204f532lkd" version="3">当你使用武器造成击杀或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;。此效果每回合只能触发一次。</content>
+<content contentuid="439cb1c55ce44da8b8f3ccs6d54fs6d600001" version="1">表演锋芒</content>
+<content contentuid="439cb1c55ce44da8b8f3as5d6f4545840000a" version="3">在战斗中&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;时，使用武器进行的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害掷骰均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="439cb1c55ce44da8b8f3c8eurwueffd500002" version="1">高潮连击</content>
+<content contentuid="439cb1c55ce44da8b8f3c9a8sdf9u9f50000b" version="3">每回合一次，在战斗中进行&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;时，若你使用基于武器的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;造成击杀，将立即进入&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;华彩乐章&lt;/LSTag&gt;状态。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">PASSIVES</content>
+<content contentuid="he43c3ee1gb725g4a47g902cg6727f52d77c6" version="1">勇气学院</content>
+<content contentuid="h76d3ad64g7e5cg412agac20g17c5e3cb57d0" version="1">你游历四方，见证并传颂强者的功绩，让昔日英雄的记忆得以永存，并激励未来的英雄崛起。</content>
+<content contentuid="hbd0341e3g775bg4a92g84feg270e44176bdb" version="1">战斗激励</content>
+<content contentuid="hda0191b3gc731g48f8g8036gb222178522fb" version="1">凭借坚定的意志与无畏的勇气，你精进了自己的技艺。你获得&lt;LSTag Type="Spell" Tooltip="Target_BardicInspiration_Combat"&gt;战斗激励&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;当你的表演达到&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;华彩乐章&lt;/LSTag&gt;阶段时，你可以为[1]范围内的所有盟友施加战斗激励。</content>
+<content contentuid="h25beb4b1ge268g4d1dg9440g62bfc37e5266" version="1">战斗激励</content>
+<content contentuid="h69581877gf9c5g4250g8ff7g491e83e34177" version="5">激励一名盟友，使其下一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;获得+[1]加值。&lt;br&gt;&lt;br&gt;他们也可以选择在下一次武器攻击造成的伤害上，或在&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;上获得+[1]加值，以抵御一次攻击。</content>
+<content contentuid="h8557fe0ag566bg4478g9871g1bd710713a54" version="1">战斗激励</content>
+<content contentuid="h5e435b27gb2c2g4904g9719g41316947ed70" version="1">受影响的生物可以消耗其&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;，使其下一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;获得+[1]加值。&lt;br&gt;&lt;br&gt;他们也可以选择在下一次武器攻击造成的伤害上，或在&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;上获得+[1]加值，以抵御一次攻击。</content>
+<content contentuid="he474b8dfgb613g418agbdf8g20c70b50e1b2" version="1">英勇攻击</content>
+<content contentuid="hf2343393gc9ccg4783g8f26g4b757fd65e0b" version="2">你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得+[1]加值。</content>
+<content contentuid="h7ab5fb1fg7bc8g4403gbe63g19b28d7b2bd3" version="1">英勇防御</content>
+<content contentuid="h7f53adbag7148g45c1g9915g1480491df7b8" version="3">你的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;获得+[1]加值。</content>
+<content contentuid="haa3da5c0g3bc8g4fe1g870fgd137c96c4103" version="1">英勇伤害</content>
+<content contentuid="h752b6036g1720g448eg85f1gd4c45a1d671b" version="2">你的武器攻击伤害获得+[1]加值。</content>
+<content contentuid="h9e3b46a1g170ag4dcdgac5ag7218283b3961" version="2">英勇掷骰</content>
+<content contentuid="hee79482dgd994g44d9g9701gff081730e822" version="1">你的下一次&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;获得+[1]加值。</content>
+<content contentuid="h14ae10b8g4dfbg4ad7g9f30gdf2a7c164a85" version="1">勇气之歌</content>
+<content contentuid="h52a66fd1g9928g4369ga3c3gcbefefb21a99" version="1">你的&lt;LSTag Type="Spell" Tooltip="Shout_SongOfRest"&gt;休憩曲&lt;/LSTag&gt;已升华成真正的勇气之歌！每&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;一次，为你自身及附近的盟友提供相当于一次完整长休的恢复效果。</content>
+<content contentuid="h6664033bge8b7g48c8g8fc6g18986baa0baf" version="1">勇气之歌</content>
+<content contentuid="h004d056bga0c0g4211g864fgd0a167f0cf2e" version="4">为你自身及附近的盟友恢复体力，效果等同于进行了一次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;。</content>
+<content contentuid="h22af06bagd2d2g4b30ga1adg8e6a48155122" version="1">英勇情谊</content>
+<content contentuid="hd8bd4b9fg59a5g4295g9ab0g199a999778dd" version="4">你使用&lt;LSTag Type="Spell" Tooltip="Target_BardicInspiration_Combat"&gt;战斗激励&lt;/LSTag&gt;时，可以选择额外两个目标。此外，当你将诗人激励赋予一名盟友时，其周围[1]范围内的敌人将受到[2]。</content>
+<content contentuid="hb117050dg0016g4833g87f0g8d614082da8e" version="1">勇气之源</content>
+<content contentuid="h893450deg4af3g43f4gad83g7b35893b360d" version="1">你的灵感之源如今洋溢着无尽的勇气！除了在战斗开始时自动恢复全部三次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;充能外，只要战斗持续，你每三回合还会额外恢复一次充能。</content>
+<content contentuid="hb117050dg0016g4833g87f0g8d61408owioo" version="1">勇气之源</content>
+<content contentuid="h893450deg4af3g43f4gad83g7b358933a611" version="1">当此状态结束时，受影响的生物将恢复一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;充能。</content>
+<content contentuid="h22af06bagd2d2g4b30ga1adg8e6a4816a784" version="1">至臻英勇</content>
+<content contentuid="hd8bd4b9fg59a5g4295g9ab0g199a9998a999" version="4">你施加的&lt;LSTag Type="Spell" Tooltip="Target_BardicInspiration_Combat"&gt;战斗激励&lt;/LSTag&gt;的目标，其下一次攻击将造成该次攻击所能造成的最大伤害。</content>
+<content contentuid="h22af06bagd2d2g4b30ga1adg8e6a4816ad25" version="1">至臻英勇</content>
+<content contentuid="hd8bd4b9fg59a5g4295g9ab0g192d5s46fd45" version="4">受影响的生物下一次攻击将造成该次攻击所能造成的最大伤害。</content>
+<content contentuid="he0912b6fge4b5g4b8fgbc26ge66a9a5a8a45" version="1">可靠英勇</content>
+<content contentuid="hbf18c5f4g3952g4e08gaeb6ga9228e458849" version="1">当你使用你已&lt;LSTag Tooltip="Proficiency"&gt;熟练&lt;/LSTag&gt;的&lt;LSTag Tooltip="Skill"&gt;技能&lt;/LSTag&gt;进行&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;时，将无法再失败。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">REWARD FOR RESCUING ALFIRA IN ACT 2</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e00002" version="1">韵律赋能</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e0000b" version="1">歌声在酒馆的墙壁间回荡，赢得满堂喝彩。&lt;br&gt;这正是你即将传颂的传奇序章。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd99999" version="1">灵感旋律</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896ddzzzzz" version="1">受影响的生物正从附近盟友的表演中获得一个或多个增益效果。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd88888" version="1">困顿旋律</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896ddyyyyy" version="1">受影响的生物正因附近敌方吟游诗人的表演而承受一个或多个负面效果。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00001" version="1">激昂节奏</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000a" version="1">在战斗中&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;时，散发出一个半径为[1]的光环，使盟友的伤害掷骰获得+4加值。&lt;br&gt;&lt;br&gt;当你施展&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_VERSE"&gt;华彩诗篇&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;表演华章&lt;/LSTag&gt;时，该加值分别提升至+6或+8。&lt;br&gt;&lt;br&gt;若你的表演被&lt;LSTag Type="Passive" Tooltip="Mute_Songs"&gt;静音&lt;/LSTag&gt;，此被动效果减半。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000z1" version="1">激昂节奏</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000za" version="1">当处于盟友吟游诗人的表演影响范围内时，该生物的所有伤害骰获得+[1]加值。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00002" version="1">洞察讥讽</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000b" version="1">作为免费的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;，打击目标的自信，使其&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;承受-1d4的减值。</content>
+<content contentuid="h04cd9c24g4e19g422bg983bge808593fb7c0" version="1">语出惊人</content>
+<content contentuid="h3ab0da6aga36dg4861g906egff10a4c63cc8" version="3">使目标的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;减少-1d4。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00003" version="1">扰乱不谐</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000c" version="1">战斗中进行&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;时，释放一个范围为[1]的光环，使敌人的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;降低2点。&lt;br&gt;&lt;br&gt;当你处于&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_VERSE"&gt;华彩诗篇&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;华彩乐章&lt;/LSTag&gt;状态时，敌人的护甲等级分别降低4点或6点。&lt;br&gt;&lt;br&gt;若你的表演被&lt;LSTag Type="Passive" Tooltip="Mute_Songs"&gt;静音&lt;/LSTag&gt;，此被动效果减半。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000z3" version="1">扰乱不谐</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000zc" version="1">当处于敌方吟游诗人表演的影响范围内时，该生物的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;降低[1]点。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00004" version="1">决斗小调</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000d" version="1">提升你自身的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;，提升值最高可达你诗人激励的数值。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00005" version="1">坚韧回响</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000e" version="1">每回合一次，当你为另一生物施加&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;时，你和目标均恢复+1d6乘以你&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的生命值。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000z5" version="1">坚韧回响</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000ze" version="1">受影响的生物因&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;而恢复了+1d6乘以施法者&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的生命值。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00006" version="1">鼓舞势头</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000f" version="1">当你为另一生物施加&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;时，你和目标均获得&lt;LSTag Type="Status" Tooltip="DASH"&gt;疾走&lt;/LSTag&gt;和&lt;LSTag Type="Status" Tooltip="DISENGAGE"&gt;撤离&lt;/LSTag&gt;状态，持续一回合。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00007" version="1">迷人曲目</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000g" version="1">你施加&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;的目标可以消耗一次&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;进行一次额外的攻击。此外，你每回合一次可以消耗一次诗人激励，为自己使用此能力。</content>
+<content contentuid="h4344309ag115dg487bgbdcbg14552d855f69" version="1">诗人一击</content>
+<content contentuid="h4344309ag115dg487bgbdcbg14552d822356" version="1">诗人一击 (远程)</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00008" version="1">引导激励</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000h" version="1">对敌人造成伤害时，有25%几率将你的&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;赋予你周围[1]范围内的盟友。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00009" version="1">和谐光环</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000i" version="1">战斗中进行&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;时，释放一个范围为[1]的光环，为友军的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;提供+2加值。&lt;br&gt;&lt;br&gt;当你处于&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_VERSE"&gt;华彩诗篇&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;华彩乐章&lt;/LSTag&gt;状态时，该加值分别提升至+4或+6。若你的表演被&lt;LSTag Type="Passive" Tooltip="Mute_Songs"&gt;静音&lt;/LSTag&gt;，此被动效果减半。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000z9" version="1">和谐光环</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000zi" version="1">当处于盟友吟游诗人表演的影响范围内时，该生物的所有&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;获得+[1]加值。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00010" version="1">激怒增幅</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000j" version="1">战斗中进行&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;时，释放一个范围为[1]的光环，使敌人的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;降低2点。&lt;br&gt;&lt;br&gt;当你处于&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_VERSE"&gt;华彩诗篇&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="PERFORMATIVE_CHORUS"&gt;华彩乐章&lt;/LSTag&gt;状态时，敌人的豁免检定分别降低4点或6点。若你的表演被&lt;LSTag Type="Passive" Tooltip="Mute_Songs"&gt;静音&lt;/LSTag&gt;，此被动效果减半。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00z10" version="1">激怒增幅</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000zj" version="1">当处于敌方吟游诗人表演的影响范围内时，该生物的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;降低[1]点。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00011" version="1">灵感共鸣</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000k" version="1">你施加&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;的目标会释放出一道冲击波，将范围[1]内的敌人击退。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00z11" version="1">灵感共鸣</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000zk" version="1">&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;的共鸣溢出，形成一道冲击波，将范围[1]内的敌人击退。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00012" version="1">鼓舞渐强</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000l" version="1">提升你自身的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;，提升值最高可达你诗人激励的数值。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00013" version="1">难忍诅咒</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000m" version="1">在战斗中，你首次对一名敌人造成伤害时，将使其陷入&lt;LSTag Type="Status" Tooltip="DOMINATE_PERSON"&gt;支配&lt;/LSTag&gt;状态，持续一回合。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00014" version="1">旋律复苏</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000n" version="1">每回合一次，当你造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;的使用次数。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00015" version="1">灵动指挥家</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000o" version="1">当目标获得你施加的&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;时，你可以与其交换位置。此效果可随时开启或关闭。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00016" version="1">嘲讽大师</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000p" version="1">当你对另一生物造成伤害时，可能使其陷入&lt;LSTag Type="Status" Tooltip="VICIOUSMOCKERY"&gt;恶毒嘲讽&lt;/LSTag&gt;状态。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00017" version="1">巧舌贤者</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000q" version="1">你在所有基于&lt;LSTag Tooltip="Charisma"&gt;魅力&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00018" version="1">抚慰之言</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000r" version="1">当生命值低于总生命值一半的目标受到你施加的&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;影响时，其受到治疗效果将恢复最大可能的生命值。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00z18" version="1">抚慰之言</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000zr" version="1">受影响的生物在生命值低于一半时，受到的治疗效果将恢复最大可能的生命值。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00019" version="1">空前安可</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000s" version="1">你施加&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;的目标可能会触发一次正面的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00z19" version="1">空前安可</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd000zs" version="1">该生物因&lt;LSTag Type="ActionResource" Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;而触发了一次正面的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌。</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd00020" version="1">活力调谐</content>
+<content contentuid="171ffb649bb448399193ed1c0d6896dd0000t" version="1">在任何战斗遭遇开始时，获得等于你等级×4的&lt;LSTag Tooltip="TemporaryHitPoints"&gt;临时生命值&lt;/LSTag&gt;。</content>
+<content contentuid="h5fe69d31gb462g4451g9ee8g1100cd000001" version="1">诗人情谊</content>
+<content contentuid="h5fe69d31gb462g4451g9ee8g1100cd00000a" version="1">阿尔菲拉将为你冒险事迹传唱的歌谣在你心中回荡。当你进行&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;或&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后，获得她&lt;LSTag Type="Status" Tooltip="BARDIC_INSPIRATION_D10"&gt;诗人激励&lt;/LSTag&gt;的效果。</content>
+
+<content contentuid="h496eb8b3g1440g4fd8gbdb3g0endperformn" version="1">结束表演</content>
+<content contentuid="h496eb8b3g1440g4fd8gbdb3g0endperforma" version="1">结束你当前的表演。</content>
+</contentList>

@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">WIZARD</content>
+<content contentuid="h1be7e965gcf8dg4a81gb85dga1fbc01a9f08" version="1">法师可以通过消耗金币，将卷轴上的法术抄录进自己的法术书来学习新法术。卷轴在抄录后会被销毁。</content>
+<content contentuid="h7387ca0ag0abag4c7fgaa69ga6s5e46f54e6" version="1">奥术回想点数：1</content>
+<content contentuid="h7387ca0ag0abag4c7fgaa69gw54e6f5s84fe" version="1">你每等级获得1点奥术回想点数，进行&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;后会完全恢复。奥术回想点数可用于恢复&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h7387ca0ag0abag4c7fgaa69ga6b41f39c7de" version="1">通过&lt;LSTag Type="Spell" Tooltip="Shout_ArcaneRecovery"&gt;奥术引导&lt;/LSTag&gt;来恢复&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d38000z1" version="6">奥术引导</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d38000za" version="8">运用你对周围魔网的知识，来恢复你的&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d3800001" version="6">初级奥术引导</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d380000a" version="8">消耗1点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;，以获得一个一级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d3800002" version="6">中级奥术引导</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d380000b" version="8">消耗2点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;，以获得一个二级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d3800003" version="6">高级奥术引导</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d380000c" version="8">消耗3点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;，以获得一个三级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d3800004" version="6">卓越奥术引导</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d380000d" version="8">消耗4点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;，以获得一个四级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d3800005" version="6">崇高奥术引导</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d380000e" version="8">消耗5点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;，以获得一个五级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d3800006" version="6">君主奥术引导</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d380000f" version="8">消耗6点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;，以获得一个六级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800017" version="6">织法者的复苏</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000q" version="6">施放一个法术后，恢复一点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d386a213" version="6">奥术复苏</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d38asdf9" version="8">每回合一次，你可以消耗3点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;，以恢复你的&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d386a21a" version="6">奥术复苏</content>
+<content contentuid="212a895d77db46e38c2fca4bc4431d38asdfb" version="8">消耗3点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;，在本回合剩余时间内获得一次额外的&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;。</content>
+<content contentuid="h73b7a0edga192g484aga92cg7857a2de5236" version="2">从卷轴上学习变化系法术的花费减半。</content>
+<content contentuid="h7f472887g12ceg41c2g9555ga13f30fe45b9" version="2">从卷轴上学习咒法系法术的花费减半。</content>
+<content contentuid="h8e073573gf589g4193g93ddg5f4303e513ff" version="3">从卷轴上学习预言系法术的花费减半。</content>
+<content contentuid="h943be7a1g3d0fg4a8fg8a81g8505b92e61e8" version="1">从卷轴上学习塑能系法术的花费减半。</content>
+<content contentuid="h95e45b9cgabf1g4714g92dbg915f5deaa857" version="2">从卷轴上学习死灵系法术的花费减半。</content>
+<content contentuid="hc43475c3g1fd5g4028g8415gd8fc688633c2" version="2">从卷轴上学习幻术系法术的花费减半。</content>
+<content contentuid="hcc147fb4gd2ceg42feg93c5g1343986cd0d2" version="2">从卷轴上学习防护系法术的花费减半。</content>
+<content contentuid="hf3c3441dgf609g41f2gb018gdf555b8a377d" version="3">从卷轴上学习附魔系法术的花费减半。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">ARCBLADE</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf437278" version="1">奥术之刃</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad9a6207" version="1">对你而言，奥术与剑术总是相辅相成。随着时间的推移，你已化身为钢铁与魔法交织的真正风暴。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf400002" version="1">钢铸奥能</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad90000b" version="1">在战斗中，你可以从倒下的敌人身上汲取奥能。这样做会恢复等同于你&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;数量的&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能，并使你的武器获得持续三回合的&lt;LSTag Type="Status" Tooltip="ARCANE_FORCE"&gt;奥术之力&lt;/LSTag&gt;。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf4000z2" version="1">汲取奥能</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad9000zb" version="1">从附近倒下的敌人身上汲取奥能，恢复&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能，并使你的武器获得持续三回合的&lt;LSTag Type="Status" Tooltip="ARCANE_FORCE"&gt;奥术之力&lt;/LSTag&gt;。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf400zz2" version="1">已汲取的奥能</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad900zzb" version="1">受影响的武器额外造成[1]。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf400001" version="1">风暴将至</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad90000a" version="1">获得&lt;LSTag Type="Spell" Tooltip="Shout_SteelWindStorm"&gt;钢风风暴&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Projectile_SteelWindBeam"&gt;钢风爆发&lt;/LSTag&gt;以及&lt;LSTag Type="Spell" Tooltip="Projectile_SteelWindStrike"&gt;钢风突袭&lt;/LSTag&gt;。</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad9zzzzz" version="1">此动作使用基于武器的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;，同时其功能也视为一个法术。若一个法术天生既造成基础武器伤害，又造成额外元素伤害，后者不会有附伤。</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad9yyyyy" version="1">此动作使用基于武器的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;，同时其功能也视为一个&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;。若一个戏法天生既造成基础武器伤害，又造成额外元素伤害，后者不会有附伤。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf4000z1" version="1">钢风风暴</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad9000za" version="1">唤起引导你的奥术之风，使你的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;获得+1加值，并在所有基于近战的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad9000s1" version="1">钢风风暴</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad9000sa" version="1">受影响的生物其&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;获得+1加值，并在所有基于近战的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf400zz1" version="1">钢风突袭</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad900zza" version="1">当未被&lt;LSTag Type="Status" Tooltip="FLANKED"&gt;威胁&lt;/LSTag&gt;时，瞬间传送到附近的一个生物身旁，并用你装备的武器对其进行攻击。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf40zzz1" version="1">钢风爆发</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad90zzza" version="1">向你选择的目标发射一道纯粹的奥术能量束，其携带了你武器的特性。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf400004" version="1">魔剑之风</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad90000d" version="1">每回合一次，当你造成击杀时，可将&lt;LSTag Type="Spell" Tooltip="Projectile_SteelWindStrike"&gt;钢风突袭&lt;/LSTag&gt;作为免费动作施放。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf4000z4" version="1">魔剑之风</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad9000zd" version="1">受影响的生物可将&lt;LSTag Type="Spell" Tooltip="Projectile_SteelWindStrike"&gt;钢风突袭&lt;/LSTag&gt;作为免费动作施放。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf400003" version="1">万剑风暴</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad90000c" version="1">施放&lt;LSTag Type="Spell" Tooltip="Projectile_SteelWindStrike"&gt;钢风突袭&lt;/LSTag&gt;后，会在每个目标下方生成一个持续三回合的&lt;LSTag Type="Status" Tooltip="CLOAKOFDAGGERS"&gt;匕首之幕&lt;/LSTag&gt;。匕首之幕的威力取决于所使用的&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;等级。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf4000z3" version="1">匕首之幕</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad9000zc" version="1">对匕首之幕范围内的所有敌人造成[1]。</content>
+<content contentuid="h94981fe3g720cg4a5dga655g1191bf400zz3" version="1">匕首之幕</content>
+<content contentuid="hf318c6dcg5444g4c2ag86b7g55b8ad900zzc" version="1">受影响的生物每回合受到[1]。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">ARCANE WARDEN</content>
+<content contentuid="h90758993g0e2dg426fgb19dg2376b539acf9" version="1">防护学派</content>
+<content contentuid="h5b05b200g4933g4807gbd1dgd39cade9e34b" version="1">在钢铁与魔法的交融中，你扭曲并加固魔网，形成奥术护盾来保护自己和他人。</content>
+<content contentuid="h7bfd2340gd0f4g425fgb3e9gd2331d75c6ef" version="2">奥术护盾</content>
+<content contentuid="h3ec48f72g32f6g4ce7gb7e1ge8d681582f75" version="2">你每回合施放的第一个法术会在你周围形成一个魔法护盾。该护盾能够吸收等于剩余充能数的伤害。当护盾的剩余充能数降至0时，你会承受剩余的所有伤害。&lt;br&gt;&lt;br&gt;施放法术会根据所施法术的等级为护盾增加相应数量的充能。你能够在任意时刻拥有的最大护盾充能数等于你的法师等级。奥术护盾激活时，你被视为优先目标。</content>
+<content contentuid="hdf50f2a0g3756g4a90g97c9g9fb25fc3bc0f" version="1">奥术护盾</content>
+<content contentuid="ha95811b7g5b47g4921g8a3bg8a424bb2f69c" version="3">受影响的生物受到奥术护盾的保护。奥术护盾可阻挡等于其当前剩余充能数的伤害，之后失去1点充能。施放法术会为护盾增加等于所施放法术等级的充能。奥术护盾激活时，该生物被视为优先目标。</content>
+<content contentuid="h7e7c99dagd015g43c3ga8f7gf343e0e62e3e" version="2">投射守御</content>
+<content contentuid="hab452074g482eg41fbga327gd4a52aacbc65" version="2">当附近的一名盟友即将受到伤害，且你拥有激活的&lt;LSTag Type="Status" Tooltip="ARCANE_WARD"&gt;奥术护盾&lt;/LSTag&gt;时，你可以利用你的护盾来减少他们受到的伤害。</content>
+<content contentuid="h4d1b7459g0898g4a36gbc5agff976b5c9266" version="2">投射守御</content>
+<content contentuid="h7d79ac57g2651g45cdg9540g8330de6c9b21" version="3">当附近的一名盟友即将受到伤害时，使用你的&lt;LSTag Type="Passive" Tooltip="ArcaneWard"&gt;奥术护盾&lt;/LSTag&gt;，将伤害减少等于护盾充能数的量。之后，你的奥术护盾失去1点充能。</content>
+<content contentuid="h4d1b7459g0898g4a36gbc5agff976b5c9267" version="2">奥术守御</content>
+<content contentuid="h7d79ac57g2651g45cdg9540g8330de6c9b22" version="3">当你即将受到伤害时，使用你的&lt;LSTag Type="Passive" Tooltip="ArcaneWard"&gt;奥术护盾&lt;/LSTag&gt;，将伤害减少等于护盾充能数的量。之后，你的奥术护盾失去1点充能。</content>
+<content contentuid="h7e7c99dagd015g43c3ga8f7gf3dd2f5d645f" version="2">攻击性防护</content>
+<content contentuid="hab452074g482eg41fbga327gd4ss3f6d4588" version="2">造成伤害会使你的&lt;LSTag Type="Status" Tooltip="ARCANE_WARD"&gt;奥术护盾&lt;/LSTag&gt;获得1点充能。</content>
+<content contentuid="h7e7c99dagd015g43c3ga8f7gf322d5f46s89" version="2">反击报复</content>
+<content contentuid="hab452074g482eg41fbga327gd4s399dfjd33" version="2">当你受到伤害时，会对攻击者造成等同于你剩余&lt;LSTag Type="Status" Tooltip="ARCANE_WARD"&gt;奥术护盾&lt;/LSTag&gt;充能数的力场伤害。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">EVOKER</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec00000" version="1">元素使</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5eczzzzz" version="1">元素如忠侣般回应你的召唤。无论火焰、风暴、岩石还是潮汐，皆成为你奥术造诣的延伸。</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec00001" version="1">元使联结</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec0000a" version="1">获得召唤四种&lt;LSTag Type="Spell" Tooltip="Target_SummonElementalContainer"&gt;元素生物&lt;/LSTag&gt;之一的能力。每种元素生物都会随你的法师等级成长。</content>
+<content contentuid="he5dcbff7g0ca2g46ffgb2cdgcb7f29715ada" version="2">召唤元素生物</content>
+<content contentuid="h1b7cc2f8g18b3g4532gaeacg900ab90fb8e2" version="2">弯折位面之间的屏障，迫使其吐出一名元素盟友，随你而行并为你作战。</content>
+<content contentuid="h5492f279g48bcg4389g875cg8f20255064b7" version="2">召唤元素生物：气</content>
+<content contentuid="h0adad6dagc390g4460g926fga076481f4a17" version="7">召唤一名可以使敌人&lt;LSTag Type="Status" Tooltip="SHOCKED"&gt;感电&lt;/LSTag&gt;的气元素。随着你作为元素使升级，该元素也会与你一同变强。</content>
+<content contentuid="h46e29875g0cc2g4dfdgbe48g53c684017c60" version="2">召唤元素生物：土</content>
+<content contentuid="h693c9a37g938eg485cgbd7eg399f46fa4e50" version="11">召唤一名土元素，可在重击敌人时创造黏稠泥地表面。随着你作为元素使升级，该元素也会与你一同变强。</content>
+<content contentuid="h16e0960bg5758g478bga682g986ced8af811" version="2">召唤元素生物：火</content>
+<content contentuid="h4fb964c2gc61ag4371g913ag7804944b7236" version="7">召唤一名可以使敌人&lt;LSTag Type="Status" Tooltip="BURNING"&gt;燃烧&lt;/LSTag&gt;的火元素。随着你作为元素使升级，该元素也会与你一同变强。</content>
+<content contentuid="hce53144cgef89g4664g8a99gd61a7911eb7d" version="2">召唤元素生物：水</content>
+<content contentuid="hfafe6326gba8ag4f0dg87ffg9d96c29b91d8" version="8">召唤一名水元素，能够向敌人施加寒冷惩罚。随着你作为元素使升级，该元素也会与你一同变强。</content>
+<content contentuid="h99e91a28gd1cfg4a52ga069g0872099b22ee" version="2">原初烈风</content>
+<content contentuid="h9e31d18eg4ac4g494fg815agb0df292cdbbc" version="6">噼啪作响的风暴烈风环绕你，重击附近生物并使其&lt;LSTag Type="Status" Tooltip="SHOCKED"&gt;感电&lt;/LSTag&gt;。</content>
+<content contentuid="hf27103b5gb236g48f3ga86egd8da8db1431a" version="2">震地打击</content>
+<content contentuid="hec17c9dbgb32cg46b0gad56gb0c7dc21eb27" version="4">如石板般砸下双臂，粉碎附近生物，并可能将其推开[1]且击倒为&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;。</content>
+<content contentuid="51a9b0aeb5c646dsedf5e65f539ff5ec00001" version="1">召唤元素</content>
+<content contentuid="h6a2bf69fg45d1g432cg8e57g5f3ce777a77d" version="1">&lt;LSTag Type="Status" Tooltip="FROSTBITE"&gt;寒冻&lt;/LSTag&gt;目标受到双倍伤害。</content>
+<content contentuid="he5ac56ebgebf3g4e73gbdf7g8129c98c51cb" version="2">疗愈雾气</content>
+<content contentuid="h385e6616ge372g41c5g9c2egb9c23e59e3e0" version="2">召唤一团治疗雾气，恢复一个你能看见的盟友的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec00002" version="1">撕裂元素</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec0000b" version="1">根据你当前召唤的&lt;LSTag Type="Spell" Tooltip="Target_SummonElementalContainer"&gt;元素生物&lt;/LSTag&gt;，当你指定敌人或物品为目标时，无视其对应伤害类型的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec00003" version="1">引导注魔</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec0000c" version="1">根据你当前召唤的&lt;LSTag Type="Spell" Tooltip="Target_SummonElementalContainer"&gt;元素生物&lt;/LSTag&gt;，你额外造成1d4点其对应类型的伤害。此加值不适用于副手武器造成的伤害。此外，你的每个元素生物都学会一个新动作。</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec00004" version="1">原初守护</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec0000d" version="1">根据你当前召唤的&lt;LSTag Type="Spell" Tooltip="Target_SummonElementalContainer"&gt;元素生物&lt;/LSTag&gt;，你获得其对应伤害类型的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec00005" version="1">平行回响</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec0000e" version="1">根据你当前召唤的&lt;LSTag Type="Spell" Tooltip="Target_SummonElementalContainer"&gt;元素生物&lt;/LSTag&gt;，当你受到其对应类型的伤害时，会将其作为力场伤害反射给攻击者。此外，你的每个元素生物都学会一个新动作。</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec00006" version="1">原初汇聚</content>
+<content contentuid="51a9b0aeb5c646d7a60393a2c39ff5ec0000f" version="1">你可以一次性召唤全部四种&lt;LSTag Type="Spell" Tooltip="Target_SummonElementalContainer"&gt;元素生物&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">LUMINAL CONFLUENCE</content>
+<content contentuid="h727905b8g38bdg4c23gb9dcgdf7dce904ee9" version="1">塑能学派</content>
+<content contentuid="he03bcffeg9447g47cfgbe07g4ef50cb2606d" version="1">作为一名塑能师，你无惧地穿行于自己召唤的无拘混沌之中，这神秘风暴仅凭你手腕一挥即可掌控。</content>
+<content contentuid="h445d84b5g0c9bg4349g8c4bg54f039bb4054" version="2">法术塑形</content>
+<content contentuid="h41e528e7gd77ag42b1g883bgc9b31037c8bd" version="3">在你直接施放的范围型伤害法术中创造安全区域，盟友不会因此受到伤害。</content>
+<content contentuid="h9aee3403g58c0g4c53g8ca6g38914f493837" version="6">爆发施法</content>
+<content contentuid="hcbb5a5cfg7df0g412cga4a4g3c5b855adf87" version="6">当你施放一个需要进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;的法术时，检定具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h9aee3403g58c0g4c53g8ca6g380393800051" version="6">超然施法</content>
+<content contentuid="hcbb5a5cfg7df0g412cga4a4g3c6s6d50005a" version="6">每当你施放一个法术时，恢复1点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能。此效果仅在消耗了至少一个&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;时才会触发。</content>
+<content contentuid="h9aee3403g58c0g4c53g8ca6g38914f4f8164" version="2">引动魔网</content>
+<content contentuid="hcbb5a5cfg7df0g412cga4a4g3c5b855d728f" version="4">你将你的&lt;LSTag Tooltip="AbilityModifier"&gt;智力调整值&lt;/LSTag&gt;加入你施放法术的伤害掷骰中。</content>
+<content contentuid="h9aee3403g58c0g4c53g8ca6g3891666d454d" version="2">爆炸领悟</content>
+<content contentuid="hcbb5a5cfg7df0g412cga4a4g3c5b22d5f978" version="4">当你用法术造成伤害时，目标周围[1]范围内的所有敌人都会受到等于你的&lt;LSTag Tooltip="AbilityModifier"&gt;智力调整值&lt;/LSTag&gt;的力场伤害。</content>
+<content contentuid="h9aee3403g58c0g4c53g8ca6g3891622d564d" version="2">学者专注</content>
+<content contentuid="hcbb5a5cfg7df0g412cga4a4g3c5b22ss9df7" version="4">你每回合施放的第一个法术不消耗&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;或&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">NECROMANCER</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe15f1" version="1">辉光汇流</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s5ef45" version="2">毕生的研究使你掌握了元素之力。它们在你指尖显现、消散又汇聚，每次都会留下一道残迹——可塑、可变，并静待你的号令。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52000000" version="2">元素侍者</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54600000z" version="2">当你使用法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;对敌人造成元素伤害时，会生成一个与所造成伤害类型对应的元素残迹。&lt;br&gt;&lt;br&gt;元素残迹会以不同方式强化你的法术与戏法，具体效果取决于你当前拥有的元素残迹类型。此效果可随时切换。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;启用该效果期间，将不会生成新的元素残迹。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;&lt;LSTag Type="Status" Tooltip="ElementalConcierge_Description"&gt;效果列表&lt;/LSTag&gt;</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546zzzzzz" version="1">&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;元素侍者效果：&lt;br&gt;&lt;br&gt;酸蚀残迹：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_ACID"&gt;效果&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;寒冷残迹：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_COLD"&gt;效果&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;火焰残迹：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_FIRE"&gt;效果&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;力场残迹：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_FORCE"&gt;效果&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;闪电残迹：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_LIGHTNING"&gt;效果&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;黯蚀残迹：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_NECROTIC"&gt;效果&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;毒素残迹：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_POISON"&gt;效果&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;灵能残迹：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_PSYCHIC"&gt;效果&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;光耀残迹：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_RADIANT"&gt;效果&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;雷鸣残迹：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_THUNDER"&gt;效果&lt;/LSTag&gt;</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe1502" version="2">辉光转化</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s5ef0b" version="2">获得能力：消耗1点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能，生成一个你选择的元素残迹。此外，你也可以使用&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;创造一片元素地形、传送到你能看见的位置，或与一名盟友交换位置。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe15z2" version="2">辉光转化</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s5efzb" version="2">生成一个你选择的元素残迹。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe01z2" version="2">辉光转化：酸蚀</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s50azb" version="2">生成一个&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_ACID"&gt;酸蚀残迹&lt;/LSTag&gt;。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe02z2" version="2">辉光转化：寒冷</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s50bzb" version="2">生成一个&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_COLD"&gt;寒冷残迹&lt;/LSTag&gt;。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe03z2" version="2">辉光转化：火焰</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s50czb" version="2">生成一个&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_FIRE"&gt;火焰残迹&lt;/LSTag&gt;。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe04z2" version="2">辉光转化：力场</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s50dzb" version="2">生成一个&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_FORCE"&gt;力场残迹&lt;/LSTag&gt;。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe05z2" version="2">辉光转化：闪电</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s50ezb" version="2">生成一个&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_LIGHTNING"&gt;闪电残迹&lt;/LSTag&gt;。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe06z2" version="2">辉光转化：黯蚀</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s50fzb" version="2">生成一个&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_NECROTIC"&gt;黯蚀残迹&lt;/LSTag&gt;。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe07z2" version="2">辉光转化：毒素</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s50gzb" version="2">生成一个&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_POISON"&gt;毒素残迹&lt;/LSTag&gt;。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe08z2" version="2">辉光转化：灵能</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s50hzb" version="2">生成一个&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_PSYCHIC"&gt;灵能残迹&lt;/LSTag&gt;。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe09z2" version="2">辉光转化：光耀</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s50izb" version="2">生成一个&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_RADIANT"&gt;光耀残迹&lt;/LSTag&gt;。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe10z2" version="2">辉光转化：雷鸣</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s50jzb" version="2">生成一个&lt;LSTag Type="Status" Tooltip="ELEMENTALSTAIN_THUNDER"&gt;雷鸣残迹&lt;/LSTag&gt;。</content>
+<content contentuid="h5fe29df0g88d9g4dfeg9b60g81fa93a2a315" version="2">辉光地形</content>
+<content contentuid="h5c1aa55eg7ec0g462cg922fgc9bdbf0pap54" version="2">生成一片你选择的元素地形。</content>
+<content contentuid="h5fe29df0g88d9g4dfeg9b60g81fa93a00001" version="2">辉光地形：火焰</content>
+<content contentuid="h5c1aa55eg7ec0g462cg922fgc9bdbf00000a" version="2">在你选择的区域生成一片火焰地形。</content>
+<content contentuid="h5fe29df0g88d9g4dfeg9b60g81fa93a00002" version="2">辉光地形：寒冰</content>
+<content contentuid="h5c1aa55eg7ec0g462cg922fgc9bdbf00000b" version="2">在你选择的区域生成一片寒冰地形。</content>
+<content contentuid="h5fe29df0g88d9g4dfeg9b60g81fa93a00003" version="2">辉光地形：毒素</content>
+<content contentuid="h5c1aa55eg7ec0g462cg922fgc9bdbf00000c" version="2">在你选择的区域生成一片毒素地形。</content>
+<content contentuid="h5fe29df0g88d9g4dfeg9b60g81fa93a00004" version="2">辉光地形：水</content>
+<content contentuid="h5c1aa55eg7ec0g462cg922fgc9bdbf00000d" version="2">在你选择的区域生成一片水域地形。</content>
+<content contentuid="h5fe29df0g88d9g4dfeg9b60g81fa93a00005" version="2">辉光地形：通电水域</content>
+<content contentuid="h5c1aa55eg7ec0g462cg922fgc9bdbf00000e" version="2">在你选择的区域生成一片通电水域地形。</content>
+<content contentuid="h5fe29df0g88d9g4dfeg9b60g81fa93a4b183" version="2">辉光跃迁</content>
+<content contentuid="h5c1aa55eg7ec0g462cg922fgc9bdbf06ede2" version="2">传送到你能看见的区域，或与一名盟友交换位置。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe1503" version="2">残迹印记</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s5ef0c" version="2">当你消耗一个激活中的元素残迹时，有50%几率不会实际消耗它。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe1504" version="2">辉光狂乱</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s5ef0d" version="2">获得能力：消耗你的元素残迹对一名敌人造成1d12点伤害。伤害的数值与类型会根据你当前拥有的元素残迹数量和种类而提升。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe15z4" version="2">辉光狂乱</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s5efzd" version="2">消耗所有元素残迹，对一名敌人造成伤害。伤害数值会根据你当前拥有的元素残迹数量而提升。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe1505" version="2">魔网行者远征</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s5ef0e" version="2">每回合一次，当你生成一个元素残迹时，有可能额外随机生成一种元素残迹。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe1506" version="2">辉光创生</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s5ef0f" version="2">获得能力：消耗所有元素残迹，对[1]范围内所有敌人造成1d8点伤害。伤害的数值与类型会根据你当前拥有的元素残迹数量和种类而提升。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52fe15z6" version="2">辉光创生</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef546s5efzf" version="2">消耗所有元素残迹，对[1]范围内所有敌人造成伤害。伤害数值会根据你当前拥有的元素残迹数量而提升。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52010001" version="2">酸蚀残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54601000a" version="2">你下一次通过法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成的伤害，会使目标的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;降低2，持续至其下一回合结束。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;必须启用&lt;LSTag Type="Passive" Tooltip="ElementalConcierge"&gt;元素侍者&lt;/LSTag&gt;才能使用此效果。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52010002" version="2">寒冷残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54601000b" version="2">你下一次通过法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成的伤害，会使目标的&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;减半，持续至其下一回合结束。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;必须启用&lt;LSTag Type="Passive" Tooltip="ElementalConcierge"&gt;元素侍者&lt;/LSTag&gt;才能使用此效果。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52010003" version="2">火焰残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54601000c" version="2">你下一次通过法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成的伤害，会使目标触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的掷骰数值减少1。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;必须启用&lt;LSTag Type="Passive" Tooltip="ElementalConcierge"&gt;元素侍者&lt;/LSTag&gt;才能使用此效果。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52010004" version="2">力场残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54601000d" version="2">你下一次通过法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成的伤害，将无视目标所有形式的伤害&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;必须启用&lt;LSTag Type="Passive" Tooltip="ElementalConcierge"&gt;元素侍者&lt;/LSTag&gt;才能使用此效果。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52010005" version="2">闪电残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54601000e" version="2">你下一次通过法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成的伤害，将使目标无法使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;，持续至其下一回合结束。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;必须启用&lt;LSTag Type="Passive" Tooltip="ElementalConcierge"&gt;元素侍者&lt;/LSTag&gt;才能使用此效果。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52010006" version="2">黯蚀残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54601000f" version="2">你下一次通过法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成的伤害，将使目标无法恢复&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;，持续至其下一回合结束。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;必须启用&lt;LSTag Type="Passive" Tooltip="ElementalConcierge"&gt;元素侍者&lt;/LSTag&gt;才能使用此效果。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52010007" version="2">毒素残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54601000g" version="2">你下一次通过法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成的伤害，将使目标的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;，持续至其下一回合结束。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;必须启用&lt;LSTag Type="Passive" Tooltip="ElementalConcierge"&gt;元素侍者&lt;/LSTag&gt;才能使用此效果。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52010008" version="2">灵能残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54601000h" version="2">你下一次通过法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成的伤害，将使目标的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;，持续至其下一回合结束。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;必须启用&lt;LSTag Type="Passive" Tooltip="ElementalConcierge"&gt;元素侍者&lt;/LSTag&gt;才能使用此效果。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52010009" version="2">光耀残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54601000i" version="2">你下一次以盟友为目标施放的法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;将恢复目标的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。所恢复的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;数量随你的等级提升。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;必须启用&lt;LSTag Type="Passive" Tooltip="ElementalConcierge"&gt;元素侍者&lt;/LSTag&gt;才能使用此效果。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52010010" version="2">雷鸣残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54601000j" version="2">你下一次通过法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成的伤害，将使目标无法说话，从而阻止其施放含有言语成分的法术，持续至其下一回合结束。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;必须启用&lt;LSTag Type="Passive" Tooltip="ElementalConcierge"&gt;元素侍者&lt;/LSTag&gt;才能使用此效果。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es520100z1" version="2">酸蚀残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef5460100za" version="2">受影响生物的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;降低2，持续至其下一回合结束。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es520100z2" version="2">寒冷残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef5460100zb" version="2">受影响生物的&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;减半，持续至其下一回合结束。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es520100z5" version="2">闪电残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef5460100ze" version="2">受影响生物无法使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;，持续至其下一回合结束。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es520100z6" version="2">黯蚀残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef5460100zf" version="2">受影响生物无法恢复&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;，持续至其下一回合结束。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es520100z7" version="2">毒素残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef5460100zg" version="2">受影响生物的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;，持续至其下一回合结束。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es520100z8" version="2">灵能残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef5460100zh" version="2">受影响生物的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;，持续至其下一回合结束。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52010z10" version="2">雷鸣残迹</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef5460100zj" version="2">受影响生物无法说话，从而无法施放含有言语成分的法术，持续至其下一回合结束。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52000001" version="2">腐蚀丝线</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54600000a" version="2">触碰一名生物，将一道高浓度酸性细丝注入其体内。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52000002" version="2">寒冰碎片</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54600000b" version="2">向一名生物发射一片锋利的冰晶。若目标本回合已移动过，则造成的伤害提升。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52000003" version="2">余烬长枪</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54600000c" version="2">向前方直线投射一道灼热火焰长枪，对路径上的所有生物造成火焰伤害。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52000004" version="2">以太脉冲</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54600000d" version="2">在短锥形范围内释放一股压缩力场，造成力场伤害并将生物推开[1]距离。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52000005" version="2">电弧闪击</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54600000e" version="2">向一名生物释放一道噼啪作响的闪电，造成闪电伤害。该电弧会跳跃至附近另一名敌人，造成减半的伤害。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52000006" version="2">墓穴之触</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54600000f" version="2">通过手掌引导黯蚀能量，对所触碰的生物造成伤害。你恢复等同于所造成伤害值的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52000007" version="2">剧毒喷发</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54600000g" version="2">向周围喷射剧毒毒素，对[1]范围内的生物造成伤害，并使其下一回合的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52000008" version="2">心灵剥蚀</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54600000h" version="2">猛烈冲击一名生物的心智，使其对周遭环境的认知崩解。若目标豁免检定失败，将陷入持续一回合的&lt;LSTag Type="Status" Tooltip="MADNESS"&gt;疯狂&lt;/LSTag&gt;状态。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52000009" version="2">棱彩射线</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54600000i" version="2">向一名生物发射一道光耀光束。若目标豁免检定失败，将在一回合内处于&lt;LSTag Type="Status" Tooltip="BLINDED"&gt;目盲&lt;/LSTag&gt;状态。</content>
+<content contentuid="hc31dc575g4407g476as65d4f58es52000010" version="2">共鸣爆震</content>
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef54600000j" version="2">在一名生物周围释放一道雷鸣般的冲击波，对其[1]范围内的生物造成伤害，并将其向后推[2]距离。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">SCHOLARLY ACUMEN</content>
+<content contentuid="hc31dc575g4407g4761gb859g32a5960e693a" version="1">死灵学派</content>
+<content contentuid="h882cb4d7g2c6ag47d3g998dgaca2f619e3e7" version="2">在邪恶的召唤之中，你安然行走在死亡的阴影下，将那里视作家园，无视生者的界限。</content>
+<content contentuid="h89c2a75ag2f4fg4d83g9e66g81575b95f1c4" version="2">死灵学徒</content>
+<content contentuid="h699f408ag3943g45bcga13cg10548238165a" version="2">对敌人造成伤害将永久对其施加&lt;LSTag Type="Status" Tooltip="CRAWLING_GNAW_SWITCH"&gt;蠕行啃咬&lt;/LSTag&gt;效果。</content>
+<content contentuid="h2f479431gb8d1g41e5g890dg59ddd0becf9c" version="2">饮命者</content>
+<content contentuid="he6ee1384geb80g45fbg8d56gbf7262d63153" version="1">当你使用法术造成伤害时，你恢复等同于总伤害值一半的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="h9aee3403g58c0g4c53g8ca6g380393800072" version="6">先发暴行</content>
+<content contentuid="hcbb5a5cfg7df0g412cga4a4g3c6s6d50007b" version="6">在任何战斗遭遇开始时，你立即召唤一名死亡牧者。此外，你获得&lt;LSTag Type="Spell" Tooltip="Target_BindUndead"&gt;束缚亡灵&lt;/LSTag&gt;的能力。</content>
+<content contentuid="h89c2a75ag2f4fg4d83g9e66g81575b900001" version="2">束缚亡灵</content>
+<content contentuid="h699f408ag3943g45bcga13cg10548230000a" version="2">束缚一个亡灵生物以魔法控制其意志。被束缚的亡灵保留其作为亡灵时的所有能力。&lt;LSTag Type="Status" Tooltip="Tooltip_Dangerous_Encounter"&gt;危险&lt;/LSTag&gt;和&lt;LSTag Type="Passive" Tooltip="Fatal_Encounter"&gt;致命&lt;/LSTag&gt;生物无法被束缚。</content>
+<content contentuid="h89c2a75ag2f4fg4d83g9e66g81575b9000z1" version="1">被束缚的亡灵</content>
+<content contentuid="h699f408ag3943g45bcga13cg1054823000za" version="1">受影响的生物已被附近的死灵法师重新唤醒，其灵魂现已归属于新的主人。</content>
+<content contentuid="h9aee3403g58c0g4c53g8ca6g380393800071" version="6">唤起地狱</content>
+<content contentuid="hcbb5a5cfg7df0g412cga4a4g3c6s6d50007a" version="6">在任何战斗遭遇开始时，你周围[1]范围内的所有合适尸体都将被复活为不死生物。</content>
+<content contentuid="hcaab1c71g330cg4860g8ceeg443b4a5b3fd6" version="2">亡者使徒</content>
+<content contentuid="h2ad29575gfd7cg4566g8445g7594ca37780e" version="1">在战斗中，你周围[1]范围内的所有友方不死生物，其&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害获得等同于你的&lt;LSTag Tooltip="AbilityModifier"&gt;智力调整值&lt;/LSTag&gt;的加值。</content>
+<content contentuid="h9aee3403g58c0g4c53g8ca6g3803922d6f45" version="6">死亡支配</content>
+<content contentuid="hcbb5a5cfg7df0g412cga4a4g3c6s6ddd69f8" version="6">你的&lt;LSTag Type="Status" Tooltip="ZOMBIE_DECAY"&gt;新生僵尸&lt;/LSTag&gt;现在持续至战斗结束，而非三回合。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">PASSIVES</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0fe63800001" version="6">学者敏锐</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0fe6380000a" version="6">在战斗中，每个你的回合开始时，你获得一个学者敏锐。学者敏锐会为你分配各种任务，完成这些任务可以加深你对奥术的理解。完成任务后，你将恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000111" version="6">学者敏锐：已完成</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000zzz" version="6">由于完成了指定的研究，你恢复了一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000001" version="6">学者敏锐：火焰</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000002" version="6">学者敏锐：寒冷</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000003" version="6">学者敏锐：闪电</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000004" version="6">学者敏锐：雷鸣</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000005" version="6">学者敏锐：力场</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000006" version="6">学者敏锐：黯蚀</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000007" version="6">学者敏锐：毒素</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000008" version="6">学者敏锐：心灵</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000009" version="6">学者敏锐：光耀</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000010" version="6">学者敏锐：强酸</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0000000000a" version="6">造成[1]后，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000011" version="6">学者敏锐：奥术涌流</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0000000000b" version="6">本回合你免费恢复了一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000012" version="6">学者敏锐：凡人之躯</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0000000000c" version="6">当你造成击杀或打出&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000013" version="6">学者敏锐：变化系</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0000000000d" version="6">当你施放变化系法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000014" version="6">学者敏锐：防护系</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0000000000e" version="6">当你施放防护系法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000015" version="6">学者敏锐：咒法系</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0000000000f" version="6">当你施放咒法系法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000016" version="6">学者敏锐：预言系</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0000000000g" version="6">当你施放预言系法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000017" version="6">学者敏锐：惑控系</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0000000000h" version="6">当你施放附魔系法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000018" version="6">学者敏锐：塑能系</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0000000000i" version="6">当你施放塑能系法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000019" version="6">学者敏锐：幻术系</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0000000000j" version="6">当你施放幻术系法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e00000000020" version="6">学者敏锐：死灵系</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0000000000k" version="6">当你施放死灵系法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;的充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0fe63800002" version="6">高等敏锐</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0fe6380000b" version="6">完成你的&lt;LSTag Type="Passive" Tooltip="Scholarly_Acumen"&gt;学者敏锐&lt;/LSTag&gt;现在会恢复两次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能。</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0fe63800003" version="6">卓越敏锐</content>
+<content contentuid="5a0a8be93f0843769764a34a3e0fe6380000c" version="6">完成你的&lt;LSTag Type="Passive" Tooltip="Scholarly_Acumen"&gt;学者敏锐&lt;/LSTag&gt;现在会恢复三次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e00012" version="6">奥术之线</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e0000l" version="6">在魔法的织锦之中，你作为影响力的编织者而存在。&lt;br&gt;在这份知识之中，不朽的力量得以显现。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800001" version="6">奥术干扰</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000a" version="6">获得能力：通过消耗一次&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;和一点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;，打断任意法术的施放。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Status" Tooltip="Tooltip_Dangerous_Encounter"&gt;危险&lt;/LSTag&gt;和&lt;LSTag Type="Passive" Tooltip="Fatal_Encounter"&gt;致命&lt;/LSTag&gt;生物的法术无法被反制。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000z1" version="6">奥术干扰</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000za" version="6">打断一个正在施放的法术。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Status" Tooltip="Tooltip_Dangerous_Encounter"&gt;危险&lt;/LSTag&gt;和&lt;LSTag Type="Passive" Tooltip="Fatal_Encounter"&gt;致命&lt;/LSTag&gt;生物的法术无法被反制。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800002" version="6">奥术回响</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000b" version="6">当你被基于近战的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;造成伤害时，释放一道冲击波，将附近的敌人击退[1]距离。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800003" version="6">奥术护盾</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000c" version="6">当你处于&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;状态时，对钝击、穿刺和挥砍伤害获得&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800004" version="6">羽落恩典</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000d" version="6">在[1]范围内释放一个光环，使你和附近的盟友获得&lt;LSTag Type="Status" Tooltip="FEATHERFALL"&gt;羽落术&lt;/LSTag&gt;的效果。如果盟友移出光环范围，该效果将持续一轮。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000z4" version="6">羽落恩典</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000zd" version="6">受影响的生物在[1]范围内释放一个光环，使其自身和附近的盟友获得&lt;LSTag Type="Status" Tooltip="FEATHERFALL"&gt;羽落术&lt;/LSTag&gt;的效果，保护他们免受所有非致命坠落伤害。&lt;br&gt;&lt;br&gt;如果盟友移出光环范围，该效果将持续一轮。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000y4" version="6">羽落恩典</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000yd" version="6">受影响的生物具有&lt;LSTag Type="Status" Tooltip="FEATHERFALL"&gt;羽落术&lt;/LSTag&gt;的效果，保护他们免受所有非致命坠落伤害。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800005" version="6">神性敕令</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000e" version="6">每次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后，获得三颗随机的&lt;LSTag Tooltip="PortentDie"&gt;预兆骰子&lt;/LSTag&gt;。在白天，你可以消耗一次&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;和一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能，将你附近任何&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;的结果改为你的其中一颗预兆骰子的点数。&lt;br&gt;&lt;br&gt;每颗预兆骰子只能使用一次，你在一天结束时失去所有未使用的预兆骰子。当你进行&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;时，你将获得关于已使用骰子的预言。完成这些预言即可恢复它们。</content>
+<content contentuid="h4b4bbc7bg94e1g44d9g98aeg8cbd853345cc" version="2">将附近一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;的结果改为[1]。检定的加值和减值仍然计入最终结果。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800006" version="6">元素反冲</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000f" version="6">当敌人对你的&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;检定失败时，你可以使用你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;，以&lt;LSTag Type="Spell" Tooltip="Target_ShockingGrasp"&gt;电爪&lt;/LSTag&gt;进行反击。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000z6" version="6">元素反冲</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000zf" version="6">当敌人对你的&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;检定失败时，以&lt;LSTag Type="Spell" Tooltip="Target_ShockingGrasp"&gt;电爪&lt;/LSTag&gt;进行反击。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800007" version="6">附魔护卫</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000g" version="6">获得消耗1点&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能来施放&lt;LSTag Type="Spell" Tooltip="Shout_Shield_Wizard"&gt;护盾术&lt;/LSTag&gt;的能力。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000z7" version="6">奥术护盾</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800008" version="6">火焰反击</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000h" version="6">当敌人对你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，你可以使用你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;，以&lt;LSTag Type="Spell" Tooltip="Projectile_FireBolt"&gt;火球术&lt;/LSTag&gt;进行反击。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000z8" version="6">火焰反击</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000zh" version="6">当敌人对你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，以&lt;LSTag Type="Spell" Tooltip="Projectile_FireBolt"&gt;火球术&lt;/LSTag&gt;进行反击。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800009" version="6">幻影迷象</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000i" version="6">在任何战斗遭遇开始时，立即获得&lt;LSTag Type="Status" Tooltip="MIRROR_IMAGE_1"&gt;镜像术&lt;/LSTag&gt;的效果。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800010" version="6">奥术洞察</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000j" version="6">你在基于&lt;LSTag Tooltip="Intelligence"&gt;智力&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，你在所有基于&lt;LSTag Tooltip="Charisma"&gt;魅力&lt;/LSTag&gt;的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;上加入你的&lt;LSTag Tooltip="AbilityModifier"&gt;智力调整值&lt;/LSTag&gt;。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800011" version="6">奥秘超控</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000k" version="6">你对敌人或物体造成伤害时，无视目标的元素&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800012" version="6">增强戏法</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000l" version="6">当你使用&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成伤害时，额外造成等于你&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;两倍的伤害。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800013" version="6">增强奥术</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000m" version="6">你施放的法术获得伤害加值，数值等于所消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;等级的4倍。当以单次法术向一个生物发射多个投射物时，仅有第一个投射物会获得此额外伤害。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800014" version="6">法术之刃</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000n" version="6">获得在你与武器之间建立&lt;LSTag Type="Spell" Tooltip="Shout_WeaponBond"&gt;奥术联结&lt;/LSTag&gt;的能力，在每次击杀敌人或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能。</content>
+<content contentuid="h965341dcg56d8g4869g9f1egc1ad2275e37d" version="2">奥术联结</content>
+<content contentuid="h7e10fe1ag6935g4055gb5eegbf2474a5e0f8" version="5">你的近战或远程武器变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用你的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法能力&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每回合一次，当你使用联结武器击杀敌人或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能。</content>
+<content contentuid="h965341dcg56d8g4869g9f1egc1ad227ff254" version="2">奥术联结（近战）</content>
+<content contentuid="h7e10fe1ag6935g4055gb5eegbf2474aff6s5" version="5">你的近战武器变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用你的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法能力&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每回合一次，当你使用联结武器击杀敌人或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能。</content>
+<content contentuid="h965341dcg56d8g4869g9f1egc1ad227ss987" version="2">奥术联结（远程）</content>
+<content contentuid="h7e10fe1ag6935g4055gb5eegbf2474a12154" version="5">你的远程武器变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用你的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法能力&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每回合一次，当你使用联结武器击杀敌人或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能。</content>
+<content contentuid="hcf8ca805g526fg4d57gbe2bg4a765087483c" version="2">奥术联结</content>
+<content contentuid="hbb94f893g8fd0g414fg97dfg28ffbda5c54c" version="3">受影响的武器已变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用其持有者的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法能力&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每回合一次，当你使用联结武器击杀敌人或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800015" version="6">法术重生</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000o" version="6">当你击杀敌人或对敌人造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能。此效果每回合可触发一次。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800016" version="6">法术如潮</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000p" version="6">战斗中，每三回合恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能。</content>
+<content contentuid="hb117050dg0016g4833g87f0g8d61406a922o" version="6">法术如潮</content>
+<content contentuid="h893450deg4af3g43f4gad83g7b3589123a41" version="6">当此状态结束时，受影响的生物将恢复一次&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800018" version="6">心灵遥感</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000r" version="6">获得&lt;LSTag Type="Spell" Tooltip="Target_TelekineticPush"&gt;心灵遥推&lt;/LSTag&gt;和&lt;LSTag Type="Spell" Tooltip="Target_TelekineticPull"&gt;心灵遥拉&lt;/LSTag&gt;。每回合一次，你可以将其中任意一个作为免费动作使用。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800z18" version="6">心灵遥推</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000zr" version="6">将目标推离你[1]距离。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800y18" version="6">心灵遥拉</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000yr" version="6">将目标拉向你[1]距离。</content>
+<content contentuid="h50e3d7edg5f31g4a30gb3ecga03a7389a454" version="6">战斗魔法</content>
+<content contentuid="h66fbaf70g36bcg4313g969fgfabc9b4123a4" version="6">在进行一次近战&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或施放一个法术后，你可以将&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;作为&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;施放。此能力可随时切换开启或关闭状态。</content>
+<content contentuid="hb117050dg0016g4833g87f0g8d614069a454" version="6">战斗魔法</content>
+<content contentuid="h893450deg4af3g43f4gad83g7b358919a999" version="6">受影响的生物可将&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;作为&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;施放。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800019" version="6">法师澄明</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000s" version="6">当你消耗&lt;LSTag Type="ActionResource" Tooltip="ArcaneRecoveryPoint"&gt;奥术回想&lt;/LSTag&gt;充能来恢复&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;时，你在施放法术和戏法的伤害骰上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。优势的持续时间等于所恢复法术位的环数。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800z19" version="6">法师澄明</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca8000zs" version="6">受影响的生物在施放法术和戏法的伤害骰上具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca800020" version="6">编织精准</content>
+<content contentuid="772cd70f49274c7596988bf90e992ca80000t" version="6">施放法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;时，触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的点数降低1点。</content>
+
+<content contentuid="h882cb4d7g2c6a65a6s48fe2s6ef5460100zi" version="2">受影响的生物恢复了&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;</content>
+</contentList>

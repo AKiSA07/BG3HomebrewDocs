@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">ROGUE</content>
+<content contentuid="hc4558204g2c77g4b58gafb293874978sf987" version="1">偷袭充能：1</content>
+<content contentuid="h098941ccgc4ecg49f2gb22923874987s9f87" version="3">你获得1点偷袭充能，使你每回合可对敌人造成额外伤害。</content>
+<content contentuid="hc4558204g2c77g4b58gafb28934jhf940493" version="1">幸运点数：3</content>
+<content contentuid="h098941ccgc4ecg49f2gb22ag92839fdij340" version="3">你获得3点幸运点数，可用于在掷骰时获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b396a454" version="1">偷袭次数</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b0ff858" version="3">本回合内你还可以使用&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;的剩余次数。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0b3a62121589" version="1">警觉</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabe4566as982" version="3">在该生物开始其下一回合前，你对其发动的&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;不会生效。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b396a845" version="1">偷袭</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b019567" version="3">对你具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;的生物造成额外[1]伤害。你必须持用一把&lt;LSTag Tooltip="Finesse"&gt;灵巧武器&lt;/LSTag&gt;才能触发偷袭。</content>
+<content contentuid="hd8a8ad84g4f65g46fdgb04dg5b91daf7f291" version="1">偷袭</content>
+<content contentuid="h23701712ge994g40bfga729g36dc38dc7c65" version="2">对你具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;的生物造成额外[1]伤害。你必须持用一把&lt;LSTag Tooltip="Finesse"&gt;灵巧武器&lt;/LSTag&gt;才能触发偷袭。</content>
+<content contentuid="h76d95144gbf2eg4c33gae0bg9661d52519e1" version="1">若你未处于&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;状态，你也可以对被相邻盟友&lt;LSTag Type="Status" Tooltip="FLANKED"&gt;威胁&lt;/LSTag&gt;的生物发动偷袭。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b39fsdff" version="1">幸运几率：属性检定</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b6asdf8" version="3">消耗一枚幸运骰，使你下一次的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此效果可随时切换开启或关闭。</content>
+<content contentuid="h6bcc3d81g5543g47fcg8f0eg863a3211b2b5" version="6">幸运几率：攻击检定</content>
+<content contentuid="h6336890cg6505g4cd5ga18fg0f06e532eb37" version="5">消耗一枚幸运骰，使你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，或迫使敌人攻击你时具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。每回合一次，当你首次造成或受到伤害时，将消耗一枚&lt;LSTag Type="ActionResource" Tooltip="LuckPoint"&gt;幸运点数&lt;/LSTag&gt;。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412a6asfd" version="1">灵活移动</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741209sd09" version="3">你能够以&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;使用&lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;疾走&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Shout_Disengage"&gt;撤离&lt;/LSTag&gt;和&lt;LSTag Type="Spell" Tooltip="Shout_Hide"&gt;躲藏&lt;/LSTag&gt;。此效果可随时切换开启或关闭。</content>
+<content contentuid="d3e15e63749c4b62b8e7760ccaw2es6f2e2f1" version="1">灵巧战术</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc72354r6we8fa" version="3">你进行的所有投掷类&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得等同于你的&lt;LSTag Tooltip="AbilityModifier"&gt;敏捷调整值&lt;/LSTag&gt;的加值。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b399ja83" version="1">幸运投掷</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b01ofk9" version="3">处于战斗中时，你在每个回合开始时有50%的几率恢复1点&lt;LSTag Type="ActionResource" Tooltip="LuckPoint"&gt;幸运点数&lt;/LSTag&gt;。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b3912779" version="1">强化偷袭</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b06a922" version="3">你每回合可以使用&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;两次。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b396a921" version="1">直觉闪避</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b03a621" version="3">当一名敌人对你成功进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，你可以使用你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;，强制该次攻击&lt;LSTag Type="Status" Tooltip="OFF_BALANCED_CRITICAL_MISS"&gt;大失败&lt;/LSTag&gt;。若敌人掷出&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;，则无法使用此反应动作。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b396a366" version="1">直觉闪避</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b03a219" version="3">当一名敌人对你成功进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，强制该次攻击&lt;LSTag Type="Status" Tooltip="OFF_BALANCED_CRITICAL_MISS"&gt;大失败&lt;/LSTag&gt;。若敌人掷出&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;，则无法使用此能力。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b3938989" version="1">卓越偷袭</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0blopoi7" version="3">你每回合可以使用&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;三次。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">ARCANE TRICKSTER</content>
+<content contentuid="hdb24b7c0g74dag4e54gb7a3gac62e6a68522" version="1">奥术诡计</content>
+<content contentuid="h25b27b77g4bc8g4944g881bg9f10basdf558" version="1">&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;在施放&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;和法术时也能触发。此外，当你处于&lt;LSTag Type="Spell" Tooltip="Shout_Hide"&gt;躲藏&lt;/LSTag&gt;状态时施放戏法或法术，不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;状态。</content>
+<content contentuid="hd8a8ad84g4f65g46fdgb04dg5b91dafss5f8" version="1">奥术偷袭</content>
+<content contentuid="h23701712ge994g40bfga729g36dc38dss354" version="2">对你具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;的生物额外造成[1]。若你施展的是&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;或法术，则偷袭将改为造成力场伤害，且不需要优势。你必须持用一把&lt;LSTag Tooltip="Finesse"&gt;灵巧武器&lt;/LSTag&gt;才能触发偷袭。</content>
+<content contentuid="hae3fe1d9geac1g4c8bga1ceg4c711da0beba" version="1">诡术祝福</content>
+<content contentuid="hdb24b7c0g74dag4e54gb7a3gac62ec5ca246" version="1">使你自己或另一生物获得&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态，并在基于&lt;LSTag Tooltip="Dexterity"&gt;敏捷&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;上具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="hbb9315bcgddeag441cga98age71e88bc04ad" version="2">诡术祝福</content>
+<content contentuid="h25b27b77g4bc8g4944g881bg9f10bb390cee" version="1">受影响的生物在基于敏捷的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;上具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="hdb24b7c0g74dag4e54gb7a3gac6a6666a248" version="1">光影诡计</content>
+<content contentuid="h25b27b77g4bc8g4944g881bg9f66699a8d21" version="1">针对你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;将以&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;进行。当你受到伤害时，此效果将在三回合内失效。</content>
+<content contentuid="hdb24b7c0g74dag4e54gb7a3gac66s668a248" version="1">光影诡计</content>
+<content contentuid="h25b27b77g4bc8g4944g881bg9f63s3558d21" version="1">受影响的生物迫使所有针对他们的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;以&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;进行。</content>
+<content contentuid="hdb24b7c0g74dag4e54gb7a6a6996s668a248" version="1">诡计暴露</content>
+<content contentuid="h25b27b77g4bc8g4944g881123aa3s3558d21" version="1">受影响的生物无法从&lt;LSTag Type="Passive" Tooltip="TrickoftheLight"&gt;光影诡计&lt;/LSTag&gt;中获益。</content>
+<content contentuid="hdb24b7c0g74dag4e54gb7a3adsfd3ad512ff" version="1">灵体施法</content>
+<content contentuid="h25b27b77g4bc8g4944g881bg9f6a9da99898" version="1">每回合一次，当你处于&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态时施放法术，不会消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h3b2b5d8agc531g4cb9g98b4g63c0e5637811" version="1">诡术伏击</content>
+<content contentuid="hc724a06agbd46g40e5gbdb0gbf6721f146a5" version="1">每回合一次，你可以通过使用&lt;LSTag Type="Spell" Tooltip="Target_ArcaneAmbush"&gt;奥术伏击&lt;/LSTag&gt;，以自由动作进行传送。</content>
+<content contentuid="h3b2b5d8agc531g4cb9g98b4g63c0e566a978" version="1">奥术伏击</content>
+<content contentuid="hc724a06agbd46g40e5gbdb0gbf6721f6a978" version="2">被奥术能量环绕，你传送到一个你能看见的未被占据的空间。</content>
+<content contentuid="hdb24b7c0g74dag4e54gb7a3gac3a3ad512ff" version="1">难觅施展</content>
+<content contentuid="h25b27b77g4bc8g4944g881bg9fasfda99898" version="1">在你每回合开始时，若处于可见状态，你将变为&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;，直至你回合结束。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">ASSASSIN</content>
+<content contentuid="h653597fcg1942g4ce1gaefag1ecf2fa01d4b" version="1">暗杀</content>
+<content contentuid="h853b555ege835g49e1g9e27g74680e24aef5" version="4">在战斗开始时，你立即恢复你的&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;和&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;，并且在攻击尚未行动过的目标时具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;在战斗之外，当你处于&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;躲藏&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态时，任何成功的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;都将额外造成12×游荡者等级的伤害，伤害类型与你主手近战武器的伤害类型相同。&lt;br&gt;&lt;br&gt;此外，获得从上方发动&lt;LSTag Type="Spell" Tooltip="Target_Assassinate"&gt;刺杀&lt;/LSTag&gt;的能力。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b394a584" version="1">刺客专精</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b093kff" version="3">战斗中每经过三回合，你获得一个&lt;LSTag Type="ActionResource" Tooltip="AssassinsMark"&gt;刺客印记&lt;/LSTag&gt;。你可在战斗中对敌人造成伤害时使用该印记触发&lt;LSTag Type="Status" Tooltip="Tooltip_Assassinate"&gt;刺杀&lt;/LSTag&gt;。若以此被动能力击杀敌人，则不会消耗你的刺客印记。此效果可随时开启或关闭。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b3922d54" version="1">刺客专精</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b066d45" version="3">受影响的生物在积累三个此状态的层数后，将获得一个&lt;LSTag Type="ActionResource" Tooltip="AssassinsMark"&gt;刺客印记&lt;/LSTag&gt;。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b3922d64" version="1">刺杀</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b0dd898" version="3">受影响的生物在使用武器造成伤害时可触发&lt;LSTag Type="Status" Tooltip="Tooltip_Assassinate"&gt;刺杀&lt;/LSTag&gt;。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b322d5f4" version="1">刺客猎物</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0bss6f45" version="3">在战斗中，每回合你有33%的几率获得一个&lt;LSTag Type="ActionResource" Tooltip="AssassinsMark"&gt;刺客印记&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;消耗一个刺客印记，可在你下次造成伤害时触发&lt;LSTag Type="Status" Tooltip="Tooltip_Assassinate"&gt;刺杀&lt;/LSTag&gt;。此效果可随时切换开启或关闭。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b3966d54" version="1">刺客印记</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b0dd5f8" version="3">用于在造成伤害时触发&lt;LSTag Type="Status" Tooltip="Tooltip_Assassinate"&gt;刺杀&lt;/LSTag&gt;。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b3948a22" version="1">隐匿法器</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b06a977" version="3">当你处于&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态时，对目标造成伤害有几率使其&lt;LSTag Type="Status" Tooltip="PARALYZED"&gt;麻痹&lt;/LSTag&gt;。若此时不在战斗，则他们立刻麻痹。</content>
+<content contentuid="hc4558204g2c77g4b58ga69870ba6b394a584" version="1">重击震慑</content>
+<content contentuid="h098941ccgc4ecg49f2dfsd68abed0b093kff" version="3">所有在战斗之外成功的&lt;LSTag Tooltip="AttackRoll"&gt;攻击&lt;/LSTag&gt;均视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b399a654" version="1">嗜血标记</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b05a225" version="3">当你处于&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态时，对目标造成伤害会使其在你的回合结束前无法进入&lt;LSTag Type="Status" Tooltip="ALERTED"&gt;警觉&lt;/LSTag&gt;状态。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6aa685654" version="1">嗜血标记</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed99a84225" version="3">受影响的生物无法进入&lt;LSTag Type="Status" Tooltip="ALERTED"&gt;警觉&lt;/LSTag&gt;状态。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b39adsdf" version="1">处决</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b0ewrff" version="3">对生命值低于其总生命值20%的目标造成伤害，将直接将其击杀。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">MERCENARY</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s65ef485" version="1">隐秘毒师</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f42f454" version="1">你已学会将血肉化为毁灭的容器。通过精准调配的药剂与精确熬制的毒素，你标记要害，让毒素完成余下的工作。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500001" version="1">浸染毒性</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40000a" version="1">当你对敌人造成毒素伤害时，会使其获得一层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;。随后可使用&lt;LSTag Type="Spell" Tooltip="Shout_DetonateToxicity"&gt;引爆毒性&lt;/LSTag&gt;来触发各种效果。此外，你的&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;造成的额外伤害类型变为毒素伤害。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500011" version="1">毒性偷袭</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40001a" version="2">对你具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;的生物造成额外[1]伤害。你必须持用一把&lt;LSTag Tooltip="Finesse"&gt;灵巧武器&lt;/LSTag&gt;才能触发偷袭。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500021" version="1">诅咒毒性</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40002a" version="1">受影响的生物被一种等待激活的诅咒毒素所侵染。该诅咒使其无法利用护甲提供的物理&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;战斗结束时移除。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500030" version="1">引爆毒性</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f400030" version="1">引爆敌人体内的&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;层数，以触发各种效果。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500031" version="1">引爆毒性：谵妄激涌</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40003a" version="1">扰乱敌人的平衡感，使其陷入&lt;LSTag Type="Status" Tooltip="OFF_BALANCED_CRITICAL_MISS"&gt;严重失衡&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;目标必须至少拥有三层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500041" version="1">引爆毒性：枯萎步伐</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40004a" version="1">削弱敌人的移动能力，使其陷入&lt;LSTag Type="Status" Tooltip="SLOW"&gt;缓速&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;目标必须至少拥有三层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500051" version="1">引爆毒性：剧毒激发</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40005a" version="1">过度刺激目标体内的毒素，使其陷入&lt;LSTag Type="Status" Tooltip="POISONED"&gt;中毒&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;目标必须至少拥有三层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500004" version="2">毒域阵地</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40000d" version="3">当你对敌人造成伤害时，额外造成等同于你游荡者等级的毒素伤害。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500003" version="1">深化毒性</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40000c" version="1">获得一次性引爆五层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;的能力，以触发以下三种新效果之一。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500013" version="1">引爆毒性：迷雾屈服</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40001c" version="1">破坏目标的方向感，使其陷入&lt;LSTag Type="Status" Tooltip="CONFUSION_SKIP"&gt;困惑&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;目标必须至少拥有五层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500023" version="1">引爆毒性：败血静默</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40002c" version="1">削弱敌人的言语能力，使其陷入&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态并打断其&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;目标必须至少拥有五层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500033" version="1">引爆毒性：毒鞭反射</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40003c" version="1">令目标体内中毒的血液沸腾，使其感染强效的&lt;LSTag Type="Status" Tooltip="FROG_BUFOTOXIN"&gt;蟾蜍毒素&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;目标必须至少拥有五层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500002" version="2">毒液涂层</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40000b" version="3">当你为武器施加涂层后，该效果将持续至你下一次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;为止。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500005" version="1">完美毒性</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40000e" version="1">获得一次性引爆七层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;的能力，以触发以下三种新效果之一。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500015" version="1">引爆毒性：神经封锁</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40001e" version="1">摧毁目标的痛觉感知，使其陷入&lt;LSTag Type="Status" Tooltip="PARALYZED"&gt;麻痹&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;目标必须至少拥有七层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500025" version="1">引爆毒性：剧烈作呕</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40002e" version="1">以强烈的病痛削弱目标，使其陷入&lt;LSTag Type="Status" Tooltip="HAG_WELL_BAD"&gt;恶心&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;目标必须至少拥有七层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500035" version="1">引爆毒性：终末绽放</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40003e" version="1">使目标体内的毒素爆发为一团毒云，立即对其及周围[1]范围内的所有敌人造成等同于你&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;×12的毒素伤害。&lt;br&gt;&lt;br&gt;目标必须至少拥有七层&lt;LSTag Type="Status" Tooltip="TOXICITY"&gt;诅咒毒性&lt;/LSTag&gt;。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb02we68f4s6500006" version="2">毒性爆发</content>
+<content contentuid="hf081aa54g2345s4e6f84s6e2f1e87f40000f" version="3">当你&lt;LSTag Type="Spell" Tooltip="Shout_DetonateToxicity"&gt;引爆&lt;/LSTag&gt;目标身上的毒素时，现在会剥夺其&lt;LSTag Type="Status" Tooltip="LOCKDOWN_CONDITION_DESCRIPTION"&gt;控制免疫&lt;/LSTag&gt;状态。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">THIEF</content>
+<content contentuid="hc28be462g2fd3g4877g8cadgf069f941993c" version="1">风流剑客</content>
+<content contentuid="h2eeb9353g59b7g44aeg9bcag22fdd7fd811d" version="1">你足智多谋、机敏狡黠，能言善辩地化解任何困境。而当刀剑出鞘时，你同样精通这门语言。</content>
+<content contentuid="h34233a5agb50eg4820g9f10g3e21aa000001" version="1">先发制人</content>
+<content contentuid="hba8f1eeeg12c1g43dag9a43g15d42b30000a" version="2">你的先攻检定获得等同于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的加成。&lt;br&gt;&lt;br&gt;此外，现在只要你在进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时没有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;，且目标未处于&lt;LSTag Type="Status" Tooltip="ALERTED"&gt;警觉&lt;/LSTag&gt;状态，你便可以在任何时机触发&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;。</content>
+<content contentuid="h34233a5agb50eg4820g9f10g3e21aa0000z1" version="1">偷袭</content>
+<content contentuid="hba8f1eeeg12c1g43dag9a43g15d42b3000za" version="3">对一个生物造成额外[1]。必须持用一把&lt;LSTag Tooltip="Finesse"&gt;灵巧武器&lt;/LSTag&gt;才能触发偷袭。</content>
+<content contentuid="hc28be462g2fd3g4877g8cadg6sd8f745493c" version="1">实战经验</content>
+<content contentuid="hdd2d1cbbgaafdg4946gafdfgcdee5d845f1e" version="4">获得&lt;LSTag Type="Spell" Tooltip="Target_DirtyTrick_Disarm"&gt;缴械佯攻&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Target_DirtyTrick_Blind"&gt;致盲粉末&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Target_DirtyTrick_Vicious"&gt;嘲讽语调&lt;/LSTag&gt;以及&lt;LSTag Type="Spell" Tooltip="Target_DirtyTrick_Panache"&gt;挑衅挑战&lt;/LSTag&gt;。</content>
+<content contentuid="ha448fc01g646dg4ed0ga550g158422f51674" version="2">致盲粉末</content>
+<content contentuid="h6e2b835ag8a22g4de2ga90fg92ccd012c642" version="2">向目标撒出一把粉末，造成等同于你&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;的伤害，并可能使其陷入&lt;LSTag Type="Status" Tooltip="BLINDED"&gt;目盲&lt;/LSTag&gt;状态。</content>
+<content contentuid="hb7affffagb3d7g4dc3gb8fcg83c469efc359" version="2">缴械佯攻</content>
+<content contentuid="h4b071afdgb810g40e6gb8dag103200f79702" version="1">攻击一名目标，并可能使其&lt;LSTag Type="Status" Tooltip="DISARMED"&gt;缴械&lt;/LSTag&gt;。</content>
+<content contentuid="h5d259314g1895g4578ga2efg34184a6c08e2" version="1">嘲讽语调</content>
+<content contentuid="h5d259314g1895g4578ga2efg34184a6c08e1" version="6">瓦解目标的信心，使其下一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h34233a5agb50eg4820g9f22d5f6s4d5f8d5f" version="1">挑衅挑战</content>
+<content contentuid="hba8f1eeeg12c1g43dag9s54df6sd4fs84845" version="5">进行一次基于&lt;LSTag Tooltip="Persuasion"&gt;游说&lt;/LSTag&gt;的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;，以&lt;LSTag Type="Status" Tooltip="PANACHE"&gt;挑衅&lt;/LSTag&gt;所有附近的生物。每个生物将进行一次基于&lt;LSTag Tooltip="Insight"&gt;洞察&lt;/LSTag&gt;的技能检定来抵抗你的挑衅。此效果生效期间，敌人会优先攻击你。</content>
+<content contentuid="hd949774cg4e2dg412fga08cgb35c03573323" version="1">被挑衅</content>
+<content contentuid="had7a8c4bg8548g41a5ga8f0g917a335f2c56" version="3">受影响的生物在未攻击激怒其的生物时，其&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;承受-5减值。</content>
+<content contentuid="h34233a5agb50eg4820g9f10g3e21aa000002" version="1">稳健步法</content>
+<content contentuid="hba8f1eeeg12c1g43dag9a43g15d42b30000b" version="2">免疫因跌倒而进入&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;状态。此外，你进行基于敏捷的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;时自动成功。</content>
+<content contentuid="h34233a5agb50eg4820g9f10g3e21aa000003" version="1">简易炸药</content>
+<content contentuid="hba8f1eeeg12c1g43dag9a43g15d42b30000c" version="5">向目标投掷一枚手雷。</content>
+<content contentuid="h34233a5agb50eg4820g9f10g3e21aa000005" version="1">专家</content>
+<content contentuid="hba8f1eeeg12c1g43dag9a43g15d42b30000e" version="2">你的所有佣兵能力均得到强化，可额外指定一个目标。&lt;LSTag Type="Spell" Tooltip="Target_DirtyTrick_Panache"&gt;挑衅挑战&lt;/LSTag&gt;现在会影响[1]半径范围内的所有人形生物。</content>
+<content contentuid="h34233a5agb50eg4820g9f10g3e21aa000006" version="1">炮火轰击</content>
+<content contentuid="hba8f1eeeg12c1g43dag9a43g15d42b30000f" version="5">召唤无差别炮击的爆炸威力，随机覆盖战场上的某一区域。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">TOXIC CONCLAVE</content>
+<content contentuid="hcd3d3bacgb879g492ega933g2254d1202f48" version="1">你对闪避的精通使无赖的伎俩变得如同本能一般自然。</content>
+<content contentuid="hc4558204g2c77g4b58g6a98522a6b394a6a8" version="1">免罪金牌</content>
+<content contentuid="h098941ccgc4ecg49f2g6a45123ed0b02e844" version="3">你每次战斗开始时都会恢复全部的&lt;LSTag Type="ActionResource" Tooltip="LuckPoint"&gt;幸运点&lt;/LSTag&gt;。当敌人即将命中你时，可消耗1点幸运点使其攻击失手；当你即将攻击失手时，也可消耗1点幸运点使攻击命中。</content>
+<content contentuid="hc4558204g2c77g4b58g6a98522a6b36d9968" version="1">免罪金牌（防击中）</content>
+<content contentuid="h098941ccgc4ecg49f2g6a45123ed0bfefdf5" version="3">当敌人即将命中你时，消耗1点&lt;LSTag Type="ActionResource" Tooltip="LuckPoint"&gt;幸运点&lt;/LSTag&gt;使其攻击失手。</content>
+<content contentuid="hc4558204g2c77g4b58g6a98522a6b392d5f6" version="1">免罪金牌（防失手）</content>
+<content contentuid="h098941ccgc4ecg49f2g6a45123ed0b0fe8f4" version="3">当你即将攻击失手时，消耗1点&lt;LSTag Type="ActionResource" Tooltip="LuckPoint"&gt;幸运点&lt;/LSTag&gt;使攻击命中。</content>
+<content contentuid="h653597fcg1942g4ce1gaefag1ecf2fanak99" version="1">反射行动</content>
+<content contentuid="h853b555ege835g49e1g9e27g74680e26a488" version="4">每回合一次，你可以使用任何普通动作而不消耗&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;或&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;。此效果可随时切换开启或关闭。</content>
+<content contentuid="h853b555ege835g49e1g9e27g74680e28a744" version="4">普通动作包括&lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;疾走&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Shout_Disengage"&gt;撤离&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Target_Help"&gt;援助&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Shout_Hide"&gt;躲藏&lt;/LSTag&gt;、进行&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器攻击&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物、&lt;LSTag Type="Spell" Tooltip="Target_Dip"&gt;浸毒&lt;/LSTag&gt;武器、&lt;LSTag Type="Spell" Tooltip="Projectile_Jump"&gt;跳跃&lt;/LSTag&gt;以及&lt;LSTag Type="Spell" Tooltip="Target_Shove"&gt;推击&lt;/LSTag&gt;。</content>
+<content contentuid="hc45582046a987g4b58gafb6g0ba6b394a6a8" version="1">脱身大师</content>
+<content contentuid="h098941cc6a654g49f2gb22agabed0b02e844" version="3">你获得对所有会妨碍你&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;或视线的物理状态效果的免疫。当你进入&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态或变为&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;时，会在自身周围生成一小片&lt;LSTag Type="Spell" Tooltip="Target_FogCloud"&gt;雾云&lt;/LSTag&gt;。此能力可随时切换启用或关闭。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b394a6a8" version="1">幸运一搏</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b02e844" version="3">当你对敌人投出大失败（自然1），或敌人对你投出大失败时，你在下个回合内进行的所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;都将视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b39zzza8" version="1">幸运一搏</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0bzzz844" version="3">受影响的生物在其下个回合结束前，所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;均视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h098941ccgc4ecg49f2gb27a855ed0b02e844" version="3">双面硬币</content>
+<content contentuid="hc4558204g2c77g4b58gaf999a8a6b394a6a8" version="1">&lt;LSTag Type="Passive" Tooltip="LuckyToss"&gt;幸运投掷&lt;/LSTag&gt;现在每回合都会恢复1点&lt;LSTag Type="ActionResource" Tooltip="LuckPoint"&gt;幸运点&lt;/LSTag&gt;。</content>
+<content contentuid="h653597fcg1942g4ce1gaefag1ecf2fa5a4a2" version="1">无信无义</content>
+<content contentuid="h853b555ege835g49e1g9e27g74680e28376e" version="4">你每回合的第一次&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;，伤害取极值。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">PASSIVES</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee2600000" version="1">毒烈士</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee26zzzzz" version="1">一条划痕足矣。起初只是破了些皮，随后毒烈的腐化在受害者体内奔流，最终溃烂成毁灭。</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee2600001" version="1">毒烈锋刃</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee260000a" version="1">你的&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;造成强酸伤害。此外，当你对敌人造成伤害时，额外造成等同于你游荡者等级的强酸伤害。此加值不适用于副手武器造成的伤害。</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee26000z1" version="1">毒烈偷袭</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee26000za" version="2">对一个你具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;的生物额外造成[1]伤害。你必须持有一把&lt;LSTag Tooltip="Finesse"&gt;灵巧武器&lt;/LSTag&gt;才能触发偷袭。</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee2600002" version="1">腐蚀打击</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee260000b" version="1">对敌人触发&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;时，其立即陷入一回合的&lt;LSTag Type="Status" Tooltip="CORRODED"&gt;腐蚀&lt;/LSTag&gt;状态。</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee2600003" version="1">酸蚀割裂</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee260000c" version="1">造成强酸伤害会施加一层&lt;LSTag Type="Status" Tooltip="ACID"&gt;酸蚀&lt;/LSTag&gt;。</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee2600004" version="1">毒烈引动</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee260000d" version="1">你的&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;现在会对[1]半径内的所有敌人造成伤害。</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee2600005" version="1">趁毒下手</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee260000e" version="1">指定处于&lt;LSTag Type="Status" Tooltip="ACID"&gt;强酸&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="CORRODED"&gt;腐蚀&lt;/LSTag&gt;状态的生物为目标时，你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害掷骰具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee2600006" version="1">极蚀裸骸</content>
+<content contentuid="dfd64ed09bb241db9f6107f73591ee260000f" version="1">对&lt;LSTag Type="Status" Tooltip="CORRODED"&gt;腐蚀&lt;/LSTag&gt;敌人造成物理伤害时，额外造成等同于你的&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;的伤害。该附伤触发后，移除目标的腐蚀状态。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e00009" version="1">诡诈颠覆</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e0000i" version="3">秘密谋划主导着一场精妙欺诈的舞蹈。&lt;br&gt;每一步行动都掩盖着一个精心计算的策略。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000001" version="1">诡诈尖牙</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000a" version="3">获得&lt;LSTag Type="Spell" Tooltip="Projectile_CunningFangs"&gt;诡诈尖牙&lt;/LSTag&gt;，使你能投掷一把匕首。诡诈尖牙的伤害随你等级提升而增加，并可触发&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;。当开启&lt;LSTag Type="Passive" Tooltip="Nimble_Movement"&gt;灵活移动&lt;/LSTag&gt;时，你可以改为以一个&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;投掷该匕首。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000z1" version="1">诡诈尖牙</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000za" version="3">向目标投掷一把匕首。此动作视为一次基于近战的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000002" version="1">冷血杀手</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000b" version="3">当你打出&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，额外投掷一个伤害骰。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000004" version="1">飘忽撤退</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000d" version="3">当你造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，立即触发&lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;疾走&lt;/LSTag&gt;与&lt;LSTag Type="Spell" Tooltip="Shout_Disengage"&gt;撤离&lt;/LSTag&gt;。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000005" version="1">飘忽魅影</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000e" version="3">每回合一次，你可以使用&lt;LSTag Type="Spell" Tooltip="Shout_Hide"&gt;躲藏&lt;/LSTag&gt;而无需消耗任何资源。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000z5" version="1">飘忽魅影</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000ze" version="3">受影响的生物可以在不消耗任何资源的情况下&lt;LSTag Type="Spell" Tooltip="Shout_Hide"&gt;躲藏&lt;/LSTag&gt;一次。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000006" version="1">快手</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000f" version="3">你在进行基于&lt;LSTag Tooltip="Dexterity"&gt;敏捷&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;时获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000007" version="1">致命机动</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000g" version="3">当你处于&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态时，触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的点数降低1点。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000003" version="1">重伤创口</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000c" version="3">你的&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;会使目标的&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;减半，并使其无法使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000z3" version="1">重伤创口</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000zc" version="3">受影响的生物&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;减半，且无法进行&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000008" version="1">虚幻优势</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000h" version="3">获得&lt;LSTag Type="Spell" Tooltip="Target_EnhancedIllusion"&gt;强化幻影&lt;/LSTag&gt;能力。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000z8" version="1">强化幻影</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000zh" version="3">召唤一个幻象诱饵，该诱饵在消失时会爆发出烟花，使附近所有生物陷入&lt;LSTag Type="Status" Tooltip="BLINDED"&gt;目盲&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在被&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;沉默&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;禁言&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000009" version="1">轻盈步伐</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000i" version="3">你永久获得&lt;LSTag Type="Status" Tooltip="FREEDOM_OF_MOVEMENT_ROGUE"&gt;行动自如&lt;/LSTag&gt;的效果。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000010" version="1">低可视度</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000j" version="3">当你身处阴影遮蔽中时，你的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;提高2点。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000011" version="1">操纵者</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000k" version="3">你在基于&lt;LSTag Tooltip="Deception"&gt;欺瞒&lt;/LSTag&gt;和&lt;LSTag Tooltip="Persuasion"&gt;游说&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;中获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，每回合你有50%的几率恢复一点&lt;LSTag Type="ActionResource" Tooltip="LuckPoint"&gt;幸运点数&lt;/LSTag&gt;。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000012" version="1">现身之刻</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000l" version="3">当一名敌人对你进行的&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;失败时，你可以消耗你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;，立即对其进行一次反击，并使其在本回合剩余时间内陷入&lt;LSTag Type="Status" Tooltip="BLINDED"&gt;目盲&lt;/LSTag&gt;状态。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000z12" version="1">隐匿之时</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000zl" version="3">当一名敌人对你进行的&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;失败时，立即对其进行一次反击，并使其在本回合剩余时间内陷入&lt;LSTag Type="Status" Tooltip="BLINDED"&gt;目盲&lt;/LSTag&gt;状态。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000013" version="1">迅捷反射</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000m" version="3">获得一个额外的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;。此外，当你发动&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;时，会使目标陷入持续3回合的&lt;LSTag Type="Status" Tooltip="HAG_STILLBORN"&gt;出血&lt;/LSTag&gt;状态。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000014" version="1">反应移动</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000n" version="3">你可以将&lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;疾走&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Shout_Disengage"&gt;撤离&lt;/LSTag&gt;和&lt;LSTag Type="Spell" Tooltip="Shout_Hide"&gt;躲藏&lt;/LSTag&gt;作为&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;来使用。此效果可随时切换开启或关闭。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000015" version="1">锐利双眼</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000o" version="3">当你进行基于&lt;LSTag Tooltip="Perception"&gt;察觉&lt;/LSTag&gt;或&lt;LSTag Tooltip="Insight"&gt;洞悉&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;时，结果额外加上20点加值。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000016" version="1">幽鬼</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000p" version="3">当你处于&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态时，可传送至多[1]距离。你的传送能力不受视线限制。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000z16" version="1">幽灵移动</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000zp" version="3">传送至多[1]距离。你的传送能力不受视线限制。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000017" version="1">幽影猎手</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000q" version="3">当你处于&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态时对敌人造成伤害，会使该敌人在三回合内被施加&lt;LSTag Type="Status" Tooltip="HUNTERS_MARK"&gt;猎人印记&lt;/LSTag&gt;。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000018" version="1">幽影视觉</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000r" version="3">获得在黑暗中（包括魔法与非魔法黑暗）正常视物的能力，可视距离为[1]。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000019" version="1">消失把戏</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000s" version="3">当敌人对你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，你可以消耗一个&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;，使自己进入&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态，持续到你下一回合结束。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000z19" version="1">消失</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000zs" version="3">当敌人对你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，立即进入&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态，持续到你下一回合结束。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000x19" version="1">消失把戏</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc7074120000xs" version="3">受影响的生物进入&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态，持续到其下一回合结束。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412000020" version="1">剧毒之躯</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc70741200000t" version="3">当你使用武器造成伤害时，有几率使目标感染持续一回合的&lt;LSTag Type="Status" Tooltip="TOXIN_WYVERN"&gt;双足飞龙毒素&lt;/LSTag&gt;。</content>
+
+<content contentuid="hc4558204g2c77g4b58gafb6g0b225255e6f8" version="1">刺杀</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agab6d9d6e8558" version="3">处于&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;躲藏&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;状态时，从上方跃下，对目标造成大量伤害。</content>
+</contentList>

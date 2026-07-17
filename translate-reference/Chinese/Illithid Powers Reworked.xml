@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+
+		<content contentuid="h86cd4e0cg5c92g43b9g885ag6fd1a719d8f9" version="1">夺心魔的代价</content>
+	<content contentuid="h1bae7591geddag4834gb73agdecd5a32839e" version="1">你可以利用大脑中寄生虫的连接，迫使至上真神教徒服从于你。然而，进一步屈从于蝌蚪的诱惑将对你的精神造成负担。&lt;br&gt;&lt;br&gt;在进行一次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后，你每额外获得一项灵吸怪能力，你的最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;便会减少4点。</content>
+
+
+	<content contentuid="h2d18417cgc993g4e52g914cgf1e205a824cb" version="2">灵能过载</content>
+<content contentuid="h74504e19g746bg4867gb7d5g63a74cd99dd0" version="4">使用武器造成伤害、徒手攻击，或处于&lt;LSTag Type="Spell" Tooltip="Shout_WildShape"&gt;荒野形态&lt;/LSTag&gt;形态时，额外造成[1]。</content>
+
+
+	<content contentuid="hb3c2d634g1eb9g4b82gbd88g599b2eec1f66" version="3">有利结果</content>
+<content contentuid="h93fe3509ge6dag4ff6gb7d8g45e80265433e" version="5">你在进行所有&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="AttackRolls"&gt;攻击检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;时获得+2加值。</content>
+
+
+	<content contentuid="h21961550ge2aeg4ba4g8789g62319f80e3aa" version="2">卸力</content>
+	<content contentuid="h46f50667gc444g4eebg9061gdaa6ac94e770" version="4">向前冲锋，将路径上所有物体和生物推开[1]距离。</content>
+	<content contentuid="hec30052dge610g4747g9b12gb0155bc2aced" version="1">强化 卸力</content>
+	<content contentuid="h46f50667gc444g4eebg9061gdaa6ac96a994" version="4">向前冲锋，造成伤害并将路径上所有物体和生物推开[1]距离。</content>
+
+
+	<content contentuid="ha002841dg16b3g4217g8a6cg4bf54d1f9133" version="2">剥离心智</content>
+	<content contentuid="hf4f5d88fg1953g43c9g8366g45e0978f1b10" version="6">迫使一个生物承受灼烧般的剧痛，这种痛苦足以撕裂其心智，使其陷入&lt;LSTag Type="Status" Tooltip="MADNESS"&gt;疯狂&lt;/LSTag&gt;状态。</content>
+	<content contentuid="hbb5f1fccgcb1bg4d60ga506g2594f9cb1cee" version="1">强化 剥离心智</content>
+	<content contentuid="h5ad4fe5fga14ag454dg8f5dg13d0a93104f1" version="2">迫使一个生物承受灼烧般的剧痛，这种痛苦足以撕裂其心智，使其陷入&lt;LSTag Type="Status" Tooltip="MADNESS"&gt;疯狂&lt;/LSTag&gt;状态。你恢复等同于你造成伤害量的生命值。</content>
+
+
+	<content contentuid="haeb0741ag04eeg4d87g94b4g79d48f23ebe3" version="2">灌注生命</content>
+	<content contentuid="hf68e80ecga22fg46c2g9435g52182b9d182e" version="4">将你当前拥有的生命值数量，恢复给另一个生物。</content>
+
+
+	<content contentuid="hb9910987gcf19g423bg966egb9e7c5adce4d" version="2">怯场</content>
+	<content contentuid="hc7e1c210g5d40g4079gb3d1g703c332c2b19" version="6">迫使一群生物以&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。每次他们攻击失手时，都会受到[1]。</content>
+	<content contentuid="h18eb23a5gb5d8g453fga9a3g0e70bd4a5fd7" version="2">怯场</content>
+	<content contentuid="hc4f4fe2cg40a8g4d46g8102gcc310e9cc27a" version="4">受影响的生物在进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;，且每次攻击失手时都会受到[1]。一旦该生物成功命中一次攻击，此状态即被移除。</content>
+	
+
+		<content contentuid="h57d57defg5399g41e2g8a9aga47b5bdc6eda" version="2">吸取属性</content>
+	<content contentuid="he0501a2eg5658g4d11g86cag54c61501320d" version="8">当你对一个非盟友生物进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，此次攻击会降低目标对应属性成功进行&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;的能力。</content>
+	<content contentuid="h892ed06bgeb61g4da9g94f8g37e8c0e6b7cf" version="1">吸取属性：力量</content>
+	<content contentuid="h1938be95ga2abg42e1g9f97ga96234b7d706" version="1">受影响生物基于力量的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;每层&lt;LSTag Type="Passive" Tooltip="TAD_DrainAbility"&gt;属性吸取&lt;/LSTag&gt;效果降低1点。</content>
+	<content contentuid="h106f0868gac57g44ccg9c9fge282c128e07a" version="1">吸取属性：敏捷</content>
+	<content contentuid="hd5f1e6a3ge0bfg4ee0g90eeg6e70362d830a" version="1">受影响生物基于敏捷的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;每层&lt;LSTag Type="Passive" Tooltip="TAD_DrainAbility"&gt;属性吸取&lt;/LSTag&gt;效果降低1点。</content>
+	<content contentuid="hbf856302gd1e7g460bgbd79g5f32078eecd7" version="1">吸取属性：智力</content>
+	<content contentuid="h38db98aega71ag4b3ega837g6e26fbc5ab8f" version="1">受影响生物基于智力的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;每层&lt;LSTag Type="Passive" Tooltip="TAD_DrainAbility"&gt;属性吸取&lt;/LSTag&gt;效果降低1点。</content>
+	<content contentuid="he13a29c1g8ce2g42d9gaf28g1b9040e46111" version="1">吸取属性：感知</content>
+	<content contentuid="h05db1af2ga78fg4e84g81bdg4a02d8f4bde4" version="1">受影响生物基于感知的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;每层&lt;LSTag Type="Passive" Tooltip="TAD_DrainAbility"&gt;属性吸取&lt;/LSTag&gt;效果降低1点。</content>
+	<content contentuid="h61e890d5g9a37g4ee6g8502g1155a8bb5041" version="1">吸取属性：魅力</content>
+	<content contentuid="hd0de5039g3c8bg412dg8ad4gc5aea4fce1da" version="1">受影响生物基于魅力的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;每层&lt;LSTag Type="Passive" Tooltip="TAD_DrainAbility"&gt;属性吸取&lt;/LSTag&gt;效果降低1点。</content>
+
+
+	<content contentuid="h5c714d5bgf13bg4601gb8f6ge5b039375f75" version="2">异界强运</content>
+<content contentuid="he2a6d102g98a8g495bga392gf2090a4dc220" version="7">每场&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;一次，你可以将一次对敌人的成功&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;改为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+	<content contentuid="hdf4cb11egc392g4d9dg8e8agd8f1b954fb37" version="1">异界强运</content>
+	<content contentuid="h86788805ga459g44d5g9418g8894144ed8ad" version="2">可将一次成功的&lt;LSTag Tooltip="AttackRolls"&gt;攻击检定&lt;/LSTag&gt;转变为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+
+
+	<content contentuid="hc0e7c142g5bc6g469cgb07ag5c5d8dd55078" version="2">灵吸怪影响</content>
+<content contentuid="hcdf85be6g6d3dg4bc5g9dcfg3f9688e97bb8" version="6">你可以引导蝌蚪的黑暗诱惑，对攻击你的敌人施加&lt;LSTag Type="Status" Tooltip="CHARMED"&gt;魅惑&lt;/LSTag&gt;效果，使其在下个回合开始前无法对你发动攻击。</content>
+<content contentuid="h64f41820g60c0g49a5g8af7ge22f6563fbea" version="1">灵吸怪影响</content>
+	<content contentuid="hf75d828dg5bc2g4a77g8636g1baa0e933a30" version="2">强制使攻击你的敌人陷入&lt;LSTag Type="Status" Tooltip="CHARMED"&gt;魅惑&lt;/LSTag&gt;状态，阻止其在下回合前攻击你。</content>
+
+
+	<content contentuid="hf368aca8g11b7g4e67g9247g9d5281894a7f" version="2">移位</content>
+	<content contentuid="hb4c205f3g696eg43a8g9029g621af4764afa" version="5">因你的行动而承受坠落伤害的生物，额外受到[1]。</content>
+	<content contentuid="hfcae7ee4ga159g4d66g9b6fgfc08e6598fe4" version="2">移位：坠落伤害</content>
+	<content contentuid="hf74ce2cdg109cg4ceega38eg80c841a052e8" version="3">因你的行动而承受坠落伤害的生物，额外受到[1]。</content>
+	<content contentuid="h8a26487cg5e85g4e73ga897gcc99388233ca" version="2">移位</content>
+	<content contentuid="he841314egb916g4777g8923gd16483742d23" version="6">因施加此状态者的行为而承受坠落伤害的生物，额外受到[1]。</content>
+
+
+	<content contentuid="h00edf05cgb29cg4037g9f2cg780dfce80b7a" version="1">斥力</content>
+	<content contentuid="he21bfeceg10a6g4686ga793g852612e09d46" version="6">用一道灵能冲击波将所有人与物推开[1]。</content>
+		<content contentuid="h4c2ba204g19acg477cg98e9g1d755242996e" version="2">恃强凌弱</content>
+<content contentuid="hfd385480ga7c4g4d30gbaffg29423289561e" version="7">当你将一个生物的生命值降至低于你所选灵吸怪能力数量两倍的数值时，该生物立即死亡。</content>
+
+
+	<content contentuid="h065f97f5ga6ddg48bag9ba6gc090244742c5" version="2">心灵反冲</content>
+	<content contentuid="h51459646g1974g4fefgbfd2g42294ebe1741" version="6">当[1]范围内的敌人施放法术时，你可以选择对施法者造成[2]，该伤害乘以所施放法术的环阶。</content>
+	<content contentuid="hb12810d5g972bg47begaaaeg31cf77359701" version="2">心灵反冲</content>
+	<content contentuid="h87a18992gbeb8g471bgb5aag04a79afeb6b3" version="2">当[1]范围内的敌人施放法术时，对施法者造成[2]，伤害值乘以所施放法术的环数。</content>
+	<content contentuid="heccaf960gce77g4f5ag9ba2g2b601cea85a2" version="1">心灵反冲</content>
+	<content contentuid="hdd03843bg80cbg40baga98cga13f3f94092d" version="1">当[1]范围内的敌人施放法术时，对施法者造成[2]，伤害值乘以所施放法术的环数。</content>
+
+
+	<content contentuid="hf667134dge956g466dg8ba4g0834c024ffd2" version="2">隶属之盾</content>
+	<content contentuid="hce1927d0g93e8g40b1gb53age1c909f8815c" version="7">在自身或盟友周围召唤一个不稳定的护盾，为目标提供24点&lt;LSTag Tooltip="TemporaryHitPoints"&gt;临时生命值&lt;/LSTag&gt;。当这些临时生命值失去时，护盾会爆炸，使[1]范围内的敌人陷入&lt;LSTag Type="Status" Tooltip="STUNNED"&gt;震慑&lt;/LSTag&gt;状态。</content>
+	<content contentuid="h3fb319d8ge95bg4f3eg903cgf68aef23ccaa" version="2">易爆护盾</content>
+	<content contentuid="hd7897ac2g249fg406fg9fffg07555bc94fe0" version="3">受影响的生物被一个不稳定的护盾包裹，获得&lt;LSTag Tooltip="TemporaryHitPoints"&gt;临时生命值&lt;/LSTag&gt;。当这些临时生命值失去时，护盾会爆炸，使[1]范围内的敌人陷入&lt;LSTag Type="Status" Tooltip="STUNNED"&gt;震慑&lt;/LSTag&gt;状态。</content>
+	<content contentuid="h89a62919g2161g4ebbga62bg62838323dd9b" version="1">强化 隶属之盾</content>
+	<content contentuid="hc713e9d7g2933g4fecg8fafg45d64d301d7e" version="1">在自身或盟友周围召唤一个不稳定的护盾，为目标提供24点&lt;LSTag Tooltip="TemporaryHitPoints"&gt;临时生命值&lt;/LSTag&gt;。当这些临时生命值失去时，护盾会爆炸，使[1]范围内的敌人陷入&lt;LSTag Type="Status" Tooltip="STUNNED"&gt;震慑&lt;/LSTag&gt;状态。</content>
+
+
+	<content contentuid="h97567157gea8eg43f4g942cgd98961fd7adb" version="2">孤注一掷</content>
+	<content contentuid="h443d376dg292ag4338g9fb4g8383b67db13b" version="3">剥离一个生物的所有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Type="Status" Tooltip="LOCKDOWN_CONDITION"&gt;压制免疫&lt;/LSTag&gt;，持续三回合。</content>
+	<content contentuid="h714ed70fg1c3dg4f80g8a54g776ff1697fcb" version="2">孤注一掷</content>
+	<content contentuid="hbb769d0dg2061g433fga434gd0f9792a2950" version="2">受影响的生物已被剥离所有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+	<content contentuid="hd9f7c754g438bg4488gafcegeded1ce68a1d" version="1">强化 孤注一掷</content>
+	<content contentuid="h80c4be40g2711g45b6g8ef5g73c4fb2e7293" version="7">剥离一个生物的所有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，持续三回合。</content>
+
+
+	<content contentuid="h97567157gea8eg43f4g942cgd9adsfasdf11" version="2">蜂巢思维</content>
+<content contentuid="h443d376dg292ag4338g9fb4g838sdf654845" version="3">你的先攻检定和&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;获得+2加值。此外，你能在黑暗中正常视物（无论魔法或非魔法黑暗），最远可达[1]的距离。</content>
+	
+
+		<content contentuid="h7bc43a8cg9c8eg4c17gbb2dgc7c7b613a5a3" version="1">灵魂受挫</content>
+	<content contentuid="hef8f4025g2e42g4a1dg8201g9242d6757a5e" version="2">侵入一个生物的思维并扰乱其防御。该生物的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;降低[1]点。</content>
+	<content contentuid="h3a3f8d1dgcd6fg45ddga437g622470fb08b5" version="3">如果该生物在其精神碎裂时死亡，你可以对另一个目标施放&lt;LSTag Type="Spell" Tooltip="Target_TAD_Imperil_Recast"&gt;灵魂受挫&lt;/LSTag&gt;。</content>
+	<content contentuid="h83af5bfdg0e93g4053g81c2g736830473d68" version="1">灵魂受挫</content>
+	<content contentuid="h17ddba74g046fg40a2g9db8g5d14f8f3cddc" version="1">&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;降低[1]点。</content>
+
+
+	<content contentuid="h342ffc0cg4abcg43e1g864eg78baa65ec337" version="2">吞噬术</content>
+	<content contentuid="he9f0786cg87b8g45b8ga850g86f1997713ee" version="2">当你杀死生物时，立即恢复+1d12点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+
+
+	<content contentuid="he41de5bbgb272g4762g8ebdg2e019a7d674e" version="2">灵能统御</content>
+	<content contentuid="h9505afa8gf321g41cegbfbeg48626961f9a5" version="4">每&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;一次，当[1]范围内的敌人对你施放法术时，你可以立即无效化该法术。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Passive" Tooltip="Dangerous_Encounter"&gt;危险&lt;/LSTag&gt;和&lt;LSTag Type="Passive" Tooltip="Fatal_Encounter"&gt;致命&lt;/LSTag&gt;等级的敌人其法术无法被无效化。</content>
+	<content contentuid="hff08e0f3g51c5g4035g88a5gc62df0f40b36" version="2">灵能统御</content>
+	<content contentuid="h12a36ce9g5886g4c82ga429g86007c9ef2a0" version="1">当[1]范围内的敌人对你施放法术时，立即无效化该法术。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Passive" Tooltip="Dangerous_Encounter"&gt;危险&lt;/LSTag&gt;和&lt;LSTag Type="Passive" Tooltip="Fatal_Encounter"&gt;致命&lt;/LSTag&gt;等级的敌人其法术无法被无效化。</content>
+
+
+	<content contentuid="he71b1f23gc2bdg45f0g99c1g9f476ec396b6" version="2">黑洞</content>
+	<content contentuid="h3a37227bgeba3g476egbb82gfcbbfc2eca6e" version="7">创造一个强引力点，将附近的所有敌人和物体拉向中心。</content>
+	<content contentuid="h9c0c6777g1300g4a6dga7a1ge39d448e110a" version="1">强化 黑洞</content>
+	<content contentuid="h9c0c6777g1300g4a6dga7a1ge36a94521d84" version="1">创造一个强引力点，将附近的所有敌人和物体拉向中心，并对其造成伤害。</content>
+	
+
+	<content contentuid="hbcb4f19aga8cdg46b1g881bgd19d7bsd5f64" version="2">悬浮术</content>
+<content contentuid="h5fbcf9edg1e2ag40eegbf04geb7e18sdfed8" version="1">获得能力，可毫不费力地悬浮并移向你所选择的目的地。</content>
+<content contentuid="hbcb4f19aga8cdg46b1g881bgd19d7bc78184" version="2">悬浮</content>
+<content contentuid="h5fbcf9edg1e2ag40eegbf04geb7e186d9c20" version="1">毫不费力地漂浮至目标位置。</content>
+
+
+
+	<content contentuid="h27282233g52efg40b3gb198ge7b6c0ac2147" version="1">心灵震爆</content>
+	<content contentuid="hbf315656ga8a7g4c85g9da6ga8decf79a784" version="4">喷发出一股锥形的灵能力量，使范围内的目标陷入&lt;LSTag Type="Status" Tooltip="STUNNED"&gt;震慑&lt;/LSTag&gt;状态。</content>
+
+
+	<content contentuid="h3557fe72g2249g4b24ga497gb05417249e82" version="2">心灵庇护</content>
+	<content contentuid="hb86adc61g8cefg4121gb8cbgfa8d79b09208" version="5">塑造一个魔法节点，使其中的生物获得&lt;LSTag Type="Status" Tooltip="HASTE"&gt;加速&lt;/LSTag&gt;效果。</content>
+	<content contentuid="h1eae02fagf8eeg4f63g9b3bgd031a52eb312" version="2">心灵庇护灵光</content>
+	<content contentuid="hda4eb1b3gce2ag443cg93c7gdaea828b2f72" version="6">任何处于&lt;LSTag Type="Spell" Tooltip="Target_TAD_MindSanctuary"&gt;心灵庇护&lt;/LSTag&gt;范围内的生物都会变得&lt;LSTag Type="Status" Tooltip="HASTE"&gt;加速&lt;/LSTag&gt;。</content>
+	<content contentuid="hfbc71a17g062dg4270gb5c9g389f726c3a12" version="3">处于心灵庇护中</content>
+	<content contentuid="hca7dd49cg5965g4e11g8529g54629d864e21" version="5">受影响的生物获得&lt;LSTag Type="Status" Tooltip="HASTE"&gt;加速&lt;/LSTag&gt;状态。</content>
+	
+
+		<content contentuid="h04d8715fg4ae1g4460g8c01gd331fb88383b" version="3">自由施法</content>
+	<content contentuid="h7ed193b2gaa50g4070g963ag322ab620cfea" version="3">每场&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;一次，你可以从灵吸怪连接的深处汲取力量，使你的下一个动作不消耗任何职业相关资源或&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+
+
+	<content contentuid="h08852329g9412g4538ga181gaaf42285f6f3" version="2">汲取心智</content>
+<content contentuid="h7f91680dgf49ag4dffg98aag5e46044a504f" version="5">吞噬敌人的智慧，使其&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;每回合恶化[1]点，该效果会随时间持续加剧，并在恶化过程中为你恢复生命值。</content>
+<content contentuid="h1879bff7g7cf2g4398gb866gf9738b7ac823" version="1">已被汲取的心智</content>
+<content contentuid="h505bb60fg41c0g4d38gb610ga15d632ebdaf" version="1">受影响生物的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;正被降低[1]点。</content>
+<content contentuid="hc3c51cafgf599g4c0bg8bcbg7fa057d127af" version="2">强化汲取心智</content>
+<content contentuid="h3b6c70a6g0ec0g4fa5gad1bg6f94f61aaee3" version="6">彻底吞噬敌人，使其&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;与&lt;LSTag Tooltip="AttackRolls"&gt;攻击检定&lt;/LSTag&gt;每回合均降低[1]点，并在[2]回合内持续为你疗愈伤口。</content>
+<content contentuid="hf2b3e5e9g649ag4d64g87c1g6c5fdf02d060" version="2">绝对吞噬</content>
+<content contentuid="he2ca06e9gf27eg4c46g9001gb5e30db57a72" version="1">受影响生物的能力正被削弱[1]点。</content>
+
+	<content contentuid="ha5b687efgdea0g441bg9b23gea473a021ef3" version="1">求生直觉</content>
+	<content contentuid="hcf1ccad1gddf7g447agaf91gf473f16583a0" version="3">用灵能力量灌注一名盟友。每长休一次，当目标生命值降至0时，此效果会被消耗，目标恢复1点生命值并陷入濒死状态。目标脱离该濒死状态时，会重置其战斗回合，并恢复移动、动作、附赠动作和反应各一个。</content>
+	<content contentuid="h6ba0becag4b8eg4c90g8ae1g66ba2f854da3" version="2">求生直觉</content>
+	<content contentuid="hb9921e89gaba3g497dgb60fgcc2e6010a822" version="2">用灵能力量灌注一名盟友。每长休一次，当目标生命值降至0时，此效果会被消耗，目标恢复1点生命值并陷入濒死状态。目标脱离该濒死状态时，会重置其战斗回合，并恢复移动、动作、附赠动作和反应各一个。</content>
+
+
+	<content contentuid="h17566e31g76ddg41d8gafe5gb617ae1c8677" version="1">被唤醒者</content>
+	<content contentuid="h02c55962g989ag4901ga98cg8fcf76a9a120" version="1">你的蝌蚪寄生体已被彻底唤醒。灵吸怪能力不再降低你的最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+
+<content contentuid="h202dc139g4871g4a2ega932g075704cbbcbc" version="3">你的&lt;LSTag Tooltip="Constitution"&gt;体质&lt;/LSTag&gt;被装置永久降低了2点。吉斯洋基人的装置未能伤害你的灵吸怪寄生体，反而从你身上永久夺走了一些东西。</content>
+
+<content contentuid="h55e0fc7dgcd0ag4bb7g8d6cgb1d093ce452b" version="3">你的&lt;LSTag Tooltip="Wisdom"&gt;感知&lt;/LSTag&gt;被装置永久降低了2点。吉斯洋基人的装置未能伤害你的灵吸怪寄生体，反而从你身上永久夺走了一些东西。</content>
+
+<content contentuid="hc71486d7geedcg4fcag9ba2g198152d38cb5" version="3">你的&lt;LSTag Tooltip="Intelligence"&gt;智力&lt;/LSTag&gt;被装置永久降低了2点。吉斯洋基人的装置未能伤害你的灵吸怪寄生体，反而从你身上永久夺走了一些东西。</content>
+<content contentuid="4aacf12f90964e39b7ce773390bad4e465601" version="3">扎伊斯克（净化者）使你的&lt;LSTag Tooltip="Constitution"&gt;体质&lt;/LSTag&gt;减2。这台吉斯洋基仪器没能伤害你的夺心魔蝌蚪，反而在你身上留下永久伤害。</content>
+<content contentuid="4aacf12f90964e39b7ce773390bad4e465602" version="3">扎伊斯克（净化者）使你的&lt;LSTag Tooltip="Wisdom"&gt;感知&lt;/LSTag&gt;减2。这台吉斯洋基仪器没能伤害你的夺心魔蝌蚪，反而在你身上留下永久伤害。</content>
+<content contentuid="4aacf12f90964e39b7ce773390bad4e465603" version="3">扎伊斯克（净化者）使你的&lt;LSTag Tooltip="Intelligence"&gt;智力&lt;/LSTag&gt;减2。这台吉斯洋基仪器没能伤害你的夺心魔蝌蚪，反而在你身上留下永久伤害。</content>
+</contentList>
+

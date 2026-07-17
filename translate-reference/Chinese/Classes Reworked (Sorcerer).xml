@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">SORCERER</content>
+<content contentuid="hc3cb9a24g2714g46f1gb026g3cf7426738b5" version="2">术法点是术士力量的重要组成部分。它们可用于以独特而强大的方式增强法术，或转化为法术位的燃料。</content>
+<content contentuid="hc4b799ebg71fag4e61g8ef1g4840fb1c17a5" version="1">术法点可用于以独特而强大的方式增强法术。</content>
+<content contentuid="h579c4854g5d33g44a4ga2d7ga83cc2f3a211" version="6">创生术</content>
+<content contentuid="h291fdebdgb520g4fa0g90c0gca2a2a689j56" version="1">获得将&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;转化为&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;，反之亦然的能力。&lt;br&gt;&lt;br&gt;当将术法点转化为法术位时，你可以创造比你正常施法等级高一级的法术位，最高至六级。你无法为任何特定等级创造超过你正常可用数量两倍的法术位。&lt;br&gt;&lt;br&gt;此外，当有法术在你周围[1]范围内施放时，你可以将奥术能量储存为&lt;LSTag Type="Status" Tooltip="SORCEROUS_OVERFLOW"&gt;术法溢流&lt;/LSTag&gt;。当你获得三层数的术法溢流时，你将获得一个术法点。</content>
+<content contentuid="h579c4854g5d33g44a4ga2d7ga8226s3d5584" version="6">创生术</content>
+<content contentuid="h291fdebdgb520g4fa0g90c0gca26s9d5f885" version="1">当有法术在你周围[1]范围内施放时，你可以将奥术能量储存为&lt;LSTag Type="Status" Tooltip="SORCEROUS_OVERFLOW"&gt;术法溢流&lt;/LSTag&gt;。施放的法术必须消耗一个&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;才能触发此效果。当你获得三层数的术法溢流时，你将获得一个&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="hb117050dg0016g4833g87f03s2df6s846fdf" version="6">术法溢流</content>
+<content contentuid="h893450deg4af3g43f4gaasdf9498984d568d" version="1">受影响的生物正在储存残余的奥术能量。当获得三层数的术法溢流时，将创造一个&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;当术法溢流层数达到三层或更多时，层数会立即重置为零。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e900000" version="1">术法导引</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e90000z" version="1">消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;以获得&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。你最多可拥有24点术法点。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e900001" version="1">术法导引：1级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e90000a" version="1">消耗一个一级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;以获得2点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。你最多可拥有24点术法点。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e900002" version="1">术法导引：2级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e90000b" version="1">消耗一个二级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;以获得4点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。你最多可拥有24点术法点。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e900003" version="1">术法导引：3级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e90000c" version="1">消耗一个三级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;以获得6点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。你最多可拥有24点术法点。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e900004" version="1">术法导引：4级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e90000d" version="1">消耗一个四级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;以获得8点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。你最多可拥有24点术法点。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e900005" version="1">术法导引：5级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e90000e" version="1">消耗一个五级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;以获得10点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。你最多可拥有24点术法点。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e900006" version="1">术法导引：6级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e90000f" version="1">消耗一个六级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;以获得12点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。你最多可拥有24点术法点。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e910000" version="1">法术导引</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e91000z" version="1">消耗&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;以获得&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e910001" version="1">法术导引：1级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e91000a" version="1">消耗2点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;以获得一个一级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e910002" version="1">法术导引：2级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e91000b" version="1">消耗4点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;以获得一个二级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e910003" version="1">法术导引：3级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e91000c" version="1">消耗6点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;以获得一个三级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e910004" version="1">法术导引：4级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e91000d" version="1">消耗8点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;以获得一个四级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e910005" version="1">法术导引：5级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e91000e" version="1">消耗10点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;以获得一个五级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e910006" version="1">法术导引：6级</content>
+<content contentuid="63fa01e411fe4ccab69ded74223655e91000f" version="1">消耗12点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;以获得一个六级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h040f504dgc3fdg4ba6gb3ddg95848kd9df98" version="2">你所能创造的法术位数量上限等于每个法术等级正常上限的两倍。你可以创造比你自然上限高一级的法术位。</content>
+<content contentuid="h579c4854g5d33g44a4ga2d7ga83cc2f8e7f5" version="6">病态创造</content>
+<content contentuid="h291fdebdgb520g4fa0g90c0gca2a7419zj56" version="1">在战斗中，你每回合获得一层&lt;LSTag Type="Status" Tooltip="SORCEROUS_OVERFLOW"&gt;术法溢流&lt;/LSTag&gt;。</content>
+<content contentuid="h579c4854g5d33g44a4ga2d7ga83cc2f8e6a4" version="1">贤者之石</content>
+<content contentuid="h291fdebdgb520g4fa0g90c0gca2a7419z8e2" version="5">每&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;一次，你可以使用&lt;LSTag Type="Passive" Tooltip="CreationaryText"&gt;创生术&lt;/LSTag&gt;以一个自由动作为自己创造&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;或一个&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">DRACONIC BLOODLINE</content>
+<content contentuid="h4ce8f1b2ga05eg462cg9504gadc7454da8d5" version="3">龙族血脉：黑龙</content>
+<content contentuid="h68bbe23dg8336g4c12g917dgbf9c5ac5dabe" version="2">获得喷吐&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Acid"&gt;酸液吐息&lt;/LSTag&gt;的能力。当你使用龙类吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="hccfca3efg28ceg45e0gbe16gb2cb1436de71" version="2">龙族血脉：蓝龙</content>
+<content contentuid="h3b26e550g5188g4549gb341ge3bfa91e5346" version="2">获得喷吐&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Lightning"&gt;闪电吐息&lt;/LSTag&gt;的能力。当你使用龙类吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="hec621316g9df8g463egb886ga4b88f35ef71" version="2">龙族血脉：黄铜龙</content>
+<content contentuid="h6381f7b6g1bb0g45c7g9621g9e20dcd9dbc0" version="2">获得喷吐&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Poison"&gt;毒气吐息&lt;/LSTag&gt;的能力。当你使用龙类吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="h87576753g0f65g4837g8197g4d8a5c3d3438" version="2">龙族血脉：青铜龙</content>
+<content contentuid="h58adef20g20ccg4041gba0fg4c3f1d0a3eaa" version="2">获得喷吐&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Lightning"&gt;闪电吐息&lt;/LSTag&gt;的能力。当你使用龙类吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="h7af63d37g3b73g49b9gb516gc3dd467a81da" version="2">龙族血脉：红铜龙</content>
+<content contentuid="h7e8c10feg3700g4bd3gac10g84e6d924e34b" version="2">获得喷吐&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Acid"&gt;酸液吐息&lt;/LSTag&gt;的能力。当你使用龙类吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="h953cf795g0166g4230g8ffdga0e109406b42" version="2">龙族血脉：金龙</content>
+<content contentuid="h0f3b32e0g2eb7g4132g9ab3g0296d6ef3384" version="2">获得喷吐&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Fire_Cone"&gt;火焰吐息&lt;/LSTag&gt;的能力。当你使用龙类吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="h495a89bdgc2b1g4b6egb3b4g92e43a3ac3a7" version="2">龙族血脉：绿龙</content>
+<content contentuid="hd1cc0233gdf01g45a9gbce7g9824418815c6" version="2">获得喷吐&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Poison"&gt;毒气吐息&lt;/LSTag&gt;的能力。当你使用龙类吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="h2a683ab8ga6beg4962ga2bfg78de4297f96d" version="2">龙族血脉：红龙</content>
+<content contentuid="h624435b3gb1d0g4062ga88ag815f941ae47c" version="2">获得喷吐&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Fire_Cone"&gt;火焰吐息&lt;/LSTag&gt;的能力。当你使用龙类吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="hcb00da68gf89fg4e0eg8442g5981d5ab4a8f" version="2">龙族血脉：银龙</content>
+<content contentuid="h1d26e521g3defg49fega8c2g245587313f84" version="2">获得喷吐&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Cold"&gt;寒冰吐息&lt;/LSTag&gt;的能力。当你使用龙类吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="h8cd25cb2gb122g4b9dga912gc88e44406e3f" version="2">龙族血脉：白龙</content>
+<content contentuid="hc2b60bcbg6880g409fg9aecgf27a75eeb61c" version="2">获得喷吐&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Cold"&gt;寒冰吐息&lt;/LSTag&gt;的能力。当你使用龙类吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="h4ce8f1b2ga05eg462cg9504gadc7454daf46" version="3">龙裔混血：紫晶</content>
+<content contentuid="h68bbe23dg8336g4c12g917dgbf9c5ac5dhde" version="2">获得使用&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Force"&gt;奇点吐息&lt;/LSTag&gt;的能力。当你使用龙族吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="h4ce8f1b2ga05eg462cg9504gadc7454dadn5" version="3">龙裔混血：水晶</content>
+<content contentuid="h68bbe23dg8336g4c12g917dgbf9c5ac5d345" version="2">获得使用&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Radiant"&gt;闪烁吐息&lt;/LSTag&gt;的能力。当你使用龙族吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="h4ce8f1b2ga05eg462cg9504gadc7454da4d7" version="3">龙裔混血：翡翠</content>
+<content contentuid="h68bbe23dg8336g4c12g917dgbf9c5ac5dgs0" version="2">获得使用&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Psychic"&gt;灵能吐息&lt;/LSTag&gt;的能力。当你使用龙族吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="h4ce8f1b2ga05eg462cg9504gadc7454dadns" version="3">龙裔混血：蓝宝石</content>
+<content contentuid="h68bbe23dg8336g4c12g917dgbf9c5ac5d678" version="2">获得使用&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Thunder"&gt;音波吐息&lt;/LSTag&gt;的能力。当你使用龙族吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="h4ce8f1b2ga05eg462cg9504gadc7454daf59" version="3">龙裔混血：黄玉</content>
+<content contentuid="h68bbe23dg8336g4c12g917dgbf9c5ac5dd73" version="2">获得使用&lt;LSTag Type="Spell" Tooltip="Zone_BreathWeapon_Necrotic"&gt;枯萎吐息&lt;/LSTag&gt;的能力。当你使用龙族吐息时，即使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败，仍会造成一半伤害。当你对敌人造成伤害时，额外造成[1]，数值等于你的术士等级。此加成不适用于副手武器造成的伤害。</content>
+<content contentuid="hd7cec02dg22c5g4adag8503g41ec5ce22565" version="3">龙裔武器</content>
+<content contentuid="h8ad73819geb3ag46e5g90b8g2d8b4af64585" version="2">受影响的武器额外造成[1]。</content>
+<content contentuid="h2b56c3e6g3117g4d9dg84e3gff9843f2674f" version="5">龙裔形态</content>
+<content contentuid="h6ca40c86gb30cg4c3bgb696g81b5d135fb02" version="5">龙鳞般的鳞片覆盖你身体的部分皮肤。你的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;获得+2加值，并获得&lt;LSTag Type="Spell" Tooltip="Projectile_Fly_DragonWings"&gt;飞行&lt;/LSTag&gt;能力。</content>
+<content contentuid="h5288bd8fg7e82g4c6cgae28gacd825b66a98" version="3">龙裔亲和</content>
+<content contentuid="hf32ca0b3g8a45g43f6gaf4ag5f343ed9a522" version="5">你对与你龙裔血统相关的伤害类型获得&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你造成与你龙裔血统相关的伤害类型时，可在总伤害中加入你的&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;。</content>
+<content contentuid="h6948c0efg778bg41d3g88e4g9f4c658120a4" version="2">元素亲和：抗性</content>
+<content contentuid="hc7a73dbbg61a2g446ag9514g3b03426dee75" version="3">你对与你的龙类血统相关的伤害类型获得了&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="h5288bd8fg7e82g4c6cgae28gacd825b1f8e9" version="3">元素亲和：伤害</content>
+<content contentuid="hf32ca0b3g8a45g43f6gaf4ag5f343ed8eaa6" version="5">当你使用与你的龙裔血统相关的伤害类型对敌人造成伤害时，将你的&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;加入总伤害中。</content>
+<content contentuid="h5288bd8fg7e82g4c6cgae28gacd825b21215" version="3">龙语者</content>
+<content contentuid="hf32ca0b3g8a45g43f6gaf4ag5f343ed66a58" version="5">当你使用龙裔吐息动作造成伤害时，总是造成该伤害的最大值。</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7381001" version="1">Amethyst 1</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7381002" version="1">Amethyst 2</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7381003" version="1">Amethyst 3</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7381004" version="1">Amethyst 4</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7381005" version="1">Amethyst 5</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7382001" version="1">Crystal 1</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7382002" version="1">Crystal 2</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7382003" version="1">Crystal 3</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7382004" version="1">Crystal 4</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7382005" version="1">Crystal 5</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7383001" version="1">Emerald 1</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7383002" version="1">Emerald 2</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7383003" version="1">Emerald 3</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7383004" version="1">Emerald 4</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7383005" version="1">Emerald 5</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7384001" version="1">Sapphire 1</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7384002" version="1">Sapphire 2</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7384003" version="1">Sapphire 3</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7384004" version="1">Sapphire 4</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7384005" version="1">Sapphire 5</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7385001" version="1">Topaz 1</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7385002" version="1">Topaz 2</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7385003" version="1">Topaz 3</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7385004" version="1">Topaz 4</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7385005" version="1">Topaz 5</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7381101" version="1">Amethyst 1</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7381102" version="1">Amethyst 2</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7381103" version="1">Amethyst 3</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7381104" version="1">Amethyst 4</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7381105" version="1">Amethyst 5</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7382101" version="1">Crystal 1</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7382102" version="1">Crystal 2</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7382103" version="1">Crystal 3</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7382104" version="1">Crystal 4</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7382105" version="1">Crystal 5</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7383101" version="1">Emerald 1</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7383102" version="1">Emerald 2</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7383103" version="1">Emerald 3</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7383104" version="1">Emerald 4</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7383105" version="1">Emerald 5</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7384101" version="1">Sapphire 1</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7384102" version="1">Sapphire 2</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7384103" version="1">Sapphire 3</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7384104" version="1">Sapphire 4</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7384105" version="1">Sapphire 5</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7385101" version="1">Topaz 1</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7385102" version="1">Topaz 2</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7385103" version="1">Topaz 3</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7385104" version="1">Topaz 4</content>
+<content contentuid="heba5aa44355c4cbd91bef6d45ba8e7385105" version="1">Topaz 5</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">RADIANT SOUL</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef500000" version="1">辉光绽放</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef50000z" version="1">澎湃的力量以层层叠叠的璀璨光辉在你体内奔涌而出。这光芒圣洁而耀眼，却令目睹者不由心生敬畏。它是“永恒辉耀魔晄”的重生。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef500001" version="1">魂火微光</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef50000a" version="1">战斗中，每当你施放一个法术，便会释放出范围为[1]的光环。该光环持续时间等同于你所施放法术的环阶。处于光环内的友方单位在其回合开始时恢复[2]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;；敌方单位则在其回合开始时受到[3]。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef5000z1" version="1">魂火微光</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef5000za" version="1">受影响生物正释放范围为[1]的光环。处于光环内的友方单位在其回合开始时恢复[2]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;；敌方单位则在其回合开始时受到[3]。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef500zz1" version="1">魂火微光：福佑</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef500zza" version="1">受影响生物因附近友方单位的辉光，在其每回合开始时恢复[1]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef50zzz1" version="1">魂火微光：灾厄</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef50zzza" version="1">受影响生物因附近敌方单位的辉光，在其每回合开始时受到[1]点光耀伤害。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef500002" version="1">辉光盛放</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef50000b" version="1">获得&lt;LSTag Type="Spell" Tooltip="Target_RadianceinBloom"&gt;辉光盛放&lt;/LSTag&gt;。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef5000z2" version="1">辉光盛放</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef5000zb" version="1">在[1]范围内释放你的辉光，对敌人造成伤害，并为友方单位恢复[2]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;施放此法术时，每命中一个目标，即可额外延长一回合的&lt;LSTag Type="Passive" Tooltip="SoulfireSpark"&gt;魂火微光&lt;/LSTag&gt;效果。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef500003" version="1">魂火燃炽</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef50000c" version="1">你的&lt;LSTag Type="Passive" Tooltip="SoulfireSpark"&gt;魂火微光&lt;/LSTag&gt;已升级为魂火燃炽。光环内的友方单位在其回合开始时恢复[1]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;；敌方单位则在其回合开始时受到[2]。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef5000z3" version="1">魂火燃炽</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef5000zc" version="1">受影响生物正释放范围为[1]的光环。处于光环内的友方单位在其回合开始时恢复[2]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;；敌方单位则在其回合开始时受到[3]。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef500zz3" version="1">魂火燃炽：福佑</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef500zzc" version="1">受影响生物因附近友方单位的辉光，在其每回合开始时恢复[1]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef50zzz3" version="1">魂火燃炽：灾厄</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef50zzzc" version="1">受影响生物因附近敌方单位的辉光，在其每回合开始时受到[1]点光耀伤害。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef500004" version="1">无量辉光</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef50000d" version="1">处于你的&lt;LSTag Type="Passive" Tooltip="SoulfireIgnition"&gt;魂火燃炽&lt;/LSTag&gt;半径范围内的盟友，其武器造成的伤害额外增加[1]。此外，每当你对一名敌人造成光耀伤害时，目标会获得一层&lt;LSTag Type="Status" Tooltip="MAG_RADIANT_RADIATING_ORB"&gt;光耀法球&lt;/LSTag&gt;。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef500005" version="1">魂火焚天</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef50000e" version="1">处于你&lt;LSTag Type="Passive" Tooltip="SoulfireIgnition"&gt;魂火燃炽&lt;/LSTag&gt;范围内的单位，其受到的治疗与伤害现在会在其回合开始和结束时各触发一次。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef500006" version="1">辉光失控</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef50000f" version="1">获得&lt;LSTag Type="Spell" Tooltip="Shout_RadianceUnhinged"&gt;辉光失控&lt;/LSTag&gt;。</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef5000z6" version="1">辉光失控</content>
+<content contentuid="75afaf5bbeec48939102d9037449bef5000zf" version="1">在[1]范围内释放你内在的辉光，对敌人造成伤害，并为处于你&lt;LSTag Type="Passive" Tooltip="SoulfireIgnition"&gt;魂火燃炽&lt;/LSTag&gt;范围内的友方单位恢复[2]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">SHADE WALKER</content>
+<content contentuid="h16312bfag01a2g42f8g943bg3fcba8ecfcc3" version="1">幽影魔法</content>
+<content contentuid="hec37ca35g480cg4de1gae65g3986c3592aa7" version="1">你从幽影位面本身汲取力量，灵魂中的光芒被一种不安的黑暗所吞噬。</content>
+<content contentuid="h16312bfag01a2g42f8g943bg3fcba8e00001" version="1">放出猎犬</content>
+<content contentuid="hec37ca35g480cg4de1gae65g3986c350000a" version="1">获得以&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;制造&lt;LSTag Type="Spell" Tooltip="Target_Darkness_Free"&gt;黑暗&lt;/LSTag&gt;云雾的能力，以及召唤&lt;LSTag Type="Spell" Tooltip="Target_HoundOfIllOmen"&gt;凶兆猎犬&lt;/LSTag&gt;的能力。你的猎犬在被击中时可复制自身，并会随着你升级而一同变强。此外，你还获得在黑暗中（包括魔法与非魔法黑暗）正常视物的能力，可视距离为[1]。</content>
+<content contentuid="h57ad5092g40c4g447cg8a5bg2533f84b78a6" version="1">凶兆猎犬</content>
+<content contentuid="hbb7f4a56g0fe4g48e6gb9e9gb82aab1da9a9" version="1">凶兆猎犬</content>
+<content contentuid="hc6666f16g18f9g48edg9f11g640ba54f6291" version="1">召唤出一只黑暗猎犬。</content>
+<content contentuid="hb5e2a897gcda6g429eg84b4g1d9c194d0a2e" version="1">预兆啃咬</content>
+<content contentuid="hee33bcb9g61cag4740ga65ag37a0e3696788" version="2">啃咬一个目标。</content>
+<content contentuid="h16312bfag01a2g42f8g943bg3fcba8e00002" version="1">至暗时刻</content>
+<content contentuid="hec37ca35g480cg4de1gae65g3986c350000b" version="1">获得汲取&lt;LSTag Type="Spell" Tooltip="Target_HoundOfIllOmen"&gt;凶兆猎犬&lt;/LSTag&gt;及其他召唤物生命精华的能力。当你的猎犬完成击杀时，生成一点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="hb5e2a897gcda6g429eg84b4g1d22d5f46sd6" version="1">术士的最佳伙伴</content>
+<content contentuid="hee33bcb9g61cag4740ga65ag37asd687f654" version="2">当造成击杀时，召唤此猎犬的术士获得一个&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="hb5e2a897gcda6g429eg84b4g1d22d225d4f5" version="1">灵魂虹吸</content>
+<content contentuid="hee33bcb9g61cag4740ga65ag37asd6s45484" version="2">从你的一只&lt;LSTag Type="Spell" Tooltip="Target_HoundOfIllOmen"&gt;凶兆猎犬&lt;/LSTag&gt;或其他召唤物汲取生命精华，立即将其杀死，并引发一次负能量爆炸，对[2]半径内所有敌人造成[1]。你也可以汲取其他生物所召唤的生物。每次汲取一个生物后，你恢复+1d12点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="hb5e2a897gcda6g429eg84b4g1d22d225d123" version="1">献祭</content>
+<content contentuid="hee33bcb9g61cag4740ga65ag37asd6s45654" version="2">作为一只&lt;LSTag Type="Spell" Tooltip="Target_HoundOfIllOmen"&gt;凶兆猎犬&lt;/LSTag&gt;，你可以被吸收以恢复术士的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。被吸收时会发生一次死灵能量爆炸，对半径[2]内的所有敌人造成[1]。</content>
+<content contentuid="hb5e2a897gcda6g429eg84b4g1d22d225d124" version="1">献祭</content>
+<content contentuid="hee33bcb9g61cag4740ga65ag37asd6s45655" version="2">作为一只&lt;LSTag Type="Spell" Tooltip="Target_HoundOfIllOmen"&gt;凶兆猎犬&lt;/LSTag&gt;，你可以被吸收以恢复术士的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。被吸收时会发生一次死灵能量爆炸，对半径[2]内的所有敌人造成[1]。</content>
+<content contentuid="h5cefae39gc954g4a8dg8c09g87c51c812454" version="1">黑暗预兆</content>
+<content contentuid="h28e71afdgd2b6g4fe7g91d3g72b321365688" version="2">受影响的生物会受到凶兆影响。当其死亡时，为其施加此状态的术士的猎犬将为该术士创造一个&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="h5cefae39gc954g4a8dg8c09g87c51c55d2f4" version="1">这是什么怪物！？</content>
+<content contentuid="h28e71afdgd2b6g4fe7g91d3g72b32136s9d5" version="2">受影响的生物简直就是最恶劣的那种人！</content>
+<content contentuid="h16312bfag01a2g42f8g943bg3fcba8e00003" version="1">战争之犬</content>
+<content contentuid="hec37ca35g480cg4de1gae65g3986c350000c" version="1">你现在可以同时召唤两只&lt;LSTag Type="Spell" Tooltip="Target_HoundOfIllOmen"&gt;凶兆猎犬&lt;/LSTag&gt;。你的猎犬现在可以作为一个免费动作施放&lt;LSTag Type="Spell" Tooltip="Target_UmbralWarp"&gt;幽影跃迁&lt;/LSTag&gt;，并获得了&lt;LSTag Type="Passive" Tooltip="ExtraAttack"&gt;额外攻击&lt;/LSTag&gt;被动能力。</content>
+<content contentuid="h16312bfag01a2g42f8g943bg3fcba8e2258d" version="1">幽影跃迁</content>
+<content contentuid="hec37ca35g480cg4de1gae65g3986c3566s97" version="1">跃迁至一个未被占据的、&lt;LSTag Type="Status" Tooltip="SNEAKING_HEAVILY_OBSCURED"&gt;重度遮蔽&lt;/LSTag&gt;的位置。</content>
+<content contentuid="h16312bfag01a2g42f8g943bg3fcba8e00004" version="1">暗影触及</content>
+<content contentuid="hec37ca35g480cg4de1gae65g3986c350000d" version="1">获得作为免费动作使用&lt;LSTag Type="Spell" Tooltip="Target_UmbralWarp"&gt;幽影跃迁&lt;/LSTag&gt;跃迁至你周围[1]范围内任意未被占据的&lt;LSTag Type="Status" Tooltip="SNEAKING_HEAVILY_OBSCURED"&gt;重度遮蔽&lt;/LSTag&gt;位置的能力。你的&lt;LSTag Type="Spell" Tooltip="Target_HoundOfIllOmen"&gt;凶兆猎犬&lt;/LSTag&gt;现在在死亡时会制造出一片黑暗区域。</content>
+<content contentuid="h16312bfag01a2g42f8g943bg3fcba8e55d84" version="1">死亡之暗</content>
+<content contentuid="hec37ca35g480cg4de1gae65g3986c3566s45" version="1">死亡时，制造出一片黑暗区域。</content>
+<content contentuid="h16312bfag01a2g42f8g943bg3fcba8e00005" version="1">征服之犬</content>
+<content contentuid="hec37ca35g480cg4de1gae65g3986c350000e" version="1">你现在可同时召唤三只&lt;LSTag Type="Spell" Tooltip="Target_HoundOfIllOmen"&gt;凶兆猎犬&lt;/LSTag&gt;。你的猎犬现在除了能施展&lt;LSTag Type="Spell" Tooltip="Target_UmbralWarp"&gt;幽影跃迁&lt;/LSTag&gt;外，还能施展&lt;LSTag Type="Spell" Tooltip="Shout_HowloftheDamned"&gt;亡者哀嚎&lt;/LSTag&gt;，并额外获得一个&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;。</content>
+<content contentuid="hb0a7fe8eg4b94g4208g9999gf6caa946be9e" version="1">亡者哀嚎</content>
+<content contentuid="h078f662fg68c0g4d44gb3d8g6076be5d4f6d" version="1">发出嚎叫，召唤出阴影藤蔓，有可能将附近的敌人&lt;LSTag Type="Status" Tooltip="UMBRA_ENTANGLED"&gt;缠绕&lt;/LSTag&gt;。</content>
+<content contentuid="h16312bfag01a2g42f8g943bg3fcba8e00006" version="1">漆黑一片</content>
+<content contentuid="hec37ca35g480cg4de1gae65g3986c350000f" version="1">当你处于&lt;LSTag Type="Status" Tooltip="SNEAKING_HEAVILY_OBSCURED"&gt;重度遮蔽&lt;/LSTag&gt;状态时，你进行的所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害掷骰都具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。当你的&lt;LSTag Type="Spell" Tooltip="Target_HoundOfIllOmen"&gt;凶兆猎犬&lt;/LSTag&gt;复制自身时，其复制品将永不消失，并且它们自身也能继续产生新的复制品。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">VOLCANIST</content>
+<content contentuid="9585509cf15f491a86ba751105cc210000000" version="1">狂乱之魂</content>
+<content contentuid="9585509cf15f491a86ba751105cc2100zzzzz" version="1">你的血脉中怒号着无尽严冬。你冰封力量之所及，无不在冻原的酷寒下陷入疯狂。</content>
+<content contentuid="9585509cf15f491a86ba751105cc210000001" version="1">凛冬将至</content>
+<content contentuid="9585509cf15f491a86ba751105cc21000000a" version="1">造成伤害时，额外造成等同于你术士等级的寒冷伤害。此加值不适用于副手武器造成的伤害。</content>
+<content contentuid="9585509cf15f491a86ba751105cc210000002" version="1">寒冽狂乱</content>
+<content contentuid="9585509cf15f491a86ba751105cc21000000b" version="1">造成伤害有几率对目标施加一回合的&lt;LSTag Type="Status" Tooltip="MADNESS"&gt;疯狂&lt;/LSTag&gt;。</content>
+<content contentuid="9585509cf15f491a86ba751105cc210000003" version="1">冬月收割</content>
+<content contentuid="9585509cf15f491a86ba751105cc21000000c" version="1">每回合一次，当你对&lt;LSTag Type="Status" Tooltip="MADNESS"&gt;疯狂&lt;/LSTag&gt;敌人造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，创造1点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="9585509cf15f491a86ba751105cc210000004" version="1">狂乱暴雪</content>
+<content contentuid="9585509cf15f491a86ba751105cc21000000d" version="1">陷入&lt;LSTag Type="Status" Tooltip="MADNESS"&gt;疯狂&lt;/LSTag&gt;的敌人每回合受到[1]。此外，你无视敌人和物品对寒冷伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="9585509cf15f491a86ba751105cc210000005" version="1">杀戮谵妄</content>
+<content contentuid="9585509cf15f491a86ba751105cc21000000e" version="1">&lt;LSTag Type="Status" Tooltip="MADNESS"&gt;疯狂&lt;/LSTag&gt;敌人在以其盟友为目标时，会造成最大可能的伤害值。其也被视作其盟友的首要目标。</content>
+<content contentuid="9585509cf15f491a86ba751105cc210000006" version="1">冰封灵魂</content>
+<content contentuid="9585509cf15f491a86ba751105cc21000000f" version="1">每回合一次，使用&lt;LSTag Type="Passive" Tooltip="CreationaryText"&gt;创生术&lt;/LSTag&gt;时，[1]范围内的敌人受到[2]。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">WILD MAGIC</content>
+<content contentuid="ha09bcdedg1cb1g4a53ga72dgb9bf9bbb3cb0" version="1">火山术士</content>
+<content contentuid="hd862715eg884cg4039ga1a6g59c36e569ddf" version="2">火山术士</content>
+<content contentuid="h6cc6b6fega327g411ag9b33g098e0c8636b1" version="3">灼热之火在你体内沸腾，那是古老而不可逆转的烈焰，既难以预料，又无法控制。</content>
+<content contentuid="h14011b40g647cg4560g8a71g0ddec16c4753" version="2">熔岩体质</content>
+<content contentuid="h476f70abgabb6g4b83g9c5dg0c73cbe34904" version="14">对敌人或物体造成伤害时，你无视火焰伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。在你每回合开始时，以及当你造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，获得一层&lt;LSTag Type="Status" Tooltip="MAG_FIRE_HEAT"&gt;灼热&lt;/LSTag&gt;。</content>
+<content contentuid="h74aaf9a2g8faag4fb3gb244g4bb2470fb648" version="2">悲壮反击</content>
+<content contentuid="hc277c521g31b6g4c21gb01ag7d599d569e7e" version="2">当一名盟友即将受到伤害时，你可以消耗一层&lt;LSTag Type="Status" Tooltip="MAG_FIRE_HEAT"&gt;灼热&lt;/LSTag&gt;，向攻击者发射一枚&lt;LSTag Type="Spell" Tooltip="Projectile_PyrrhicFlare"&gt;悲壮耀斑&lt;/LSTag&gt;。此外，击杀一名处于&lt;LSTag Type="Status" Tooltip="BURNING"&gt;燃烧&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="BURNING_LAVA"&gt;熔融&lt;/LSTag&gt;状态的敌人将恢复一点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="h74aaf9a2g8faag4fb3gb244g4bb247023512" version="2">悲壮反击</content>
+<content contentuid="hc277c521g31b6g4c21gb01ag7d599d5sd6f8" version="2">当一名盟友即将受到伤害时，消耗一层&lt;LSTag Type="Status" Tooltip="MAG_FIRE_HEAT"&gt;灼热&lt;/LSTag&gt;，向攻击者发射一枚&lt;LSTag Type="Spell" Tooltip="Projectile_PyrrhicFlare"&gt;悲壮耀斑&lt;/LSTag&gt;。</content>
+<content contentuid="h74aaf9a2g8faag4fb3gb244g4bb24225d364" version="2">悲壮耀斑</content>
+<content contentuid="hc277c521g31b6g4c21gb01ag7d599d56d8f9" version="2">一道灼热到足以让人误以为地面已化作一小片岩浆的耀斑。</content>
+<content contentuid="h4ce8f1b2ga05eg462cg9504gadc745415456" version="3">焦灼之歌</content>
+<content contentuid="h68bbe23dg8336g4c12g917dgbf9c5ac97845" version="2">你获得对火焰伤害的&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。当你拥有&lt;LSTag Type="Status" Tooltip="MAG_FIRE_HEAT"&gt;灼热&lt;/LSTag&gt;层数并造成火焰伤害时，会向目标周围[1]范围内的另一名敌人发射一枚&lt;LSTag Type="Spell" Tooltip="Projectile_PyrrhicFlare_Chain"&gt;闪烁的悲怆焰矢&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每发射一枚悲怆焰矢，你的灼热层数减少1层；且只有当目标敌人未处于&lt;LSTag Type="Status" Tooltip="BURNING"&gt;燃烧&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="BURNING_LAVA"&gt;融化&lt;/LSTag&gt;状态时，才能被悲怆焰矢选为目标。该效果可随时开启或关闭。</content>
+<content contentuid="h74aaf9a2g8faag4fb3gb244g4bb2422weakr" version="2">闪烁的悲怆焰矢</content>
+<content contentuid="hc277c521g31b6g4c21gb01ag7d599d5weakr" version="2">一道闪烁的焰矢，触之仍灼热异常。</content>
+<content contentuid="hdd253f93g3119g4c14g9dadgcd0ae3d3d655" version="1">火山喷发</content>
+<content contentuid="h4099049ag1c50g49fegb46fg8a5919w5d888" version="1">每场战斗遭遇中一次，你可以立即爆发，在你周围[2]范围内所有敌人脚下生成一片[1]大小的岩浆池。</content>
+<content contentuid="hdd253f93g3119g4c14g9dadgcd0ae3d6f5d8" version="1">火山喷发</content>
+<content contentuid="h4099049ag1c50g49fegb46fg8a5919w7f8d5" version="1">爆发，在你周围[2]范围内所有敌人脚下生成一片[1]大小的岩浆池。</content>
+<content contentuid="h4ce8f1b2ga05eg462cg9504gadc74546a954" version="3">熔炉熔炼</content>
+<content contentuid="h68bbe23dg8336g4c12g917dgbf9c5ac6a988" version="2">你的&lt;LSTag Type="Spell" Tooltip="Projectile_PyrrhicFlare"&gt;悲壮耀斑&lt;/LSTag&gt;现在会使敌人进入&lt;LSTag Type="Status" Tooltip="BURNING_LAVA"&gt;熔融&lt;/LSTag&gt;状态。</content>
+<content contentuid="hc580238eg0032g4f7fg9d2ag7f95874066cf" version="2">烈焰束缚</content>
+<content contentuid="h6fa01c82g439eg42c5g8c62g0169cf08fd50" version="3">激活&lt;LSTag Type="Status" Tooltip="Tooltip_MAG_Fire_Heat_Convergence_Passive"&gt;灼热趋同&lt;/LSTag&gt;后，你可以消耗十层&lt;LSTag Type="Status" Tooltip="MAG_FIRE_HEAT"&gt;灼热&lt;/LSTag&gt;来施放&lt;LSTag Type="Spell" Tooltip="Target_MeteoricBurst"&gt;陨星爆&lt;/LSTag&gt;。</content>
+<content contentuid="hc580238eg0032g4f7fg9d2ag7f93d6f512d5" version="2">陨星爆</content>
+<content contentuid="h6fa01c82g439eg42c5g8c62g01696s8sfsd6" version="3">释放你体内积蓄的潜能，摧毁附近的一切！</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">META MAGIC</content>
+<content contentuid="h63415200gb6c7g41c2g9d2dg8a0341e5afe3" version="1">狂野的魔法在你的血管中迸发嘶鸣。&lt;br&gt;&lt;br&gt;当你施放一环或更高环阶的法术时，有可能触发一次积极的、不可控的魔法涌动，在你周围乃至体内随机爆发。只有消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;施放的法术才能触发此类涌动。</content>
+<content contentuid="h3d5cb14egfdceg4f20g8ae3g8058799bf222" version="5">混沌之潮</content>
+<content contentuid="h8cefbec7g0aefg43c7ga0a7gb4cfd15f8385" version="5">当此被动效果激活时，你将不再因施法而经历积极的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌。取而代之的是，当你对[1]范围内的生物施放法术时，有几率迫使该生物经历一次负面的浪涌。只有消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;施放的法术才能触发此类涌动。</content>
+<content contentuid="he34f26e9g95a3g4babg97ebg8751a6249b16" version="4">混沌之潮</content>
+<content contentuid="h62b271f9g503eg4418ga3ccg18828562c2ab" version="5">受影响的生物在施法时将不再经历积极的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌。相反，当受影响的生物对其[1]范围内的其他生物施放法术时，这些目标生物有几率经历一次负面浪涌。只有消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;施放的法术才能触发此类涌动。</content>
+<content contentuid="he34f26e9g95a3g4babg97ebg8751a628a454" version="4">混沌之潮</content>
+<content contentuid="h62b271f9g503eg4418ga3ccg18828568a645" version="5">当施加此状态的施法者对该生物施放法术时，受影响的生物有几率经历一次负面的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌。只有消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;施放的法术才能触发此类涌动。</content>
+<content contentuid="he34f26e9g95a3g4babg97ebg8751a629a454" version="4">浪涌</content>
+<content contentuid="h62b271f9g503eg4418ga3ccg188285612344" version="5">受影响的生物引发&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌的几率提高。此效果也适用于迫使其他生物经历浪涌的情况。</content>
+<content contentuid="h184ab785gdae3g4b7ega249ge43291778754" version="4">狂野本能</content>
+<content contentuid="h63415200gb6c7g41c2g9d2dg8a0341e66885" version="5">当你造成击杀或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，你下一次施法引发&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌的几率在接下来的三回合内提高。此效果也适用于迫使其他生物经历浪涌的情况。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gb7c7469ed200" version="1">扭曲幸运</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0af5966805be" version="1">当一个你能看到的生物进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;时，你可以作为一个免费的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;，为其检定结果附加一个+/-1d4的加值或减值。</content>
+<content contentuid="h1e0448a4g9072g4842g8df5gb3984fdbd6e0" version="1">扭曲幸运: 加值</content>
+<content contentuid="h3d5cb14egfdceg4f20g8ae3g8058799bf223" version="1">扭曲幸运: 减值</content>
+<content contentuid="h184ab785gdae3g4b7ega249ge43291798484" version="4">狂野创生术</content>
+<content contentuid="h63415200gb6c7g41c2g9d2dg8a0341eieeud" version="5">你现在可以对盟友和敌人使用&lt;LSTag Type="Passive" Tooltip="CreationaryText"&gt;创生术&lt;/LSTag&gt;。对生物使用创生术会使其经历一次&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌。盟友经历积极浪涌，而敌人则经历负面浪涌。敌人不会从被创生术选中中获得任何有益效果。</content>
+<content contentuid="h3d5cb14egfdceg4f20g8ae3g80587992a151" version="5">受控混沌</content>
+<content contentuid="h437e35c5g2bb2g4105ga23fgc49934caed3c" version="1">当一名敌人在你周围[1]范围内施放法术时，你可以消耗你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;，立即在自己身上触发一次积极的&lt;LSTag Type="Passive" Tooltip="WildMagic"&gt;狂野魔法浪涌&lt;/LSTag&gt;。</content>
+<content contentuid="h3d5cb14egfdceg4f20g8ae3g80587992a364" version="5">受控混沌</content>
+<content contentuid="h6d6d7ca1g688fg4f55gb88eg2d5ce53da4b7" version="1">当一名敌人在你周围[1]范围内施放法术时，立即在自己身上触发一次积极的&lt;LSTag Type="Passive" Tooltip="WildMagic"&gt;狂野魔法浪涌&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">PASSIVES</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e00010" version="1">巫术杂物店</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e0000j" version="1">在你的掌握之中，是那未被驯服的奥术边界。&lt;br&gt;一个可供你汲取并随意塑造的创造力源泉。</content>
+<content contentuid="hc4758e5dg1f1dg424agadb4gc4ffdd2dd25d" version="1">超魔：法术吸收</content>
+<content contentuid="h64f78215gd47bg4c27gb0cegdd366d8ff6d9" version="3">造成伤害的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;会将伤害转化为环绕你身体的奥术护盾，使你获得对元素伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，持续三回合。&lt;br&gt;&lt;br&gt;每次施放消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="hc4758e5dg1f1dg424agadb4gc4ffdd2ggggg" version="1">奥术护盾</content>
+<content contentuid="h64f78215gd47bg4c27gb0ceg3efs6d8ggggg" version="3">受影响的生物被奥术护盾包裹，获得对元素伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="hc4758e5dg1f1dg424agadb4gc4ffdd25f458" version="1">超魔：法术浴血</content>
+<content contentuid="h64f78215gd47bg4c27gb0ceg3efs6d8f4e58" version="3">造成伤害的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;会使敌人进入&lt;LSTag Type="Status" Tooltip="BLEEDING"&gt;流血&lt;/LSTag&gt;状态，持续三回合。&lt;br&gt;&lt;br&gt;每次施放消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="hc4758e5dg1f1dg424agadb4gc491239fcc29" version="1">超魔：法术谨慎</content>
+<content contentuid="hc60f063eg9286g4461g9781g3d6d66af7384" version="1">法术谨慎</content>
+<content contentuid="h64f78215gd47bg4c27gb0ceg3ee5003c972e" version="3">盟友不会被造成区域伤害的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;选为目标。&lt;br&gt;&lt;br&gt;每次施放消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="h128bef82g7eb4g4ce1g9d55g5f0e816da7c5" version="1">此法术不会以盟友为目标。</content>
+<content contentuid="hc4758e5dg1f1dg424agadb4gc4ffdd2ff2d5" version="1">超魔：法术防御</content>
+<content contentuid="h64f78215gd47bg4c27gb0ceg3efs6d8ff6d9" version="3">造成伤害的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;会使奥术护甲在你体表扩张，使你获得对物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，持续三回合。&lt;br&gt;&lt;br&gt;每道法术消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="hc4758e5dg1f1dg424agadb4gc4ffdd2fffff" version="1">奥术防御</content>
+<content contentuid="h64f78215gd47bg4c27gb0ceg3efs6d8fffff" version="3">受影响的生物被奥术能量包裹，获得对物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="h012601ccgea72g43b0g91b2g572f03bbb6d4" version="1">超魔：法术及远</content>
+<content contentuid="hb9ef85e6gb3d0g4295g8c89g69a102a0444a" version="1">法术及远</content>
+<content contentuid="he1147466g80a3g40ccgbbe1gdf4994ed93dd" version="2">将目标法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;的射程增加50%。近战法术和戏法则获得[3]的射程。&lt;br&gt;&lt;br&gt;每次施放消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="99c1e12b-c42a-4f5e-8f54-93a872203eff" version="1">超魔：法术惊惧</content>
+<content contentuid="b658d6c8-84a4-4a7a-9052-0031bb1a1e2c" version="1">造成伤害的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;有几率使敌人陷入&lt;LSTag Type="Status" Tooltip="FEARED"&gt;恐惧&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;每次施放消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="bfef4598-bd6d-4323-a650-3d4c080bde78" version="1">超魔：法术强效</content>
+<content contentuid="18f6a18a-086e-492f-8ba7-f8fc342ecc6a" version="1">造成伤害的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;在进行伤害掷骰时具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每次施放消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="h96ae89c4g5df4g4052g8aa6gc5e668e13cdf" version="1">超魔：法术延时</content>
+<content contentuid="h9dacdfbcg09bag4071gb453g164764a12a95" version="1">法术延时</content>
+<content contentuid="hb3a51851g669dg4c80g9836g6d61b366e36a" version="2">使法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成的状态、召唤物和表面效果的持续时间翻倍。&lt;br&gt;&lt;br&gt;每次施放消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="b67943af-2d75-4195-a419-0663f5d3d86d" version="1">超魔：法术偏好</content>
+<content contentuid="bd0082d0-8e05-4d59-8ff4-44ab10487803" version="1">造成伤害且需要&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;，其攻击检定获得+10加值。&lt;br&gt;&lt;br&gt;每次施放消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="h23774168gb8fbg45c1g9e1ag62d9a4ccb9bd" version="1">超魔：法术顽强</content>
+<content contentuid="hc6d29819g33d5g4ca7g9957gb8c47d823262" version="1">法术顽强</content>
+<content contentuid="h73917ce3gc827g49e4ga954g8a5f696de6f7" version="4">需要进行&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;的法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;的目标，在进行豁免检定时具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每次施放消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="0287fd8d-84da-4799-a59f-a6b5d75aa7f0" version="1">超魔：法术极效</content>
+<content contentuid="f29e1f76-9c88-4dee-9923-81e924388937" version="1">法术和戏法&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成最大伤害值。&lt;br&gt;&lt;br&gt;每环位消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。戏法消耗3点术法点。</content>
+<content contentuid="689cae2f-e4ff-44cc-84ce-180aa6727a03" version="1">超魔：法术穿透</content>
+<content contentuid="259166d2-1d55-416e-82f8-20a96e4d4467" version="1">对敌人或物体造成伤害的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;无视所有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每次施法消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="h2a4fba9dg0b06g4e44ga7b4gbd11d93de433" version="1">超魔：法术瞬发</content>
+<content contentuid="h7a4aed26ga038g4775g885ag81cc91f418ac" version="1">法术瞬发</content>
+<content contentuid="hc94b3484g2ddcg4479g81bbgf237ca981795" version="2">原本需要消耗一个&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;施放的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;，现在改为消耗一个&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;消耗的&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;数量为所用&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;等级的两倍。戏法消耗 2 点术法点。</content>
+<content contentuid="e04344f9-0869-41d5-9d20-f2ffd52d2f5f" version="1">超魔：法术恢复</content>
+<content contentuid="7c5a2258-ad8c-45b2-84d3-e1ffd65sd845" version="1">造成伤害的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;同时会恢复你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;，恢复量等于你造成伤害的一半。&lt;br&gt;&lt;br&gt;消耗的&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;数量等于所用&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;的等级。戏法消耗 1 点术法点。</content>
+<content contentuid="e04344f9-0869-41d5-9d20-f24436328a4d" version="1">超魔：法术复原</content>
+<content contentuid="7c5a2258-ad8c-45b2-84d3-e14a32f06425" version="1">以单个生物为目标的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;同时会提供&lt;LSTag Type="Spell" Tooltip="Target_LesserRestoration"&gt;次级复原术&lt;/LSTag&gt;的效果。&lt;br&gt;&lt;br&gt;每次施法消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="hf10d3b19gf204g481ag81e0gc655e95ss6d8" version="1">超魔：法术寻觅</content>
+<content contentuid="hf10d3b19gf204g481ag81e0gc655e95dd2f5" version="1">需要进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;并造成伤害的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;，其攻击检定具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每次施法消耗 1 点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="habc7fd18gb0f1g437eg9bb5g58240269b7ef" version="1">超魔：法术默发</content>
+<content contentuid="h51c6fd28gb431g46bfg8415gad6a9a5151a4" version="1">法术默发</content>
+<content contentuid="h8a8eecf4g22ddg45f0ga601g761c17d002e0" version="2">可以在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每次施法消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="0c593a86-7a4a-4b72-b4a0-c3a1e191211e" version="1">超魔：法术暴风</content>
+<content contentuid="b0bc6550-9678-4d3d-8530-fce9d32f77b6" version="1">造成伤害的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;会将敌人击退[1]，若目标力量&lt;LSTag Tooltip="SavingThrow"&gt;豁免&lt;/LSTag&gt;失败，还可能使其陷入&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;每次施法消耗[2]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="e38654de-fd40-4f34-96c6-25a5886af1a9" version="1">超魔：法术三重</content>
+<content contentuid="1468eac4-3b98-4861-9a24-579a9a78235e" version="1">原本只能以一个生物为目标的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;，现在可以额外选择两个目标。&lt;br&gt;&lt;br&gt;每环位消耗[1]点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。戏法消耗3点术法点。</content>
+<content contentuid="h7f172d6cg6359g4158gb711gcd159662cc53" version="1">对于不发射弹道的法术，目标之间必须在[1]范围内。</content>
+<content contentuid="h8c9f627fgff0ag4f0bgab3dg2f1e75e85e4b" version="1">超魔：法术成双</content>
+<content contentuid="h8d567697g1843g4bdcga303g744782e3c803" version="1">法术成双</content>
+<content contentuid="hf96ed50cg50d3g4ce9g87bbg295a0910065f" version="2">原本只能以一个生物为目标的法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;，现在可以额外选择一个目标。&lt;br&gt;&lt;br&gt;消耗的&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;数量等于所用&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;的等级。戏法消耗 2 点术法点。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500001" version="1">奥术溢出</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000a" version="1">当你造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，你获得一个&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。此效果每回合只能触发一次。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500002" version="1">奥术压迫</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000b" version="1">在使用&lt;LSTag Type="Spell" Tooltip="Shout_CreateSpellSlotLVL2"&gt;法术导引&lt;/LSTag&gt;或&lt;LSTag Type="Spell" Tooltip="Shout_CreateSorceryPointsLVL2"&gt;术法导引&lt;/LSTag&gt;之后，位于你[1]范围内的敌人在尝试抵抗你的法术效果时需以&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;进行检定。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b5000z2" version="1">奥术压迫</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b5000zb" version="1">受影响的生物迫使[1]范围内的敌人在尝试抵抗法术效果时以&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;进行检定。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500zz2" version="1">奥术压迫</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500zzb" version="1">受影响的生物在尝试抵抗法术效果时需以&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;进行检定。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500003" version="1">奥术储备</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000c" version="1">每回合一次，施放法术时可获得一个&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500004" version="1">魅力灌注</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000d" version="1">你施放的法术在伤害掷骰中额外加上你的&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500005" version="1">魅力护盾</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000e" version="1">只要你拥有&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;，你就获得对所有伤害类型的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。每次你被敌人造成伤害时，立即失去1点术法点。此能力可随时切换启用或关闭。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500006" version="1">潜伏充能</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000f" version="1">当你处于&lt;LSTag Type="Status" Tooltip="FLANKED"&gt;受威胁&lt;/LSTag&gt;状态时，你施放的所有&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;和法术的伤害增加你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500007" version="1">元素余晖</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000g" version="1">使用造成元素伤害的法术会使目标及其[1]范围内的敌人根据你造成的伤害类型而遭受相应的状态效果。此效果可随时切换开启或关闭。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;&lt;LSTag Type="Passive" Tooltip="ElementalAfterglow_Description"&gt;效果列表&lt;/LSTag&gt;</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bw65e4fs65859" version="1">&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;元素余晖效果：&lt;br&gt;&lt;br&gt;强酸伤害：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="ACID"&gt;强酸&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;寒冷伤害：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="MAG_INCREASED_DAMAGE_COLD"&gt;霜噬&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;火焰伤害：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="BURNING"&gt;燃烧&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;力场伤害：&lt;br&gt;将生物拉近[1]&lt;br&gt;&lt;br&gt;闪电伤害：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="SHOCKED"&gt;感电&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;黯蚀伤害：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="CHILL_TOUCH"&gt;冻寒之触&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;毒素伤害：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="POISONED"&gt;中毒&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;心灵伤害：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="MIND_SLIVER"&gt;心灵之楔&lt;/LSTag&gt;&lt;br&gt;&lt;br&gt;雷鸣伤害：&lt;br&gt;将生物击退[1]&lt;br&gt;&lt;br&gt;光耀伤害：&lt;br&gt;&lt;LSTag Type="Status" Tooltip="MAG_RADIANT_RADIATING_ORB"&gt;光耀法球&lt;/LSTag&gt;</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500008" version="1">迷魂影响</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000h" version="1">你的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;获得+1加值。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500009" version="1">瞬隙真空</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000i" version="1">获得一项能力：消耗2点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;，将所有生物拉拽至你所选择的单一位置。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b5000z9" version="1">瞬隙真空</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b5000zi" version="1">将所有生物拉拽至你所选择的单一位置。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500010" version="1">本质顿悟</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000j" version="1">获得法术&lt;LSTag Type="Spell" Tooltip="Shout_AstralKnowledge"&gt;星界知识&lt;/LSTag&gt;。</content>
+<content contentuid="ha0878ce5g786eg4378gbe0cg71198ee08806" version="2">星界知识</content>
+<content contentuid="h9cc47c36g2a6bg4bebg99ebgaafdce5eece7" version="3">获得所选&lt;LSTag Tooltip="Abilities"&gt;属性&lt;/LSTag&gt;对应的所有&lt;LSTag Tooltip="Skill"&gt;技能&lt;/LSTag&gt;的&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;。此外，你无法在该属性的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中失败。</content>
+<content contentuid="he5f3f4bcg5e41g4891g854dg5f4550004620" version="2">星界知识：力量</content>
+<content contentuid="he2b6a24cg0fbag4353gbdaeg581b7a83d3cd" version="1">获得运动技能的&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;。此外，你在基于力量的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中不会失败。</content>
+<content contentuid="h84ca7adbg029cg40bcg9e6bg097712a0c950" version="2">星界知识：敏捷</content>
+<content contentuid="h22aba1bfge051g4ad7g8d71g1153b88a4a98" version="1">获得体操、巧手和隐匿技能的&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;。此外，你在基于敏捷的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中不会失败。</content>
+<content contentuid="hcc2a1496g202cg4585g803ag55f167b48ed5" version="2">星界知识：智力</content>
+<content contentuid="h0994a31ag3b86g424dgb3cfg0887a13659be" version="2">获得奥秘、历史、调查、自然和宗教技能的&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;。此外，你在基于智力的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中不会失败。</content>
+<content contentuid="hc1a457a4g7326g4ce1g8f8ag678ef7248728" version="2">星界知识：感知</content>
+<content contentuid="h20c736abg3464g4260g98cag5e1a5f319865" version="1">获得驯兽、洞悉、医药、察觉和求生技能的&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;。此外，你在基于感知的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中不会失败。</content>
+<content contentuid="h5e169eecg4858g4642ga515g6dc3f0b830fb" version="2">星界知识：魅力</content>
+<content contentuid="hbcdb66f2g38ffg466fga2bfg446de8ba90d8" version="1">获得欺瞒、威吓、表演和游说技能的&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;。此外，你在基于魅力的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中不会失败。</content>
+<content contentuid="h9f556d73g5ac7g4de3g9184g11eea1d67097" version="2">星界知识：力量</content>
+<content contentuid="h938345dcg4f2cg4b08gb2b2g504ac83a7138" version="1">受此影响的生物获得运动技能的&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;，且无法在基于力量的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中失败。</content>
+<content contentuid="h9c712058g3ba2g41fagbc48gf0160f6b13b1" version="2">星界知识：敏捷</content>
+<content contentuid="h61cce8bcgac40g45e9g83a2g76a0ee833a5e" version="1">受此影响的生物获得体操、巧手和隐匿技能的&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;，且无法在基于敏捷的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中失败。</content>
+<content contentuid="h2372c8fdg5e11g4153g8016g001a27c4b7b5" version="2">星界知识：智力</content>
+<content contentuid="hf76d131dgbdb2g404aga3d1g51d07d25c50a" version="1">受此影响的生物获得奥秘、历史、调查、自然和宗教技能的&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;，且无法在基于智力的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中失败。</content>
+<content contentuid="h8e49ec2cgded7g451cg9c1eg6929399f2bde" version="2">星界知识：感知</content>
+<content contentuid="h219c2d3cg3ef3g4503g82cdgd1cbd54f03d2" version="1">受此影响的生物获得驯兽、洞悉、医药、察觉和求生技能的&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;，且无法在基于感知的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中失败。</content>
+<content contentuid="h04a8bdcagc622g4cd3gb1dag0823e39983ad" version="2">星界知识：魅力</content>
+<content contentuid="h9a86a4a0ga35fg496cg88eag7f0cfedac89a" version="1">受此影响的生物获得欺瞒、威吓、表演和游说技能的&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;，且无法在基于魅力的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中失败。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500011" version="1">闪避折跃</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000k" version="1">当你或你的盟友被[1]范围内的敌人攻击时，你可以作为一个免费的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;，强制攻击者与目标交换位置。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500z11" version="1">闪避折跃</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b5000zk" version="1">当你或你的盟友被[1]范围内的敌人攻击时，强制攻击者与目标交换位置。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500012" version="1">潜藏敏锐</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000l" version="1">当你造成击杀时，获得&lt;LSTag Type="Status" Tooltip="MAG_GISH_ARCANE_ACUITY"&gt;奥术敏锐&lt;/LSTag&gt;状态，持续三回合。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500013" version="1">雾遁</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000m" version="1">当你在&lt;LSTag Type="Status" Tooltip="FLANKED"&gt;受威胁&lt;/LSTag&gt;状态下开始你的回合时，你可以施放&lt;LSTag Type="Spell" Tooltip="Target_MistyStep"&gt;迷踪步&lt;/LSTag&gt;，且无需消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500014" version="1">奥秘强化</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000n" version="1">当你基于法术的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;时，你的法术伤害掷骰也具有优势。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500015" version="1">自然漩涡</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000o" version="1">当[1]范围内的生物施放法术时，你获得两层&lt;LSTag Type="Status" Tooltip="SORCEROUS_OVERFLOW"&gt;术法溢流&lt;/LSTag&gt;，而非一层。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500016" version="1">激涌之血</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000p" version="1">当你被敌人造成伤害时，获得一层&lt;LSTag Type="Status" Tooltip="SORCEROUS_OVERFLOW"&gt;术法溢流&lt;/LSTag&gt;。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500017" version="1">共享创生</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000q" version="1">&lt;LSTag Type="Spell" Tooltip="Shout_CreateSpellSlotLVL2"&gt;法术导引&lt;/LSTag&gt;现在可以以盟友为目标。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500018" version="1">法术精研</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000r" version="1">你可以消耗1点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;，使任意一次&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500019" version="1">法术专注</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000s" version="1">在使用&lt;LSTag Type="Passive" Tooltip="CreationaryText"&gt;创生术&lt;/LSTag&gt;后，你在本回合剩余时间内进行的所有法术&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500z19" version="1">法术专注</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b5000zs" version="1">受影响的生物在本回合剩余时间内，其所有法术&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500020" version="1">隐秘协同</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b50000t" version="1">在战斗中，你可以选择每回合消耗1点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;来获得&lt;LSTag Type="Status" Tooltip="MAG_GISH_ARCANE_SYNERGY"&gt;奥术协同&lt;/LSTag&gt;状态。此效果可随时切换开启或关闭。</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b500z20" version="1">隐秘协同</content>
+<content contentuid="7ece8b0a155648e49a0b00a7bc8644b5000zt" version="1">受影响的生物在战斗中每回合消耗1点&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;以维持其&lt;LSTag Type="Status" Tooltip="MAG_GISH_ARCANE_SYNERGY"&gt;奥术协同&lt;/LSTag&gt;状态。</content>
+
+</contentList>

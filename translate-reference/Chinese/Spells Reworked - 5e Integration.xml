@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+		<content contentuid="06ccff5b74f84871a26d66436d5da6d500001" version="2">轰鸣剑</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000a" version="1">使用近战武器攻击一个生物；若其选择移动，则会再次受到[1]。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可以在处于&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施展。</content>
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d5000a1" version="2">轰鸣能量</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e59000aa" version="1">受影响的生物如果选择移动，则会受到[1]。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500002" version="2">操火术</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000b" version="1">创造一片[1]大小的火焰区域，或者完全熄灭一个生物、物体或表面的火焰。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在处于&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施展，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。</content>
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500022" version="2">创造火焰</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e59000bb" version="1">创造一片[1]大小的火焰区域。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在处于&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施展，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。</content>
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500222" version="2">熄灭火焰</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e5900bbb" version="1">熄灭一个燃烧中的生物、物体或表面。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在处于&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施展，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500003" version="2">创造篝火</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000c" version="1">创造一个魔法营火，给予范围内[1]的所有生物对火焰伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d5000a3" version="2">篝火舒适</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e59000ac" version="1">受影响的生物在距离营火[1]范围内时，对火焰伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500004" version="2">德鲁伊伎俩</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000d" version="1">尝试&lt;LSTag Type="Status" Tooltip="ENSNARED_VINES"&gt;缠绕&lt;/LSTag&gt;另一个生物。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500005" version="1">寒冻术</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000e" version="1">触碰一个生物，在其周围形成麻木的霜冻，使其下一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d5000a5" version="1">寒冻术</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e59000ae" version="1">受影响生物在&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;中具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。造成伤害后该效果移除。</content>
+	
+		<content contentuid="06ccff5b74f84871a26d66436d5da6d500006" version="1">炎翠剑</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000f" version="1">使用近战武器攻击一个生物，造成一道火花飞溅到[1]范围内的另一个敌人身上，造成[2]。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可以在处于&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施展。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500007" version="1">狂风怒吼</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000g" version="1">在你周围创造一片[1]范围的风域，移除地表效果，并可能将生物击退[2]距离。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500008" version="1">召唤虫群</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000h" version="1">在目标周围召唤一群微小的蜘蛛，可能将其&lt;LSTag Type="Status" Tooltip="SPIDER_INFESTATION"&gt;感染&lt;/LSTag&gt;。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500009" version="1">电弧激涌</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000i" version="1">从指尖射出一道闪电攻击一个生物，可能使其陷入&lt;LSTag Type="Status" Tooltip="SHOCKED"&gt;感电&lt;/LSTag&gt;状态。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500010" version="1">魔石术</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000j" version="1">当你未处于&lt;LSTag Type="Status" Tooltip="FLANKED"&gt;受威胁&lt;/LSTag&gt;状态时，投掷一颗魔法石，立即传送到石头落地的位置。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可以在处于&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施展，并且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500011" version="1">心灵之楔</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000k" version="1">对一个生物造成心灵伤害，可能&lt;LSTag Type="Status" Tooltip="MIND_SLIVER"&gt;撕裂&lt;/LSTag&gt;其清晰思考的能力。</content>
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500a11" version="1">心灵撕裂</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e59000ak" version="1">受影响生物在其下一次&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中承受-1d4的减值。此外，其无法使用护甲提供的元素&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500012" version="1">泥肤术</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000l" version="1">将自己裹上一层魔法硬化&lt;LSTag Type="Status" Tooltip="MUD_MANTLE"&gt;泥壳&lt;/LSTag&gt;，完美贴合你的身体轮廓。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;沉默&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;静音&lt;/LSTag&gt;状态下施放。</content>
+<content contentuid="06ccff5b74f84871a26d66436d5da6d500a12" version="1">泥肤术</content>
+<content contentuid="aa20553d362b4ff6b5d95c70e4e37e59000al" version="1">受影响生物体表覆盖一层魔法硬化泥壳，完美贴合其身体轮廓。其对下一次受到的元素伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，且不会陷入&lt;LSTag Type="Status" Tooltip="BURNING"&gt;燃烧&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;受到伤害后该效果移除。</content>
+
+		<content contentuid="06ccff5b74f84871a26d66436d5da6d500013" version="1">魔法伎俩</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000m" version="1">创造一个自己的幻影分身，迫使下一次针对你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;必须以&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;进行。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放。</content>
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500a13" version="1">魔法伎俩</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e59000am" version="1">受影响的生物创造了一个自己的幻影分身，迫使下一次针对其的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;必须以&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;进行。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500014" version="1">原初蛮击</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000n" version="1">引导原始魔法，使你的指甲变得锋利，能够用利爪撕扯目标，可能使其&lt;LSTag Type="Status" Tooltip="POISONED"&gt;中毒&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500015" version="1">激流术</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000o" version="1">使一个生物变得&lt;LSTag Type="Status" Tooltip="WET"&gt;潮湿&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500016" version="1">维生术</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000p" version="1">从远处恢复一名盟友的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500017" version="1">剑刃爆发</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000q" version="1">在你周围召唤一个[1]范围的刀刃旋风。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500018" version="1">鸣雷破</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000r" version="1">释放一声震耳欲聋的巨响，对[1]范围内的所有附近生物造成伤害。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500019" version="1">亡者丧钟</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000s" version="1">在掌心凝聚出悲伤丧钟的回响，充满目标生物周围的空气。如果目标生物的生命值低于其总生命值的一半，则会受到双倍伤害。</content>
+
+	<content contentuid="06ccff5b74f84871a26d66436d5da6d500020" version="1">光耀祷词</content>
+	<content contentuid="aa20553d362b4ff6b5d95c70e4e37e590000t" version="1">说出一个神圣的字词，使圣光在你周围[1]范围内爆发，对异怪、妖精、邪魔和不死生物造成双倍伤害。</content>
+	
+		<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000001" version="1">吸收元素</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd00000a" version="1">使一个生物获得你选择的元素类型的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，持续三回合。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;沉默&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;静音&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000a1" version="1">吸收元素 (强酸)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000aa" version="1">使一个生物获得对强酸伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;沉默&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;静音&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aa1" version="1">吸收元素 (强酸)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aaa" version="1">受影响的生物获得对强酸伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000a2" version="1">吸收元素 (寒冷)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000ab" version="1">使一个生物获得对寒冷伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;沉默&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;静音&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aa2" version="1">吸收元素 (寒冷)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aab" version="1">受影响的生物获得对寒冷伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000a3" version="1">吸收元素 (火焰)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000ac" version="1">使一个生物获得对火焰伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;沉默&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;静音&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aa3" version="1">吸收元素 (火焰)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aac" version="1">受影响的生物获得对火焰伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000a4" version="1">吸收元素 (力场)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000ad" version="1">使一个生物获得对力场伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;沉默&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;静音&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aa4" version="1">吸收元素 (力场)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aad" version="1">受影响的生物获得对力场伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000a5" version="1">吸收元素 (闪电)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000ae" version="1">使一个生物获得对闪电伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;沉默&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;静音&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aa5" version="1">吸收元素 (闪电)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aae" version="1">受影响的生物获得对闪电伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000a6" version="1">吸收元素 (黯蚀)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000af" version="1">使一个生物获得对黯蚀伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aa6" version="1">吸收元素 (黯蚀)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aaf" version="1">受影响的生物获得对黯蚀伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000a7" version="1">吸收元素 (毒素)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000ag" version="1">使一个生物获得对毒素伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aa7" version="1">吸收元素 (毒素)</content>
+		<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aag" version="1">受影响的生物获得对毒素伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000a8" version="1">吸收元素 (心灵)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000ah" version="1">使一个生物获得对心灵伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aa8" version="1">吸收元素 (心灵)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aah" version="1">受影响的生物获得对心灵伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000a9" version="1">吸收元素 (光耀)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000ai" version="1">使一个生物获得对光耀伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aa9" version="1">吸收元素 (光耀)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aai" version="1">受影响的生物获得对光耀伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000a0" version="1">吸收元素 (雷鸣)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd0000aj" version="1">使一个生物获得对雷鸣伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aa0" version="1">吸收元素 (雷鸣)</content>
+	<content contentuid="a5sfd4s65d4fs645df8sd45sdfsa5sd000aaj" version="1">受影响的生物获得对雷鸣伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此法术可在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	
+		<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00001" version="1">兽之联结</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0000a" version="1">触碰一个非敌对的野兽，强迫它为你而战。</content>
+	<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss000a1" version="1">兽之联结</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss000aa" version="1">受影响的生物被迫为施加此状态的施法者而战。</content>
+	<content contentuid="hdbfe63deg1c7bg4cd2osidfosijd3ofjosid" version="1">施放时，附近其他生物可能会变得敌对。</content>
+
+	<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00002" version="1">引发恐惧</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0000b" version="1">向一名生物灌注恐惧，可能使其陷入&lt;LSTag Type="Status" Tooltip="FEARED"&gt;恐惧&lt;/LSTag&gt;状态。若其&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;成功，则改为陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;状态，持续一回合。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;可学习职业：&lt;br&gt;野蛮人&lt;br&gt;战士&lt;br&gt;术士&lt;br&gt;邪术师</content>
+
+	<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00003" version="1">引导仪式</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss00001" version="1">使你自己以及你周围[1]范围内的所有盟友获得+1d4的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss00002" version="1">使你自己以及你周围[1]范围内的所有盟友获得+1d6的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss00003" version="1">使你自己以及你周围[1]范围内的所有盟友获得+1d8的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss00004" version="1">使你自己以及你周围[1]范围内的所有盟友获得+1d10的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss00005" version="1">使你自己以及你周围[1]范围内的所有盟友获得+1d12的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss00006" version="1">使你自己以及你周围[1]范围内的所有盟友获得+1d20的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+	<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss000a3" version="1">引导仪式</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss000a1" version="1">受影响的生物获得+1d4的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss000a2" version="1">受影响的生物获得+1d6的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss000a3" version="1">受影响的生物获得+1d8的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss000a4" version="1">受影响的生物获得+1d10的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss000a5" version="1">受影响的生物获得+1d12的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss000a6" version="1">受影响的生物获得+1d20的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;加值。</content>
+
+	<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00004" version="1">混乱球</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0000d" version="1">向一个生物投掷一个纯粹的混乱能量球，迫使其突然经历一次&lt;LSTag Type="Passive" Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;的涌动。</content>
+	
+	<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00005" version="1">侦测善恶</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0000e" version="1">在[1]区域内检测异怪、天界生物、元素生物、精类生物、邪魔和不死生物的存在，阻止它们&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;。</content>
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss000a5" version="1">侦测善恶</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss000ae" version="1">受影响的生物能够检测到[1]区域内异怪、天界生物、元素生物、精类生物、邪魔和不死生物的存在，阻止它们&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;。</content>
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00aa5" version="1">已检测</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss00aae" version="1">受影响的生物不能&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;。</content>
+<content contentuid="hdbfe63degkfkdekd99498dkf99dfoffjosid" version="1">每升一级增加[1]的检测半径。</content>
+<content contentuid="hdbfe63degkfkdekd99498dkf99dfofupcast" version="1">&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;&lt;LSTag Tooltip="SpellSlot"&gt;升级施法信息&lt;/LSTag&gt;:&lt;br&gt;每升一级增加[1]的检测半径。</content>
+
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00006" version="1">侦测魔法</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0000f" version="1">感知[1]区域内其他生物的魔法存在，并使其&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;游荡者&lt;br&gt;术士&lt;br&gt;法师</content>
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss000a6" version="1">侦测魔法</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss000af" version="1">受影响的生物能够感知[1]区域内其他生物的魔法存在，并使其&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;。</content>
+
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00007" version="1">地颤术</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0000g" version="1">在你周围的地面引起[1]范围的震动，造成&lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;劣势地形&lt;/LSTag&gt;并可能将震动范围内的生物击倒为&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;德鲁伊&lt;br&gt;游侠&lt;br&gt;游荡者&lt;br&gt;法师</content>
+
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00008" version="1">冷冻一指</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0000h" version="1">将你的手置于另一个生物身上，若其处于&lt;LSTag Type="Status" Tooltip="WET"&gt;潮湿&lt;/LSTag&gt;状态，则额外投掷一枚伤害骰。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;战士&lt;br&gt;游荡者&lt;br&gt;邪术师&lt;br&gt;法师</content>
+
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00009" version="1">圈套术</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0000i" version="1">在地上放置两个陷阱。若有其他生物踩中其中一个，它便会立即被&lt;LSTag Type="Status" Tooltip="RESTRAINED"&gt;束缚&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;德鲁伊&lt;br&gt;战士&lt;br&gt;游侠&lt;br&gt;邪术师</content>
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ssaaaa9" version="1">圈套陷阱</content>
+<content contentuid="54e8a2a10c964c98bdfeffda9a0ba26108896" version="1">每升一级可以额外放置两个陷阱。</content>
+<content contentuid="54e8a2a10c964c98bdfeffda9a0ba26upcast" version="1">&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;&lt;LSTag Tooltip="SpellSlot"&gt;升级施法信息&lt;/LSTag&gt;:&lt;br&gt;每升一级可以额外放置两个陷阱。</content>
+
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00010" version="1">塔莎酸蚀酿</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0000j" version="1">喷出[1]线的腐蚀性酸液，烧毁路径上的一切。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;战士&lt;br&gt;游荡者&lt;br&gt;邪术师&lt;br&gt;法师</content>
+
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00011" version="1">隐形仆役</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0000k" version="1">召唤一名&lt;LSTag Type="Status" Tooltip="INVISIBLE"&gt;隐形&lt;/LSTag&gt;仆役。其他生物将会忽略它，并且它可以与你周围的环境互动。他站在敌人身边时，能使敌人&lt;LSTag Type="Status" Tooltip="CRIME_DISTRACTED"&gt;严重分心&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;圣武士&lt;br&gt;游荡者&lt;br&gt;法师</content>
+<content contentuid="h5f04604fg105cg4281g9fedg0a3ef74343d4" version="1">隐形仆役</content>
+
+		<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00012" version="1">西风打击</content>
+	<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0000l" version="1">如风般迅捷移动。只要维持&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;，每回合一次，你可传送至距离你[1]内的一个未被占据的空间。此外，你不会触发&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;可学习职业：&lt;br&gt;德鲁伊&lt;br&gt;游侠&lt;br&gt;游荡者&lt;br&gt;法师</content>
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss00a12" version="1">西风打击</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss00a0l" version="1">受影响生物不会触发&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;。只要其维持&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;，便可传送至距离其[1]内的一个未被占据的空间。你的传送能力不受视线限制。</content>
+<content contentuid="a5sfd4s65asd5fsdf1d45sdfsa5sd0ss0zeph" version="1">微风跃迁</content>
+<content contentuid="a5sfd4df9s89fd9s8fd45sdfsa5sd0ss0zeph" version="1">传送至距离你[1]内的一个未被占据的空间。你的传送能力不受视线限制。</content>
+
+	<content contentuid="39f18b02804848b18a0b8dbbf2c386130001" version="1">阿迦纳萨喷火术</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c38613000a" version="1">释放咆哮的火焰，从你身上以直线向外喷发。</content>
+
+	<content contentuid="39f18b2938w98uef9sue9fuw989ew8ef0001" version="1">借鉴才学</content>
+	<content contentuid="39f18b2938w98uef9sue9fuw989ew8ef000a" version="1">汲取过去智者之灵的知识，使你自己或另一个生物在进行&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;时获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;圣武士&lt;br&gt;游荡者&lt;br&gt;法师</content>
+	<content contentuid="39f18b2938w98uef9sue9fuw989ew8efzz19" version="1">借鉴才学</content>
+	<content contentuid="39f18b2938w98uef9sue9fuw989ew8efzz0s" version="1">受影响的生物在进行&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;时获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+
+	<content contentuid="39f18b02804848b18a0b8dbbf2c386130002" version="1">霜焰武装</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c38613000b" version="1">一股刺骨的寒意包裹着你的主手近战武器，同时，熊熊烈焰在你的副手近战武器周围爆发。&lt;br&gt;&lt;br&gt;当你造成击杀时，会发生一次霜焰爆炸，在[3]半径内对所有敌人造成[1]和[2]。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;战士&lt;br&gt;圣武士&lt;br&gt;邪术师</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c386130zzb" version="1">霜焰爆炸每等级额外造成[1]和[2]。</content>
+	<content contentuid="39f18b02804848b18a6s45fbf2c386upcast" version="1">&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;&lt;LSTag Tooltip="SpellSlot"&gt;升级施法信息&lt;/LSTag&gt;:&lt;br&gt;霜焰爆炸每等级额外造成[1]和[2]。</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c38613zzz2" version="1">霜焰武装（冰）</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c38613zzzb" version="1">刺骨的寒意包裹着此武器。当你造成击杀时，会发生一次寒冰爆炸，对[2]范围内的所有敌人造成[1]。</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c38613xxx2" version="1">霜焰武装（火）</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c38613xxxb" version="1">熊熊烈焰包裹着此武器。当你造成击杀时，会发生一次火焰爆炸，对[2]范围内的所有敌人造成[1]。</content>
+
+	<content contentuid="39f18b02804848b18a0b8dbbf2c386130003" version="1">奥术漩涡</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c38613000c" version="1">召唤一个[1]大小的狂暴奥术能量漩涡，对漩涡内任何生物每回合造成[2]。该漩涡被视为&lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;劣势地形&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;游荡者&lt;br&gt;术士&lt;br&gt;法师</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c38613zzz3" version="3">奥术漩涡光环</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c38613zzzc" version="6">受影响的生物停留在奥术漩涡中时，每回合受到[1]。该漩涡被视为&lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;劣势地形&lt;/LSTag&gt;。</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c38613xxx3" version="5">奥术漩涡</content>
+	<content contentuid="39f18b02804848b18a0b8dbbf2c38613xxxc" version="5">受影响的生物停留在奥术漩涡中时，每回合受到[1]。</content>
+	
+	<content contentuid="39f18b02804848b18a0b8dbbf2c386130004" version="1">治愈之魂</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000d" version="1">召唤一个猫灵来抚慰战斗中的伤者。当一个生物位于猫灵的[1]范围内时，猫灵会为其恢复[2]&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2jfkdiejfid" version="1">猫灵每等级额外恢复[1]&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2jfkdupcast" version="1">&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;&lt;LSTag Tooltip="SpellSlot"&gt;升级施法信息&lt;/LSTag&gt;:&lt;br&gt;猫灵每等级额外恢复[1]&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2ff5d8f454f" version="1">治愈之魂</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613zzz4" version="1">安抚声音</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613zzzd" version="1">抚慰附近生物的伤口，治愈它们。</content>
+
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130005" version="1">猫灵轰炸</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000e" version="1">在造成击杀时召唤一只猫灵。猫灵死亡时，会爆发成一团熊熊烈焰，对[2]范围内的所有生物造成[1]。每个生物回合结束时，猫灵会受到[3]。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;德鲁伊&lt;br&gt;游侠&lt;br&gt;术士</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2ff5s8d5f45" version="1">燃烧轰炸者</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613yyye" version="1">每法术等级增加烈焰伤害[1]。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c386upcast" version="1">&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;&lt;LSTag Tooltip="SpellSlot"&gt;升级施法信息&lt;/LSTag&gt;:&lt;br&gt;每法术等级增加烈焰伤害[1]。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300z5" version="1">猫灵轰炸</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300ze" version="1">受影响的生物在造成击杀时将召唤一只猫灵。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130zz5" version="1">猫灵轰炸</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130zze" version="1">受影响的生物每回合受到[1]。死亡时，它会爆发成一团熊熊烈焰，在[2]范围内对一切造成[3]。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613yzz5" version="1">猫灵轰炸</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613yzze" version="1">爆发成一团熊熊烈焰。</content>
+
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130006" version="1">动能渗透</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000f" version="1">你和其他位于你[1]范围内的生物变得可以&lt;LSTag Type="Status" Tooltip="KINETIC_JAUNT_WALKTHROUGH"&gt;穿透&lt;/LSTag&gt;，允许它们被穿过。此法术可以在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;游荡者&lt;br&gt;术士&lt;br&gt;法师</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613ffjf" version="1">每法术等级增加&lt;LSTag Type="Status" Tooltip="KINETIC_JAUNT_WALKTHROUGH"&gt;渗透&lt;/LSTag&gt;效果范围[1]。</content>
+<content contentuid="39f18b02804848b18a0b8fffffc386upcast" version="1">&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;&lt;LSTag Tooltip="SpellSlot"&gt;升级施法信息&lt;/LSTag&gt;:&lt;br&gt;每法术等级增加应用&lt;LSTag Type="Status" Tooltip="KINETIC_JAUNT_WALKTHROUGH"&gt;渗透距离&lt;/LSTag&gt;[1]。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300z6" version="1">动能渗透</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300zf" version="1">受影响的生物使其自身和其他位于其[1]范围内的生物变得可以&lt;LSTag Type="Status" Tooltip="KINETIC_JAUNT_WALKTHROUGH"&gt;可穿透&lt;/LSTag&gt;，允许它们被穿过。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130zz6" version="1">可穿透</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130zzf" version="1">受影响的生物可以被穿过。</content>
+
+	<content contentuid="39f18b02804848b18a0b8dbbf2c386130007" version="1">麦克斯米利安的地之攫</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000g" version="1">创造一只由土壤构成的手，用来挤压并可能将一个生物&lt;LSTag Type="Status" Tooltip="RESTRAINED"&gt;束缚&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;德鲁伊&lt;br&gt;游侠&lt;br&gt;术士</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300z7" version="1">麦克斯米利安的地之攫</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300zg" version="1">挤压一个&lt;LSTag Type="Status" Tooltip="RESTRAINED"&gt;被束缚&lt;/LSTag&gt;的目标，或&lt;LSTag Type="Status" Tooltip="RESTRAINED"&gt;束缚&lt;/LSTag&gt;另一个生物。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130zz7" version="1">麦克斯米利安的地之攫：挤压</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130zzg" version="1">挤压一个&lt;LSTag Type="Status" Tooltip="RESTRAINED"&gt;被束缚&lt;/LSTag&gt;的目标。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613zzz7" version="1">麦克斯米利安的地之攫：伸向</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613zzzg" version="1">用地之手伸向另一个生物，可能将其&lt;LSTag Type="Status" Tooltip="RESTRAINED"&gt;束缚&lt;/LSTag&gt;，并释放之前的目标。</content>
+
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130008" version="1">心灵尖刺</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000h" version="1">将一道心灵剧痛的尖刺注入另一生物的意识。在维持&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;期间，你可向目标施加较弱的“心灵尖刺”，且无需消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;战士&lt;br&gt;游荡者&lt;br&gt;邪术师&lt;br&gt;法师</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300z8" version="1">心灵尖刺</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300zh" version="1">受影响生物无法使用其护甲提供的元素&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613zzz8" version="1">贯入心灵尖刺</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613zzzh" version="1">将心灵尖刺更深地刺入目标的心智。</content>
+
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130009" version="1">纳撒尔恶作剧</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000i" version="1">用混乱的魔法折磨一个生物，使其突然触发一次&lt;LSTag Type="Passive" Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;爆发。由此法术引发的狂野魔法完全随机，可能产生正面或负面效果。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;战士&lt;br&gt;游荡者&lt;br&gt;邪术师&lt;br&gt;法师</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300z9" version="1">纳撒尔恶作剧</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300zi" version="1">受影响的生物在其回合开始时将经历一次&lt;LSTag Type="Passive" Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;的爆发。</content>
+
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130010" version="1">雾凇霜缚</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000j" version="1">在[1]范围内释放一股寒冷能量，用冰晶阻碍生物，使其&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;减半。&lt;br&gt;&lt;br&gt;此法术可以在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;战士&lt;br&gt;术士&lt;br&gt;邪术师</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130z10" version="1">雾凇霜缚</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300zj" version="1">受影响的生物的&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;已减半。</content>
+
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130011" version="1">史尼洛雪球群</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000k" version="1">在你周围区域召唤一阵[1]的刺骨寒气，若目标处于&lt;LSTag Type="Status" Tooltip="WET"&gt;潮湿&lt;/LSTag&gt;状态，则对其施加三层&lt;LSTag Type="Status" Tooltip="MAG_INCREASED_DAMAGE_COLD"&gt;霜噬&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;德鲁伊&lt;br&gt;游侠&lt;br&gt;术士</content>
+
+	<content contentuid="39f18b02804848b18a0b8dbbf2c386130012" version="1">塔莎心灵鞭</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000l" version="1">猛烈地拉扯另一个生物意识中的一块碎片，阻止其使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613yyyl" version="1">每等级额外拉扯一块碎片。可多次选择同一目标。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130z12" version="1">塔莎心灵鞭</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300zl" version="1">受影响的生物无法使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。</content>
+
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130013" version="1">移位术</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000m" version="1">强制将另一个生物传送到你可见的区域。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;牧师&lt;br&gt;圣武士&lt;br&gt;术士</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130z13" version="1">移位术</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300zm" version="1">受影响的生物可随时被施加此状态的施法者传送。</content>
+
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130014" version="1">守护之风</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000n" version="1">召唤一股猛烈的风，在你周围[1]半径内盘旋，驱散云雾并熄灭身上的火焰。对所有其他生物而言，这股风被视为&lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;劣势地形&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;对风内生物或物体进行的远程攻击需以&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;进行检定。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;德鲁伊&lt;br&gt;游侠&lt;br&gt;游荡者&lt;br&gt;法师</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130z14" version="1">守护之风</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c3861300zn" version="1">受影响的生物位于一股猛烈的风的中心，这股风会驱散云雾并熄灭身上的火焰。对所有其他生物而言，这股风被视为&lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;劣势地形&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;对风内生物或物体进行的远程攻击需以&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;进行检定。</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613zz14" version="1">守护之风</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613z0zn" version="1">受影响的生物被一股猛烈的风吹打，这股风会驱散云雾并熄灭身上的火焰。对风内生物或物体进行的远程攻击需以&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;进行检定。</content>
+
+<content contentuid="39f18b02804848b18a0b8dbbf2c386130015" version="1">靡叶生华</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613000o" version="1">在[1]范围内同时激发生命与死亡之力，对敌人造成伤害，并为盟友恢复[2]&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+<content contentuid="39f18b02804848b18a0b8dbbf2c38613zzzo" version="1">每等级对敌人额外造成[1]，并为盟友额外恢复[2]&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="39f18b02804848b18fsfedbbf2c386upcast" version="1">&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;&lt;LSTag Tooltip="SpellSlot"&gt;升级施法信息&lt;/LSTag&gt;:&lt;br&gt;每等级对敌人额外造成[1]，并为盟友额外恢复[2]&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940001" version="1">灵能敌意</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000a" version="1">在[1]范围内的生物群体中激发一种敌意感，阻止其使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;战士&lt;br&gt;游荡者&lt;br&gt;邪术师&lt;br&gt;法师</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940zz1" version="1">灵能敌意</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940zza" version="1">受影响的生物无法使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。</content>
+
+	<content contentuid="39f1898f9sdfosdoifsodofsofd994940002" version="1">阿莎德隆奔行</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000b" version="1">汹涌的龙焰从你脚下[1]范围内爆发，赋予你爆发性的速度，使你能够&lt;LSTag Type="Status" Tooltip="DASH"&gt;疾走&lt;/LSTag&gt;而不会引发&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;。</content>
+
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940003" version="1">假寐术</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000c" version="1">做出一个安抚的手势，迫使你[1]范围内的盟友陷入睡眠。当其醒来时，将恢复基于职业的资源。&lt;br&gt;&lt;br&gt;一旦生物受到此法术影响，在其完成一次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;之前，无法再次从中受益。&lt;br&gt;&lt;br&gt;此法术可以在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;沉默&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;静音&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;潜行&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;德鲁伊&lt;br&gt;游侠&lt;br&gt;术士</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400z3" version="1">假寐术</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400zc" version="1">受影响的生物因短暂小憩而恢复了其基于职业的资源。</content>
+
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940004" version="1">敌群环绕</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000d" version="1">向一个生物低语诅咒，使其充满偏执，强迫其将附近的友方视为敌人。</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400z4" version="1">敌群环绕</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400zd" version="1">受影响的生物将附近的友方视为敌人。</content>
+
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940005" version="1">土石喷发</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000e" version="1">撕裂大地，在[1]范围内制造冲击波，对区域内的一切造成伤害。&lt;br&gt;&lt;br&gt;此法术可以在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;德鲁伊&lt;br&gt;游侠&lt;br&gt;术士</content>
+
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940006" version="1">烈焰箭矢</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000f" version="1">召唤[1]支燃烧的箭矢。使用燃烧箭矢进行的攻击额外造成[2]。当使用&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;瞄准一个生物或物体时，会消耗一支箭矢。&lt;br&gt;&lt;br&gt;一旦生物受到此法术影响，在其完成一次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;之前，无法再次施放该法术。你在进行&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;后会恢复箭矢。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;德鲁伊&lt;br&gt;战士&lt;br&gt;游侠&lt;br&gt;邪术师</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494yyyf" version="1">每等级额外获得6支箭矢。</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994upcast" version="1">&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;&lt;LSTag Tooltip="SpellSlot"&gt;升级施法信息&lt;/LSTag&gt;:&lt;br&gt;每等级额外获得6支箭矢。</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400z6" version="1">烈焰箭矢</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400zf" version="1">受影响生物正装备着火焰箭矢。这些箭矢造成额外[1]，并使目标陷入&lt;LSTag Type="Status" Tooltip="BURNING"&gt;燃烧&lt;/LSTag&gt;状态，持续一回合。</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494xxx6" version="1">烈焰箭矢</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494xxxf" version="1">你剩余的烈焰箭矢数量。对生物或物体发动的&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;将消耗一支火焰箭。</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494xyz6" version="1">烈焰箭矢</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494xyzf" version="1">生效期间，你的&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;将发射火焰箭矢，造成额外[1]，并使目标陷入&lt;LSTag Type="Status" Tooltip="BURNING"&gt;燃烧&lt;/LSTag&gt;状态，持续一回合。此效果可随时切换开启或关闭。</content>
+
+	<content contentuid="39f1898f9sdfosdoifsodofsofd994940007" version="1">内在堡垒</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000g" version="1">保护一名生物，直到下次战斗结束，使其所受的所有物理伤害降低[1]。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;可学习职业：&lt;br&gt;野蛮人&lt;br&gt;游荡者&lt;br&gt;术士&lt;br&gt;法师</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400z7" version="1">内在堡垒</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400zg" version="1">受影响生物受到保护，直到下次战斗结束所受物理伤害降低[1]。</content>
+
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940008" version="1">生命转换</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000h" version="1">牺牲自己的生命来复活一名同伴，并使其恢复全部&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;战士&lt;br&gt;圣武士&lt;br&gt;邪术师</content>
+
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940009" version="1">禁锢之障</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000i" version="1">召唤一道[1]范围的魔法屏障，使其中的所有生物被禁锢在地面上且无法移动。在每个生物的回合开始时，所有被禁锢的生物将进行一次基于力量的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;以尝试逃脱。&lt;br&gt;&lt;br&gt;豁免成功时，该生物将免疫此屏障的效果，直至其回合结束。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;牧师&lt;br&gt;圣武士&lt;br&gt;游荡者&lt;br&gt;法师</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400z9" version="1">禁锢之障</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400zi" version="1">禁锢之障内的所有生物可能被禁锢在地面上且无法移动。</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940zz9" version="1">禁锢束缚</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940zzi" version="1">受影响的生物被禁锢在地面上且无法移动。在其每个回合开始时，需进行一次基于力量的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;以尝试逃脱。豁免成功时，其将在一回合内免疫此屏障的效果。</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494zzz9" version="1">屏障免疫</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494zzzi" version="1">受影响的生物在剩余的回合内免疫&lt;LSTag Type="Spell" Tooltip="Shout_BarrierOfHolding"&gt;禁锢之障&lt;/LSTag&gt;的效果。</content>
+
+	<content contentuid="39f1898f9sdfosdoifsodofsofd994940010" version="1">马友夫微流星</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000j" version="1">召唤一簇[1]颗微型流星，可将其投向一个区域使其爆炸，在[2]范围内造成伤害。&lt;br&gt;&lt;br&gt;一旦生物受此法术影响，在其完成一次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;之前无法再次施放该法术。你在进行&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;后会恢复流星。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;游荡者&lt;br&gt;术士&lt;br&gt;法师</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940z10" version="1">马友夫微流星</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400zj" version="1">受影响的生物可以魔法召唤一簇最多[1]颗微型流星，并可将其投向一个区域使其爆炸。</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494zz10" version="1">投掷微型流星</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940zzj" version="1">投掷一颗爆炸性的微型流星，在[1]范围内造成伤害。</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494zz11" version="1">微型流星</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940zzk" version="1">你剩余的微型流星数量。</content>
+<content contentuid="h0f41f1a9g1969g3988df8df7cf082ea6d57" version="1">每等级额外创造6颗流星。</content>
+<content contentuid="h0f41f1a9g1969g3988df8df7cf082upcast" version="1">&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;&lt;LSTag Tooltip="SpellSlot"&gt;升级施法信息&lt;/LSTag&gt;:&lt;br&gt;每等级额外创造6颗流星。</content>
+
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940011" version="1">励志演讲</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000k" version="1">赋予区域内另一生物在基于感知的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。若受到攻击，受影响的生物在其下一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时也具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940z11" version="1">励志演讲</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400zk" version="1">受影响的生物在基于感知的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。若受到攻击，受影响的生物在其下一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时也具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940012" version="1">防护侦测</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000l" version="1">在战斗外，触摸一个生物以遮蔽其存在，防止其他生物注意到它。</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940z12" version="1">无法侦测</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400zl" version="1">受影响的生物无法被其他生物感知。</content>
+
+	<content contentuid="39f1898f9sdfosdoifsodofsofd994940013" version="1">魂灵环绕</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000m" version="1">以陨落之灵遮蔽自身，接纳它们的庇护。当敌人对你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，这些灵体会发起反击，对其造成[1]。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;可学习职业：&lt;br&gt;牧师&lt;br&gt;战士&lt;br&gt;圣武士&lt;br&gt;邪术师</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940z13" version="1">魂灵环绕</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400zm" version="1">受影响生物被陨落之灵所笼罩，接纳它们的庇护。当敌人对其发动的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，灵体会发起反击，对攻击者造成[1]。</content>
+
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940014" version="1">雷霆步</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000n" version="1">伴随着一声巨响，将自己传送到另一个位置，到达时产生强烈的震波，对降落地点[1]范围内的所有生物造成伤害。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;战士&lt;br&gt;术士&lt;br&gt;邪术师</content>
+
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940015" version="1">水上行走</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd99494000o" version="1">赋予自身以及[1]范围内的盟友对所有地面的免疫能力，并能像没有障碍一样穿过它们。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;德鲁伊&lt;br&gt;游侠&lt;br&gt;游荡者&lt;br&gt;法师</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd994940z15" version="1">水上行走</content>
+<content contentuid="39f1898f9sdfosdoifsodofsofd9949400zo" version="1">受影响的生物对所有地面具有免疫能力，并能像没有障碍一样穿过它们。</content>
+
+<content contentuid="39f189sd0f9fosd89df9we879rw994940001" version="1">生命灵光</content>
+<content contentuid="39f189sd0f9fosd89df9we879rw99494000a" version="1">将自身笼罩于一层舒缓的[1]光环中。处于光环内的盟友在各自回合开始时恢复[2]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。若盟友处于&lt;LSTag Tooltip="Downed"&gt;倒地&lt;/LSTag&gt;状态，则改为在回合开始时恢复1点生命值。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;可学习职业：&lt;br&gt;牧师&lt;br&gt;德鲁伊&lt;br&gt;圣武士&lt;br&gt;游侠</content>
+<content contentuid="39f189sd0f9fosd89df9we879rw9949400z1" version="1">生命灵光</content>
+<content contentuid="39f189sd0f9fosd89df9we879rw9949400za" version="1">受影响生物正散发出一层舒缓的光环。位于其[1]范围内的盟友在每回合开始时恢复[2]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。若处于&lt;LSTag Tooltip="Downed"&gt;倒地&lt;/LSTag&gt;状态，则改为在自身回合开始时恢复1点生命值。</content>
+<content contentuid="39f189sd0f9fosd89df9we879rw994940zz1" version="1">生命灵光</content>
+<content contentuid="39f189sd0f9fosd89df9we879rw994940zza" version="1">受影响生物被一层舒缓的光环所笼罩。其在每回合开始时恢复[1]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。若处于&lt;LSTag Tooltip="Downed"&gt;倒地&lt;/LSTag&gt;状态，则改为在自身回合开始时恢复1点生命值。</content>
+
+<content contentuid="39f189sd0f9fosd89df9we879rw994940002" version="1">迷人面容</content>
+<content contentuid="39f189sd0f9fosd89df9we879rw99494000b" version="1">受到伤害时，魅惑攻击者使其不再攻击你。与其对话时，你在基于魅力的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="39f189sd0f9fosd89df9we879rw9949400z2" version="1">迷人面容</content>
+<content contentuid="39f189sd0f9fosd89df9we879rw9949400zb" version="1">受影响的生物在受到伤害时，会魅惑其攻击者，使其不再继续攻击自己。</content>
+
+<content contentuid="39f189sd0f9fosd89df9we879rw994940003" version="1">喷吐酸液</content>
+<content contentuid="39f189sd0f9fosd89df9we879rw99494000c" version="1">向前方[1]范围内的所有目标喷吐腐蚀性酸液。&lt;br&gt;&lt;br&gt;此法术可以在&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;游荡者&lt;br&gt;术士&lt;br&gt;法师</content>
+
+<content contentuid="39f189sd0f9fosd89df9we879rw994940004" version="1">腐蚀之触</content>
+<content contentuid="39f189sd0f9fosd89df9we879rw99494000d" version="1">将一团腐蚀性酸液注入目标，降低其&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;，并阻止其护甲&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;减免伤害&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLearnSpell"/&gt;学习职业：&lt;br&gt;野蛮人&lt;br&gt;牧师&lt;br&gt;圣武士&lt;br&gt;术士</content>
+</contentList>

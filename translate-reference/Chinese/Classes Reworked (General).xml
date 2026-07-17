@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+<content contentuid="h096859ddg8600g438cg8cc9g43403c06efd3" version="1">无法学习</content>
+<content contentuid="h815e0ab7g7744g4949ga346g792d5f6d5e2f" version="1">泽伊的装备与好物袋</content>
+<content contentuid="h815e0ab7g7744g4949ga346g79b6s6e5f6e8" version="1">你不确定它从何而来，但里面似乎装着大量看起来廉价的装备。</content>
+<content contentuid="h815e0ab7g7744g4949ga346g79b15c96dab7" version="1">皮革野蛮人靴</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">TUTORIAL</content>
+<content contentuid="h9ba0158egeb2ag40e8g84f4g23f979fadf09" version="1">重置教程</content>
+<content contentuid="h6fa04b19g93a0g424ag8cd2g5a1e961affde" version="1">欢迎来到 Home Brew！鉴于本模组改动范围广泛，建议新玩家重置教程。是否现在执行？</content>
+<content contentuid="h4a6d05e8gbc65g4fd6g9a4cg2d18a0bacb9d" version="2">隐藏</content>
+<content contentuid="hac7c2569ga5eag472ag82f3g6424716abc83" version="1">在&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;状态下攻击敌人时，你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;将获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。请注意，拥有&lt;LSTag Type="Passive" Tooltip="Blindsight"&gt;盲视&lt;/LSTag&gt;能力的生物无论何时都能察觉到你。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialHide"/&gt;[IE_ToggleSneak]切换隐藏</content>
+<content contentuid="h2a655681g87a7g4edcg9034gb523deb6c829" version="1">在&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;状态下攻击敌人时，你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;将获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。请注意，拥有&lt;LSTag Type="Passive" Tooltip="Blindsight"&gt;盲视&lt;/LSTag&gt;能力的生物无论何时都能察觉到你。&lt;br&gt;&lt;br&gt;[IE_ToggleSpells]动作轮盘菜单&lt;LSTag Type="Image" Info="TutorialHide"/&gt;[IE_ToggleSneak]切换隐藏</content>
+<content contentuid="hf1647d72g9ea8g4287g8cffgbcff115841ff" version="4">Home Brew 中的战斗节奏可因角色构筑而异，或缓慢谨慎，或迅捷致命。战斗开始时，所有参战者需投掷先攻以决定行动顺序。屏幕顶部会按先攻结果依次显示所有战斗单位，并根据其对队伍的态度高亮：盟友为绿色，敌人为红色，中立角色为黄色。&lt;br&gt;&lt;br&gt;在任意回合中，大多数角色均可在同一回合内使用其&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;、&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;和&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;组建均衡队伍时，不仅需考虑进攻手段，也需重视防御能力。缺乏防御能力的队伍将迅速被击溃。在队伍中，可尝试分配传统角色定位——如坦克、输出、辅助与控场——这些不同职责均能导向成功。</content>
+<content contentuid="h19b92d51g5b3eg4fc8gac75g1e6701390316" version="4">Home Brew 中的战斗节奏可因角色构筑而异，或缓慢谨慎，或迅捷致命。战斗开始时，所有参战者需投掷先攻以决定行动顺序。屏幕顶部会按先攻结果依次显示所有战斗单位，并根据其对队伍的态度高亮：盟友为绿色，敌人为红色，中立角色为黄色。&lt;br&gt;&lt;br&gt;在任意回合中，大多数角色均可在同一回合内使用其&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;、&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;和&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;组建均衡队伍时，不仅需考虑进攻手段，也需重视防御能力。缺乏防御能力的队伍将迅速被击溃。在队伍中，可尝试分配传统角色定位——如坦克、输出、辅助与控场——这些不同职责均能导向成功。</content>
+<content contentuid="h4ec945c1g00c1g4c40g9efcg771a27b366de" version="2">战斗开始投掷先攻以决定行动顺序时，队伍成员可能会连续行动。在此情况下，你可以按任意顺序执行角色的回合。多人游戏时同样适用。</content>
+<content contentuid="h833a18efg4e29g4686gbad1g10f6341fd925" version="2">战斗开始投掷先攻以决定行动顺序时，队伍成员可能会连续行动。在此情况下，你可以按任意顺序执行角色的回合。多人游戏时同样适用。</content>
+<content contentuid="h208e9545g8a84g41f8g93cegd20b1935fda5" version="1">角色在非战斗状态下遭到攻击时会陷入&lt;LSTag Type="Status" Tooltip="SURPRISED"&gt;受惊&lt;/LSTag&gt;状态。受惊的角色在战斗第一轮有50%的几率无法行动，也无法享受护甲提供的&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;。请注意，某些生物（如亡灵）对精神类负面效果免疫，因此不会陷入受惊状态。</content>
+<content contentuid="h3e5c5564gf018g48e4gbf4dgba901d6482c8" version="1">角色在非战斗状态下遭到攻击时会陷入&lt;LSTag Type="Status" Tooltip="SURPRISED"&gt;受惊&lt;/LSTag&gt;状态。受惊的角色在战斗第一轮有50%的几率无法行动，也无法享受护甲提供的&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;。请注意，某些生物（如亡灵）对精神类负面效果免疫，因此不会陷入受惊状态。</content>
+<content contentuid="hd9a67198g754dg447fgadc1g47a6f2d769dc" version="1">占据&lt;LSTag Tooltip="HighGroundRules"&gt;高地&lt;/LSTag&gt;可使远程&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得+4加值；若处于目标下方，则攻击检定承受-4减值。</content>
+<content contentuid="he49ecf3eg7146g4f5cgb8c7g0e53dd45a475" version="1">占据&lt;LSTag Tooltip="HighGroundRules"&gt;高地&lt;/LSTag&gt;可使远程&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得+4加值；若处于目标下方，则攻击检定承受-4减值。</content>
+<content contentuid="h0e6581dag3136g4990gb14eg8a3f8f2ebba1" version="1">从高处发起攻击时，你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得+4加值；从低处发起攻击时，则承受-4减值。</content>
+<content contentuid="h32a02e9fgf34fg4f95g9a15gada07b880af4" version="5">当一个生物离开敌人近战范围时，该敌人可消耗其&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;对该生物发动一次&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;。Home Brew 中有多种方式可获得额外反应动作。善用反应动作可构建兼具伤害与控制能力的强大混合战术。</content>
+<content contentuid="hbb989f54g7004g418bg984ag2efd467bd0a0" version="6">当一个生物离开敌人近战范围时，该敌人可消耗其&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;对该生物发动一次&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;。Home Brew 中有多种方式可获得额外反应动作。善用反应动作可构建兼具伤害与控制能力的强大混合战术。</content>
+<content contentuid="hdb1bbe87g6e19g404agb070g2fd69ab66231" version="1">使用&lt;LSTag Type="Spell" Tooltip="Shout_Disengage"&gt;脱离&lt;/LSTag&gt;动作可让你在离开敌人近战范围时不触发其&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;。此外，特定被动效果或其他条件也可避免借机攻击。请务必检查每个你打算压制的敌人，因为他们可能拥有完全规避你借机攻击的手段。</content>
+<content contentuid="hd457a6deg8f01g406bga442gf2ab89a9886a" version="1">战斗日志会记录你的遭遇战细节，同时也会保存你迄今为止进行过的对话记录。</content>
+<content contentuid="hd72d7fd8gf112g44b0gac86g2783c925f80c" version="2">战斗日志会记录你的遭遇战细节，同时也会保存你迄今为止进行过的对话记录。</content>
+<content contentuid="hffd5f5a1g5ce0g4a63gab5dge6dbf8a58ac7" version="2">双持武器时，进行普通攻击总会额外使用副手武器发动一次攻击。但当你发动&lt;LSTag Type="Spell" Tooltip="Target_OffhandAttack"&gt;双武器近战攻击&lt;/LSTag&gt;时，副手武器不会受益于你的&lt;LSTag Tooltip="Strength"&gt;全局力量加值&lt;/LSTag&gt;。</content>
+<content contentuid="h52840fccgce38g4382g81f3g9c6c76607732" version="1">双持武器时，进行普通攻击总会额外使用副手武器发动一次攻击。但当你发动&lt;LSTag Type="Spell" Tooltip="Target_OffhandAttack"&gt;双武器近战攻击&lt;/LSTag&gt;时，副手武器不会受益于你的&lt;LSTag Tooltip="Strength"&gt;全局力量加值&lt;/LSTag&gt;。</content>
+<content contentuid="h9168a1c4g0fd8g424ega91bg06d51e369cfa" version="1">在冒险途中，你可以检视生物、物体、物品及环境以获取更多信息。检视可显示其属性、特性、能力值、&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;、&lt;LSTag Tooltip="Vulnerable"&gt;易伤&lt;/LSTag&gt;或&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;在 Home Brew 中，检视敌人至关重要。你遇到的许多敌人都拥有随机子职业、职业被动等特性。通过检视敌人，提前了解其能力并制定策略。</content>
+<content contentuid="hcb5e5eecg548dg44c0g8d45gf1eb6762e746" version="1">角色可通过两种方式使用其&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;。第一种更常见的方式是在响应其他动作或事件时使用。例如，若有角色在你近战范围内逃离，你可消耗一次反应动作对其发动&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;第二种方式是在自己的回合内主动使用反应动作。Home Brew 中提供了多种在己方回合消耗反应动作的方法，但这样做会失去在回合外对事件作出反应的能力。&lt;br&gt;&lt;br&gt;你可在“反应动作菜单”中管理哪些反应自动触发、哪些暂停游戏供你选择是否响应、哪些则完全忽略。</content>
+<content contentuid="hd14eb67ag4573g42c5g8510g91b4e9cf8df5" version="2">角色可通过两种方式使用其&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;。第一种更常见的方式是在响应其他动作或事件时使用。例如，若有角色在你近战范围内逃离，你可消耗一次反应动作对其发动&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;第二种方式是在自己的回合内主动使用反应动作。Home Brew 中提供了多种在己方回合消耗反应动作的方法，但这样做会失去在回合外对事件作出反应的能力。&lt;br&gt;&lt;br&gt;你可在“反应动作菜单”中管理哪些反应自动触发、哪些暂停游戏供你选择是否响应、哪些则完全忽略。</content>
+<content contentuid="hd2a88e9cg72b7g4130gb493gc2495f92928e" version="1">你可以选择击晕目标而非杀死他们。任何类型的攻击或伤害均可用于击晕生物。&lt;br&gt;&lt;br&gt;除符合角色扮演需求外，你亦可在战斗中策略性地使用非致命攻击。Home Brew 中存在大量在击杀敌人时触发的被动效果。通过策略性击晕敌人使其倒地丧失行动能力，待需要时再给予致命一击以触发被动效果。&lt;br&gt;&lt;br&gt;此选项可在快捷栏的被动技能标签页中随时切换。</content>
+<content contentuid="h800a804bg2323g4d59g9cc3g88da8bff52ff" version="1">你可以选择击晕目标而非杀死他们。任何类型的攻击或伤害均可用于击晕生物。&lt;br&gt;&lt;br&gt;除符合角色扮演需求外，你亦可在战斗中策略性地使用非致命攻击。Home Brew 中存在大量在击杀敌人时触发的被动效果。通过策略性击晕敌人使其倒地丧失行动能力，待需要时再给予致命一击以触发被动效果。&lt;br&gt;&lt;br&gt;此选项可在快捷栏的被动技能标签页中随时切换。</content>
+<content contentuid="h036db899g868bg4097ga5acg78a5f35da53e" version="4">除非生物拥有某种形式的&lt;LSTag Type="Passive" Tooltip="Darkvision"&gt;黑暗视觉&lt;/LSTag&gt;，否则其在黑暗中进行的远程攻击将承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;请注意，Home Brew 中有多种方式可获得黑暗视觉或制造光源。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialStealthShadow"/&gt;表示黑暗区域。</content>
+<content contentuid="h419f8dfdg0fe2g4679gad48g0b5b1a73629c" version="4">除非生物拥有某种形式的&lt;LSTag Type="Passive" Tooltip="Darkvision"&gt;黑暗视觉&lt;/LSTag&gt;，否则其在黑暗中进行的远程攻击将承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;请注意，Home Brew 中有多种方式可获得黑暗视觉或制造光源。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialStealthShadow"/&gt;表示黑暗区域。</content>
+<content contentuid="hc4785f58g616fg42c6gbe87g2994789b1e1e" version="2">攻击超出武器射程的目标，或在被其他生物&lt;LSTag Type="Status" Tooltip="FLANKED"&gt;威胁&lt;/LSTag&gt;时进行远程攻击，都将使你的攻击检定承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h0c70f5b2gba30g4e9ag8da5gc920032ded8e" version="2">攻击超出武器射程的目标，或在被其他生物&lt;LSTag Type="Status" Tooltip="FLANKED"&gt;威胁&lt;/LSTag&gt;时进行远程攻击，都将使你的攻击检定承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h5de66794geebdg4ae4g9a10gb179984775a0" version="2">神话难度：信息说明</content>
+<content contentuid="h387eedf2gb5a2g451egb45dgab227aa1d794" version="2">神话难度是 Home Brew 独有的极端惩罚性难度。在此难度下，你将面临诸多全新危险与负面状态，其中最显著的便是疲惫、压力与毒性。&lt;br&gt;&lt;br&gt;每当角色被击倒、遭受&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;，便会累积一层疲惫。前三层疲惫仅作为警告，四层及以上将迅速引发严重的身体机能削弱。你可通过药水与灵药来减轻疲惫&lt;br&gt;&lt;br&gt;在攻击检定大失败或豁免检定失败时，便会累积压力层数。你可通过击杀敌人或造成重击来缓解自身及全队的压力。&lt;br&gt;&lt;br&gt;饮用任何药水或灵药都会累积毒性层数。过量饮用将迅速累积压力和引发严重副作用。&lt;br&gt;&lt;br&gt;每次进行&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;后，疲惫、压力与毒性各减少一层。&lt;br&gt;&lt;br&gt;神话难度下的死亡将导致你的&lt;LSTag Tooltip="AbilityModifier"&gt;属性值&lt;/LSTag&gt;遭受严重且不可逆的永久削减。死亡三次后，你将无法再成为&lt;LSTag Type="Spell" Tooltip="Teleportation_Revivify"&gt;回生术&lt;/LSTag&gt;的目标。务必不惜一切代价避免死亡。&lt;br&gt;&lt;br&gt;与&lt;LSTag Type="Status" Tooltip="Tooltip_Dangerous_Encounter"&gt;危险&lt;/LSTag&gt;及&lt;LSTag Type="Passive" Tooltip="Fatal_Encounter"&gt;致命&lt;/LSTag&gt;敌人交战时，你会发现它们也更为致命。危险遭遇中的敌人每回合可抵抗一次&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;，并将使你在被击倒时累积双倍的疲惫与压力。致命遭遇则更为残酷——真正的首领每回合可抵抗三次豁免检定，若其将你击倒，你将立即死亡。&lt;br&gt;&lt;br&gt;神话难度还包含其他施加玩家压力的机制——有些表现为全新的敌人行为与能力，有些随时间推移逐渐显现，还有些则在突如其来的恐怖时刻骤然爆发。成功的关键在于周密的策略规划、寻找规避或应对损失的方法，并接受你的队伍无法全员生还的现实。&lt;br&gt;&lt;br&gt;一旦在神话难度下开始存档，便无法回头。</content>
+<content contentuid="h08f4ec57g2a71g4c67g8df3g4ce23a0f5860" version="2">神话难度是 Home Brew 独有的极端惩罚性难度。在此难度下，你将面临诸多全新危险与负面状态，其中最显著的便是疲惫、压力与毒性。&lt;br&gt;&lt;br&gt;每当角色被击倒、遭受&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;，便会累积一层疲惫。前三层疲惫仅作为警告，四层及以上将迅速引发严重的身体机能削弱。你可通过药水与灵药来减轻疲惫&lt;br&gt;&lt;br&gt;在攻击检定大失败或豁免检定失败时，便会累积压力层数。你可通过击杀敌人或造成重击来缓解自身及全队的压力。&lt;br&gt;&lt;br&gt;饮用任何药水或灵药都会累积毒性层数。过量饮用将迅速累积压力和引发严重副作用。&lt;br&gt;&lt;br&gt;每次进行&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;后，疲惫、压力与毒性各减少一层。&lt;br&gt;&lt;br&gt;神话难度下的死亡将导致你的&lt;LSTag Tooltip="AbilityModifier"&gt;属性值&lt;/LSTag&gt;遭受严重且不可逆的永久削减。死亡三次后，你将无法再成为&lt;LSTag Type="Spell" Tooltip="Teleportation_Revivify"&gt;回生术&lt;/LSTag&gt;的目标。务必不惜一切代价避免死亡。&lt;br&gt;&lt;br&gt;与&lt;LSTag Type="Status" Tooltip="Tooltip_Dangerous_Encounter"&gt;危险&lt;/LSTag&gt;及&lt;LSTag Type="Passive" Tooltip="Fatal_Encounter"&gt;致命&lt;/LSTag&gt;敌人交战时，你会发现它们也更为致命。危险遭遇中的敌人每回合可抵抗一次&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;，并将使你在被击倒时累积双倍的疲惫与压力。致命遭遇则更为残酷——真正的首领每回合可抵抗三次豁免检定，若其将你击倒，你将立即死亡。&lt;br&gt;&lt;br&gt;神话难度还包含其他施加玩家压力的机制——有些表现为全新的敌人行为与能力，有些随时间推移逐渐显现，还有些则在突如其来的恐怖时刻骤然爆发。成功的关键在于周密的策略规划、寻找规避或应对损失的方法，并接受你的队伍无法全员生还的现实。&lt;br&gt;&lt;br&gt;一旦在神话难度下开始存档，便无法回头。</content>
+<content contentuid="h9fe2accfg442cg42fdg850egf7c8afb3f20c" version="2">你可以进行&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;以恢复一半的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;所有职业在短休时还会恢复一项或多项职业专属资源——查看资源提示以了解其具体恢复时机。</content>
+<content contentuid="he6b47788gb4aeg4c6aga7bbgb5cc18180f16" version="5">你可以进行&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;以恢复一半的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;所有职业在短休时还会恢复一项或多项职业专属资源——查看资源提示以了解其具体恢复时机。</content>
+<content contentuid="h6ea8739ag991cg4a21ga57dgfeeb56b1d53b" version="2">当队伍成员生命值降至0点时，将陷入&lt;LSTag Type="Status" Tooltip="DOWNED"&gt;倒地&lt;/LSTag&gt;状态。每回合，他们需进行一次&lt;LSTag Tooltip="SavingThrow"&gt;死亡豁免检定&lt;/LSTag&gt;以尝试存活——累计三次成功则生还，三次失败则死亡。&lt;br&gt;&lt;br&gt;若角色在战斗结束时仍处于倒地状态，将立即恢复1点生命值。&lt;br&gt;&lt;br&gt;你可通过使用&lt;LSTag Type="Spell" Tooltip="Target_Help"&gt;协助&lt;/LSTag&gt;动作或对其进行治疗来复活倒地角色。向倒地盟友投掷治疗药水无法使其复活。</content>
+<content contentuid="hce4c65a3g7ea3g425bg83a1gcb1df807243e" version="2">当队伍成员生命值降至0点时，将陷入&lt;LSTag Type="Status" Tooltip="DOWNED"&gt;倒地&lt;/LSTag&gt;状态。每回合，他们需进行一次&lt;LSTag Tooltip="SavingThrow"&gt;死亡豁免检定&lt;/LSTag&gt;以尝试存活——累计三次成功则生还，三次失败则死亡。&lt;br&gt;&lt;br&gt;若角色在战斗结束时仍处于倒地状态，将立即恢复1点生命值。&lt;br&gt;&lt;br&gt;你可通过使用&lt;LSTag Type="Spell" Tooltip="Target_Help"&gt;协助&lt;/LSTag&gt;动作或对其进行治疗来复活倒地角色。向倒地盟友投掷治疗药水无法使其复活。</content>
+<content contentuid="h994eade3g802cg4357gb5f8gc59aa5caca03" version="4">角色在&lt;LSTag Type="Status" Tooltip="DOWNED"&gt;倒地&lt;/LSTag&gt;状态下累计三次成功的&lt;LSTag Tooltip="SavingThrow"&gt;死亡豁免检定&lt;/LSTag&gt;后，将进入稳定状态。此时角色不再濒死，但仍处于昏迷。恢复任意&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;即可使其苏醒。</content>
+<content contentuid="hd2302c0eg5f05g4deag9484g64384e03a336" version="5">角色在&lt;LSTag Type="Status" Tooltip="DOWNED"&gt;倒地&lt;/LSTag&gt;状态下累计三次成功的&lt;LSTag Tooltip="SavingThrow"&gt;死亡豁免检定&lt;/LSTag&gt;后，将进入稳定状态。此时角色不再濒死，但仍处于昏迷。恢复任意&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;即可使其苏醒。</content>
+<content contentuid="hee7be5e6gb0fcg438ag8abdg71b30a6e3684" version="1">死亡并非你或队伍成员的终点。使用卷轴或&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;施展&lt;LSTag Type="Spell" Tooltip="Teleportation_Revivify"&gt;复生术&lt;/LSTag&gt;可使死者以1点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;复活。若你的化身死亡，在其被复活前将无法进行&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;或移动至新区域。</content>
+<content contentuid="h0af621e0g4137g4f8cg82cdga47bc5be198b" version="1">死亡并非你或队伍成员的终点。使用卷轴或&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;施展&lt;LSTag Type="Spell" Tooltip="Teleportation_Revivify"&gt;复生术&lt;/LSTag&gt;可使死者以1点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;复活。若你的化身死亡，在其被复活前将无法进行&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;或移动至新区域。</content>
+<content contentuid="h231384a2gd25ag4dd7g8c6eg94f4c6d4a401" version="1">&lt;LSTag Tooltip="Inspiration"&gt;激励点&lt;/LSTag&gt;可用于在对话中重掷失败的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;。完成&lt;LSTag Tooltip="BackgroundGoals"&gt;背景目标&lt;/LSTag&gt;可获得激励点。请谨慎使用——队伍最多只能储存一点激励点，额外获得的激励点将转化为经验值。</content>
+<content contentuid="h23dc2b01g3dc5g4b1cg9790g795d5b3d5352" version="1">&lt;LSTag Tooltip="Inspiration"&gt;激励点&lt;/LSTag&gt;可用于在对话中重掷失败的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;。完成&lt;LSTag Tooltip="BackgroundGoals"&gt;背景目标&lt;/LSTag&gt;可获得激励点。请谨慎使用——队伍最多只能储存一点激励点，额外获得的激励点将转化为经验值。</content>
+<content contentuid="hc5cb47e7g5f3bg401cg9b1bgb3b5c0bae0d4" version="2">部分行动需投掷骰子判定结果，称为属性或技能&lt;LSTag Type="Tooltip" Tooltip="Check"&gt;检定&lt;/LSTag&gt;。若投骰结果高于特定数值（即&lt;LSTag Type="Tooltip" Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;），则视为成功。投出1点自动失败，投出20点自动成功。这些检定可受&lt;LSTag Type="Tooltip" Tooltip="Skill"&gt;技能&lt;/LSTag&gt;或&lt;LSTag Type="Tooltip" Tooltip="AbilityModifier"&gt;属性&lt;/LSTag&gt;修正——数值越高，最终检定结果越高。属性值可通过升级或获取特殊物品提升，技能则可通过获得&lt;LSTag Type="Tooltip" Tooltip="ProficiencyBonus"&gt;熟练&lt;/LSTag&gt;或&lt;LSTag Type="Tooltip" Tooltip="Expertise"&gt;专精&lt;/LSTag&gt;来增强。&lt;br&gt;&lt;br&gt;部分检定会在世界中被动触发，另一些则需你在对话、开锁或解除陷阱时主动执行。主动检定允许你施放法术强化检定结果，若检定失败还可使用&lt;LSTag Type="Tooltip" Tooltip="Inspiration"&gt;激励点&lt;/LSTag&gt;进行重掷。</content>
+<content contentuid="hc648ed84gab86g4f3agbec0g1221d3dee687" version="2">部分行动需投掷骰子判定结果，称为属性或技能&lt;LSTag Type="Tooltip" Tooltip="Check"&gt;检定&lt;/LSTag&gt;。若投骰结果高于特定数值（即&lt;LSTag Type="Tooltip" Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;），则视为成功。投出1点自动失败，投出20点自动成功。这些检定可受&lt;LSTag Type="Tooltip" Tooltip="Skill"&gt;技能&lt;/LSTag&gt;或&lt;LSTag Type="Tooltip" Tooltip="AbilityModifier"&gt;属性&lt;/LSTag&gt;修正——数值越高，最终检定结果越高。属性值可通过升级或获取特殊物品提升，技能则可通过获得&lt;LSTag Type="Tooltip" Tooltip="ProficiencyBonus"&gt;熟练&lt;/LSTag&gt;或&lt;LSTag Type="Tooltip" Tooltip="Expertise"&gt;专精&lt;/LSTag&gt;来增强。&lt;br&gt;&lt;br&gt;部分检定会在世界中被动触发，另一些则需你在对话、开锁或解除陷阱时主动执行。主动检定允许你施放法术强化检定结果，若检定失败还可使用&lt;LSTag Type="Tooltip" Tooltip="Inspiration"&gt;激励点&lt;/LSTag&gt;进行重掷。</content>
+<content contentuid="h2c05d04fgfc03g46e3gaf49gf90120f64606" version="1">&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;允许你在进行&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时投掷两枚骰子并取较高结果（再添加修正值），从而提高成功概率。反之，&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;则取较低结果，降低成功概率。&lt;br&gt;&lt;br&gt;优势或劣势可来源于多种因素——例如敌人处于&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒地&lt;/LSTag&gt;状态、角色对你持有正面或负面态度、或增益/减益法术等。请留意提升胜算的机会！&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialAdvantage"/&gt;表示你拥有优势</content>
+<content contentuid="h782c034fg0bb3g478bg9d59g155585ca4bbd" version="1">&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;允许你在进行&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时投掷两枚骰子并取较高结果（再添加修正值），从而提高成功概率。反之，&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;则取较低结果，降低成功概率。&lt;br&gt;&lt;br&gt;优势或劣势可来源于多种因素——例如敌人处于&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒地&lt;/LSTag&gt;状态、角色对你持有正面或负面态度、或增益/减益法术等。请留意提升胜算的机会！&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialAdvantage"/&gt;表示你拥有优势</content>
+<content contentuid="h83f399fbg5f81g4e9ega719gf9707986580a" version="1">在 Home Brew 中，所有生物对所有类型的装备均视为&lt;LSTag Tooltip="Proficiency"&gt;熟练&lt;/LSTag&gt;。只要拥有足够的&lt;LSTag Type="ActionResource" Tooltip="Attunement"&gt;同调位&lt;/LSTag&gt;，你便可随时装备并使用任何你喜欢的装备。</content>
+<content contentuid="hbec1fd43g2783g416fg9972g7504f2177560" version="1">在 Home Brew 中，所有生物对所有类型的装备均视为&lt;LSTag Tooltip="Proficiency"&gt;熟练&lt;/LSTag&gt;。只要拥有足够的&lt;LSTag Type="ActionResource" Tooltip="Attunement"&gt;同调位&lt;/LSTag&gt;，你便可随时装备并使用任何你喜欢的装备。</content>
+<content contentuid="hebc6153ag4a51g42a5g9731ga3b80715833c" version="3">视线范围标记了世界中其他生物可见的区域。你可以通过切换其可见性或进入&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;状态来查看这些视线范围。若你穿过淡红色高亮区域，将进行一次基于&lt;LSTag Tooltip="Stealth"&gt;隐匿&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;，以判定生物是否发现你——若检定失败则会被发现。若进入深红色高亮区域，则会立即暴露你的位置。若你试图保持隐匿，应尽量避开这些区域。&lt;br&gt;&lt;br&gt;[IE_ShowSneakCones]显示敌人视线范围&lt;br&gt;[IE_UISelectionDown]隐藏队伍</content>
+<content contentuid="h86c944c5g7545g4d0fgaa1egf712d25b92d9" version="2">视线范围标记了世界中其他生物可见的区域。你可以通过切换其可见性或进入&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;状态来查看这些视线范围。若你穿过淡红色高亮区域，将进行一次基于&lt;LSTag Tooltip="Stealth"&gt;隐匿&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;，以判定生物是否发现你——若检定失败则会被发现。若进入深红色高亮区域，则会立即暴露你的位置。若你试图保持隐匿，应尽量避开这些区域。&lt;br&gt;&lt;br&gt;[IE_ShowSneakCones]显示敌人视线范围&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialGroupSneak"/&gt;隐藏</content>
+<content contentuid="hec4b84a4ge587g4c45gb61bg9f85079d5683" version="3">成功通过基于&lt;LSTag Type="Skills" Tooltip="Stealth"&gt;隐匿&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;后，你可躲避警觉目光。处于隐藏状态时，你可对角色扒窃、绕过致命怪物，并在&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;中获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。若你在可疑角色面前隐藏，他们会调查你最后出现的位置。</content>
+<content contentuid="hf8f14747g2f40g4beaga4d8gc49fcf02ac48" version="3">成功通过基于&lt;LSTag Type="Skills" Tooltip="Stealth"&gt;隐匿&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;后，你可躲避警觉目光。处于隐藏状态时，你可对角色扒窃、绕过致命怪物，并在&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;中获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。若你在可疑角色面前隐藏，他们会调查你最后出现的位置。</content>
+<content contentuid="h61c5f301gf35ag407cg8379g8b06a5256549" version="1">若成功通过基于&lt;LSTag Tooltip="SleightOfHand"&gt;巧手&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;，即可使用盗贼工具撬锁。若检定失败，盗贼工具将损坏——但无需担心，每把锁在某处都有对应的钥匙；若所有方法均告失败，你也可直接暴力破门而入。</content>
+<content contentuid="h6471c5a5gb242g4afdg8e0agbd23658d5c93" version="1">若成功通过基于&lt;LSTag Tooltip="SleightOfHand"&gt;巧手&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;，即可使用盗贼工具撬锁。若检定失败，盗贼工具将损坏——但无需担心，每把锁在某处都有对应的钥匙；若所有方法均告失败，你也可直接暴力破门而入。</content>
+<content contentuid="h81b4d335g990cg4374gb385g590ebaa18896" version="1">你可高亮显示周围物品，以便更轻松地发现新战利品。&lt;br&gt;&lt;br&gt;按下[IE_ShowWorldTooltips]以高亮显示附近的容器与物品。</content>
+<content contentuid="h958f76b2gd915g444eg95cdg5e46407b2c27" version="1">你可高亮显示周围物品，以便更轻松地发现新战利品。&lt;br&gt;&lt;br&gt;按下[IE_ShowWorldTooltips]以高亮显示附近的容器与物品。</content>
+<content contentuid="h0e4aa684g715bg4a27g8171g083a67a275ea" version="1">你可移动世界中的大部分物体以发现秘密、制造掩体或抵达更高区域。力量更强的角色可移动更重的物体。</content>
+<content contentuid="h396e5b32g33acg487dgb1bdg61939af92c8e" version="1">你可移动世界中的大部分物体以发现秘密、制造掩体或抵达更高区域。力量更强的角色可移动更重的物体。</content>
+<content contentuid="hbc590917gc2dbg4983g9e52gdcb1e25989c2" version="1">世界中的某些物体异常坚固，需一次性造成足量伤害才能对其产生影响。你可随时检视坚固物体或敌人，以查看其是否存在弱点。</content>
+<content contentuid="hd8b503c1ge070g4723g9b92g4898ac146e7e" version="1">世界中的某些物体异常坚固，需一次性造成足量伤害才能对其产生影响。你可随时检视坚固物体或敌人，以查看其是否存在弱点。</content>
+<content contentuid="hfb8d28bbg5969g4ebcga231g3e943f8dbd70" version="1">你可使用&lt;LSTag Type="Spell" Tooltip="Projectile_Jump"&gt;跳跃&lt;/LSTag&gt;跨越裂隙、规避陷阱并越过各类障碍。你的&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;决定了跳跃距离。</content>
+<content contentuid="h8ac4bb49g4200g4553g8e76gef0994c1aba9" version="1">你可使用&lt;LSTag Type="Spell" Tooltip="Projectile_Jump"&gt;跳跃&lt;/LSTag&gt;跨越裂隙、规避陷阱并越过各类障碍。你的&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;决定了跳跃距离。</content>
+<content contentuid="h3560dd09g1a34g4109gbd17g2e05b40dd6da" version="1">处于隐藏状态的角色若穿过生物的视线范围，需通过基于&lt;LSTag Type="Skills" Tooltip="Stealth"&gt;隐匿&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;以维持隐藏——若检定失败则会被发现。紧贴阴影可大幅降低被发现概率，因此务必熄灭附近光源以创造更佳藏身处。隐藏时，鼠标光标会显示角色在特定区域的隐蔽程度。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialStealthFullLight"/&gt;完全可见&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialStealthDimLight"/&gt;轻微遮蔽&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialStealthShadow"/&gt;重度遮蔽</content>
+<content contentuid="h7c05bfc9g6c27g40a5g9952g726fb46cd9f6" version="1">处于隐藏状态的角色若穿过生物的视线范围，需通过基于&lt;LSTag Type="Skills" Tooltip="Stealth"&gt;隐匿&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;以维持隐藏——若检定失败则会被发现。紧贴阴影可大幅降低被发现概率，因此务必熄灭附近光源以创造更佳藏身处。角色头像旁的图标会显示其在特定区域的隐蔽程度。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialStealthFullLight"/&gt;完全可见&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialStealthDimLight"/&gt;轻微遮蔽&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialStealthShadow"/&gt;重度遮蔽</content>
+<content contentuid="h891d0a35g130bg490dg91ebg18c766f4eeb2" version="3">表面可通过多种方式生成，部分已存在于世界中。许多表面在接触热源或火花等元素时会发生变化，并可被水流冲刷清除。</content>
+<content contentuid="h154468abg5b14g47f4g975cgc9789f6c8900" version="3">表面可通过多种方式生成，部分已存在于世界中。许多表面在接触热源或火花等元素时会发生变化，并可被水流冲刷清除。</content>
+<content contentuid="h832f3174gb00dg42f5g8202ge7fdf945b45e" version="2">遮蔽区域难以探索，在黑暗中战斗会使你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;，除非你拥有&lt;LSTag Type="Status" Tooltip="DARKVISION"&gt;黑暗视觉&lt;/LSTag&gt;。点燃火把、制造火焰或施展产生光源的法术可使区域更易于通行。</content>
+<content contentuid="hd494ed80g256dg4857g9497gda30660f84bb" version="2">遮蔽区域难以探索，在黑暗中战斗会使你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;，除非你拥有&lt;LSTag Type="Status" Tooltip="DARKVISION"&gt;黑暗视觉&lt;/LSTag&gt;。点燃火把、制造火焰或施展产生光源的法术可使区域更易于通行。</content>
+<content contentuid="he23afa99gcd6fg409ag80a4g3fea183c816a" version="1">回合制模式会暂停周围世界，将时间划分为每轮6秒。在此模式下，你的所有角色在同一回合内行动并移动，随后世界中的其他事物（包括陷阱、表面与其他生物）才会行动。你可随时切换回合制模式的开启与关闭状态。</content>
+<content contentuid="h1d176aa3g5f80g43a1gadfdg04f839e0f609" version="1">回合制模式会暂停周围世界，将时间划分为每轮6秒。在此模式下，你的所有角色在同一回合内行动并移动，随后世界中的其他事物（包括陷阱、表面与其他生物）才会行动。你可随时切换回合制模式的开启与关闭状态。</content>
+<content contentuid="h26a9ebb0g0e1cg4960g8001g0bba2b1bccc9" version="1">没有陷阱的地下城是不完整的——有些显而易见，有些则仅能被最具&lt;LSTag Tooltip="Perception"&gt;察觉&lt;/LSTag&gt;者发现。当世界中的陷阱被揭示后，你可使用陷阱解除工具包进行基于&lt;LSTag Tooltip="SleightOfHand"&gt;巧手&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;以解除陷阱。请务必谨慎，检定失败将导致工具包损坏并触发陷阱。</content>
+<content contentuid="h3c991b0egab9cg491dgb80fgeb91c38b3308" version="1">没有陷阱的地下城是不完整的——有些显而易见，有些则仅能被最具&lt;LSTag Tooltip="Perception"&gt;察觉&lt;/LSTag&gt;者发现。当世界中的陷阱被揭示后，你可使用陷阱解除工具包进行基于&lt;LSTag Tooltip="SleightOfHand"&gt;巧手&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;以解除陷阱。请务必谨慎，检定失败将导致工具包损坏并触发陷阱。</content>
+<content contentuid="h6ed9b9cbga5ddg434dg94c6gd490f55ae714" version="1">点击以移动角色至世界中某处，或按住[IE_UILeftMouse]动态将角色移向光标位置。编组后的队伍成员将始终一同移动。</content>
+<content contentuid="h74971e7dgc3b7g42dcgae2bg53680ae5ea56" version="2">你可旋转并移动镜头以更好地观察周围环境，或使用战术视角从俯视角度查看世界。</content>
+<content contentuid="hf989eb43g49cbg4c33gbcfag325c3f3ddf23" version="2">你可旋转并移动镜头以更好地观察周围环境，或使用战术视角从俯视角度查看世界。</content>
+<content contentuid="h9d860148g38e3g4d9cg9389gd33aced354cb" version="4">拍照模式可让你拍摄自定义游戏内照片。你可调整镜头位置、缩放、添加特效与贴纸、设定角色姿势等。&lt;br&gt;&lt;br&gt;按下[IE_UITogglePhotoMode]或点击小地图旁的相机图标以启用拍照模式。</content>
+<content contentuid="hec2e771dgbdd8g4603g996dga59d0e9ca3a6" version="1">拍照模式可让你拍摄自定义游戏内照片。你可调整镜头位置、缩放、添加特效与贴纸、设定角色姿势等。&lt;br&gt;&lt;br&gt;按下[IE_UITogglePhotoMode]+[IE_UITogglePhotoModeSecondary]以启用拍照模式。</content>
+<content contentuid="h3b4cf85cg3dabg4441ga300g101ccef4945a" version="1">营地是休憩、恢复与反思之所。你可与同伴讨论至今的冒险经历，并选择未来同行的伙伴。&lt;br&gt;&lt;br&gt;你亦可在营地存放物品并进行&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;。在冒险过程中，访客（无论敌友）皆可能造访你的营地。</content>
+<content contentuid="hdc0c8dd6g2753g4510g98a2g3214aca38620" version="1">营地是休憩、恢复与反思之所。你可与同伴讨论至今的冒险经历，并选择未来同行的伙伴。&lt;br&gt;&lt;br&gt;你亦可在营地存放物品并进行&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;。在冒险过程中，访客（无论敌友）皆可能造访你的营地。</content>
+<content contentuid="h08b27f7ag27f3g4983g9021gd3a02a24bb0b" version="4">你可结束当日冒险并返回营地。若你拥有足够的&lt;LSTag Tooltip="CampSupplies"&gt;营地补给&lt;/LSTag&gt;，可通过与篝火或睡袋互动进行&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;，从而恢复全部&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;与资源。若生命垂危且资源枯竭，或许正是休息之时！&lt;br&gt;&lt;br&gt;夜间造访营地还可与已招募的同伴或追随者交谈，反思彼此的关系与冒险历程。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialCamp"/&gt;打开休息菜单&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLongRest"/&gt;开始长休</content>
+<content contentuid="h89fc2b37g1c14g4aaegb3b6g15068fc96227" version="6">你可结束当日冒险并返回营地。若你拥有足够的&lt;LSTag Tooltip="CampSupplies"&gt;营地补给&lt;/LSTag&gt;，可通过与篝火或睡袋互动进行&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;，从而恢复全部&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;与资源。若生命垂危且资源枯竭，或许正是休息之时！&lt;br&gt;&lt;br&gt;夜间造访营地还可与已招募的同伴或追随者交谈，反思彼此的关系与冒险历程。&lt;br&gt;&lt;br&gt;[IE_PanelSelect]打开菜单&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLongRestMenu"/&gt;开始长休</content>
+<content contentuid="hefff1e02g2071g4b3cga9b9g5ef58a5f3a4e" version="1">&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;需消耗食物与饮品，拾取后将自动存入营地补给袋。营养更丰富的食物与饮品在长休时价值更高。</content>
+<content contentuid="h85db4793g150fg415dg8838gf9323c436ad8" version="1">&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;需消耗食物与饮品，拾取后将自动存入营地补给袋。营养更丰富的食物与饮品在长休时价值更高。</content>
+<content contentuid="h8e2aa6ecgda64g4798g9cf3g8652697e332c" version="1">若在&lt;LSTag Tooltip="CampSupplies"&gt;营地补给&lt;/LSTag&gt;不足的情况下尝试进行&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;，将无法恢复任何资源。但此举仍会推进所有待处理的剧情事件。你可使用不完整的长休来推进剧情，而无需消耗营地补给。</content>
+<content contentuid="hee25c69cg6d83g4ae6g9a41g8bf423944d1f" version="1">若在&lt;LSTag Tooltip="CampSupplies"&gt;营地补给&lt;/LSTag&gt;不足的情况下尝试进行&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;，将无法恢复任何资源。但此举仍会推进所有待处理的剧情事件。你可使用不完整的长休来推进剧情，而无需消耗营地补给。</content>
+<content contentuid="hce8e18c2g49fbg4cd9g91ffge74df56658b5" version="1">你的个人旅行者宝箱会在营地地图上标记，且仅你能开启。用它存放探索时不想携带的物品——你可在冒险途中通过物品的右键菜单快速完成存放。</content>
+<content contentuid="hf86bbb5bg31b4g4996ga126gc37495d8e73e" version="1">你的个人旅行者宝箱会在营地地图上标记，且仅你能开启。用它存放探索时不想携带的物品——你可在冒险途中通过物品的右键菜单快速完成存放。</content>
+<content contentuid="hd872d305gdb8bg457dgb4e2g778896c1bd1a" version="1">老守墓人是一位神秘的幽魂，掌握诸多能力：他可让你复活盟友、雇佣帮手、存放不再同行的冒险者，甚至更改职业——当然，这一切都需要付出代价。</content>
+<content contentuid="h66c0c458ga4acg417bgb752g03735517038f" version="1">老守墓人是一位神秘的幽魂，掌握诸多能力：他可让你复活盟友、雇佣帮手、存放不再同行的冒险者，甚至更改职业——当然，这一切都需要付出代价。</content>
+<content contentuid="h8695317fg337dg40e5ga753g894365edcd6b" version="2">多职业进阶是一种高级角色成长机制，允许你在多个职业中同时升级。尽管此类组合可能非常强大，但你将失去部分高阶职业特性。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;仅推荐熟悉 Home Brew 的玩家使用。</content>
+<content contentuid="h998d35e0gd048g4e63ga9e0g94187a043fcb" version="2">多职业进阶是一种高级角色成长机制，允许你在多个职业中同时升级。尽管此类组合可能非常强大，但你将失去部分高阶职业特性。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;仅推荐熟悉 Home Brew 的玩家使用。</content>
+<content contentuid="ha05de3d0g4266g4181gaf03ge037e0d0221f" version="3">当获得足够经验值后，你可提升角色等级，最高至十二级。每次升级将使你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;增加6点外加你的&lt;LSTag Tooltip="AbilityModifier"&gt;体质调整值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;在5级和9级时，你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;增加1点。&lt;br&gt;&lt;br&gt;在1级、5级和9级时，你将获得职业里程碑被动技能；若为施法者，还可选择一个&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;在2级、6级和10级时，你可根据所选职业选择两项独特被动技能。&lt;br&gt;&lt;br&gt;在3级、7级和11级时，若为施法者，可选择任意法术。&lt;br&gt;&lt;br&gt;在4级、8级和12级时，你将获得一个专长。&lt;br&gt;&lt;br&gt;在每个奇数等级，你还将获得一项与所选子职业相关的额外被动技能。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLevelUp"/&gt;点击头像旁的箭头以升级。</content>
+<content contentuid="h05c71a96g939fg4a46g83e2g680fc0437ce9" version="5">当获得足够经验值后，你可提升角色等级，最高至十二级。每次升级将使你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;增加6点外加你的&lt;LSTag Tooltip="AbilityModifier"&gt;体质调整值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;在5级和9级时，你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;增加1点。&lt;br&gt;&lt;br&gt;在1级、5级和9级时，你将获得职业里程碑被动技能；若为施法者，还可选择一个&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;在2级、6级和10级时，你可根据所选职业选择两项独特被动技能。&lt;br&gt;&lt;br&gt;在3级、7级和11级时，若为施法者，可选择任意法术。&lt;br&gt;&lt;br&gt;在4级、8级和12级时，你将获得一个专长。&lt;br&gt;&lt;br&gt;在每个奇数等级，你还将获得一项与所选子职业相关的额外被动技能。&lt;br&gt;&lt;br&gt;[IE_PanelSelect]打开游戏菜单&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialLevelUpMenu"/&gt;升级</content>
+<content contentuid="h0b243c81g9028g42feg9b82gd79ae0ce350b" version="1">某些法术与特性可召唤奇异而奇妙的生物。它们会跟随召唤者在世界中行动，但也可被命令独立行动。召唤物无法拾取物品或发起对话，并在其主人死亡或主动遣散时消失。&lt;br&gt;&lt;br&gt;若要让召唤生物自主行动，请打开&lt;LSTag Type="Spell" Tooltip="Target_AssignAI_Container"&gt;放弃控制&lt;/LSTag&gt;容器，并选择&lt;LSTag Type="Spell" Tooltip="Shout_AssignAI_Summons"&gt;放弃控制：召唤物&lt;/LSTag&gt;，以在战斗中为其分配AI控制。如需重新掌控召唤物，只需再次使用该动作即可关闭AI控制。</content>
+<content contentuid="h633a5d82gb5d7g4179gb795g9bc035cc3078" version="1">某些法术与特性可召唤奇异而奇妙的生物。它们会跟随召唤者在世界中行动，但也可被命令独立行动。召唤物无法拾取物品或发起对话，并在其主人死亡或主动遣散时消失。&lt;br&gt;&lt;br&gt;若要让召唤生物自主行动，请打开&lt;LSTag Type="Spell" Tooltip="Target_AssignAI_Container"&gt;放弃控制&lt;/LSTag&gt;容器，并选择&lt;LSTag Type="Spell" Tooltip="Shout_AssignAI_Summons"&gt;放弃控制：召唤物&lt;/LSTag&gt;，以在战斗中为其分配AI控制。如需重新掌控召唤物，只需再次使用该动作即可关闭AI控制。</content>
+<content contentuid="h8039e28cgdf1dg4d77g86f3ga1e05869a69c" version="1">&lt;LSTag Tooltip="Metamagic"&gt;超魔&lt;/LSTag&gt;允许术士消耗&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;来改变并强化其法术。启用所需超魔效果后，所有可受影响的法术将高亮显示——选择其中之一即可施展强化后的魔法！</content>
+<content contentuid="hfc09586dgc616g4d0dg8d3cg2e5c9ed71eec" version="1">&lt;LSTag Tooltip="Metamagic"&gt;超魔&lt;/LSTag&gt;允许术士消耗&lt;LSTag Type="ActionResource" Tooltip="SorceryPoint"&gt;术法点&lt;/LSTag&gt;来改变并强化其法术。启用所需超魔效果后，所有可受影响的法术将高亮显示——选择其中之一即可施展强化后的魔法！</content>
+<content contentuid="haf888a9eg6130g4d9cg99dcg0b980b723367" version="1">魔网变幻莫测——某些魔法会带来意想不到的后果。&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;默认有20%的触发几率；若受被动技能或效果增强，则几率提升至35%。其触发方式多样，可能源于你的子职业选择、施放的法术，或升级时选取的被动技能。请务必谨慎，这些效果可能致命，也可能荒诞不经。</content>
+<content contentuid="h28b3b10bg8ba2g4239gbaf4g8bbb79702c0f" version="1">魔网变幻莫测——某些魔法会带来意想不到的后果。&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;默认有20%的触发几率；若受被动技能或效果增强，则几率提升至35%。其触发方式多样，可能源于你的子职业选择、施放的法术，或升级时选取的被动技能。请务必谨慎，这些效果可能致命，也可能荒诞不经。</content>
+<content contentuid="h310400bdg7ba5g47e6gaf6fg0ce8473304b3" version="1">野蛮人可在战斗中以&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;进入狂暴状态，使其成为更可怕的对手。野蛮人的狂暴持续三回合，但若造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;，则持续时间将重置。</content>
+<content contentuid="h095bda09ga08cg4c6dg9525g204525b3dbde" version="1">野蛮人可在战斗中以&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;进入狂暴状态，使其成为更可怕的对手。野蛮人的狂暴持续三回合，但若造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;，则持续时间将重置。</content>
+<content contentuid="h24994d28gd7cag4151g8231g5be225141b99" version="2">诗人可向盟友授予&lt;LSTag Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;，供其用于提升&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;、增强&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或提高&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;。这些选项可在快捷栏及反应动作菜单中管理。</content>
+<content contentuid="he90b8435g77d2g46ffgb8bdg0ea85086d58d" version="2">诗人可向盟友授予&lt;LSTag Tooltip="BardicInspiration"&gt;诗人激励&lt;/LSTag&gt;，供其用于提升&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;、增强&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或提高&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;。这些选项可在动作轮盘菜单及反应动作菜单中管理。</content>
+<content contentuid="h0d7a974eg8f6bg4ff8gb125gb641b11b5db6" version="1">准备型施法者是极为灵活的魔法使用者，可随时学习任意法术。然而，他们必须在非战斗状态下准备不同法术，而非一次性施展所有已学法术。可准备的法术数量等于其等级加上主&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法属性调整值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;[IE_PanelSelect]打开法术书以准备法术。</content>
+<content contentuid="h4c6aa8f3g13a3g44c3g9587g268288f54503" version="1">准备型施法者是极为灵活的魔法使用者，可随时学习任意法术。然而，他们必须在非战斗状态下准备不同法术，而非一次性施展所有已学法术。可准备的法术数量等于其等级加上主&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法属性调整值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;[IE_ToggleSpells]打开法术书以准备法术。</content>
+<content contentuid="ha74737ddg3ce2g4308g81fbg14f888db187e" version="1">相比其他职业，邪术师拥有的&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;数量有限，但可在&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;时恢复。与其拥有大量不同等级的法术位，邪术师维持着少量但更为强大的法术位。邪术师的法术始终以可能的最高等级施放。</content>
+<content contentuid="h45dd0c17g1050g4e3ag9a8agfe8875d65557" version="1">相比其他职业，邪术师拥有的&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;数量有限，但可在&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;时恢复。与其拥有大量不同等级的法术位，邪术师维持着少量但更为强大的法术位。邪术师的法术始终以可能的最高等级施放。</content>
+<content contentuid="h5a3fffcdgacdfg43b7gb740g4926b2e036ea" version="1">法师可通过世界中找到的卷轴学习部分法术，方法是使用卷轴的右键菜单或法术书。将这些法术抄录进法师的法术书需要昂贵材料，体现为金币消耗。法师无法学习高于其当前可施展法术最高等级的法术。&lt;br&gt;&lt;br&gt;[IE_ContextMenu]使用卷轴右键菜单学习法术&lt;br&gt;[IE_ToggleSpells]打开法术书</content>
+<content contentuid="h2417096eg2906g41e6g88f4g315e2062785c" version="2">法师可通过世界中找到的卷轴学习部分法术，方法是使用卷轴的右键菜单或法术书。将这些法术抄录进法师的法术书需要昂贵材料，体现为金币消耗。法师无法学习高于其当前可施展法术最高等级的法术。&lt;br&gt;&lt;br&gt;[IE_ContextMenu]使用卷轴右键菜单学习法术&lt;br&gt;[IE_PanelSelect]打开游戏菜单&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialSpellbook"/&gt;打开法术书</content>
+<content contentuid="h9d8cfad4gdcddg424ega3acg534f91b81b83" version="2">大多数能施法的角色需消耗一种名为&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;的魔法资源。法术位强度各异——例如，施放较弱的一环法术需消耗一环法术位，高环法术则需更高环法术位。&lt;br&gt;&lt;br&gt;微小魔法效果可通过戏法实现——戏法无需法术位即可随时施放，并在角色5级和9级时增强威力。&lt;br&gt;&lt;br&gt;多数职业根据子职业或被动选择拥有某种恢复法术位的方式，且所有法术位在进行&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后完全恢复。</content>
+<content contentuid="hebdeff4dg2d40g4c53g94a0gae367cede0ac" version="2">大多数能施法的角色需消耗一种名为&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;的魔法资源。法术位强度各异——例如，施放较弱的一环法术需消耗一环法术位，高环法术则需更高环法术位。&lt;br&gt;&lt;br&gt;微小魔法效果可通过戏法实现——戏法无需法术位即可随时施放，并在角色5级和9级时增强威力。&lt;br&gt;&lt;br&gt;多数职业根据子职业或被动选择拥有某种恢复法术位的方式，且所有法术位在进行&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后完全恢复。</content>
+<content contentuid="h4cd79172g6a01g4e07g9947g7c945fef8c48" version="2">游荡者可通过&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;对敌人造成巨额伤害，无论是在远处射出致命箭矢，还是将利刃刺入毫无防备的目标。然而，发动偷袭要求游荡者&lt;i&gt;要么&lt;/i&gt;在&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;中拥有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，&lt;i&gt;要么&lt;/i&gt;有盟友处于敌人近战范围内。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;若你的攻击检定处于&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;，则无法发动偷袭。成功偷袭后，目标将进入&lt;LSTag Type="Status" Tooltip="ALERTED"&gt;警觉&lt;/LSTag&gt;状态，在其下个回合结束前无法再次对其发动偷袭。&lt;br&gt;&lt;br&gt;在5级和9级时，游荡者可额外对一个目标发动偷袭。</content>
+<content contentuid="hbc95c7ebg2666g4524ga1adg2add1c7355d1" version="2">游荡者可通过&lt;LSTag Type="Spell" Tooltip="Target_SneakAttack"&gt;偷袭&lt;/LSTag&gt;对敌人造成巨额伤害，无论是在远处射出致命箭矢，还是将利刃刺入毫无防备的目标。然而，发动偷袭要求游荡者&lt;i&gt;要么&lt;/i&gt;在&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;中拥有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，&lt;i&gt;要么&lt;/i&gt;有盟友处于敌人近战范围内。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;若你的攻击检定处于&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;，则无法发动偷袭。成功偷袭后，目标将进入&lt;LSTag Type="Status" Tooltip="ALERTED"&gt;警觉&lt;/LSTag&gt;状态，在其下个回合结束前无法再次对其发动偷袭。&lt;br&gt;&lt;br&gt;在5级和9级时，游荡者可额外对一个目标发动偷袭。</content>
+<content contentuid="h05b7dcf0g6756g4300g8c7eg7c78b58eb8d1" version="1">部分角色会作为临时盟友加入队伍。他们会跟随某位同伴或化身，具体由其头像位置标识。选中该追随者即可直接控制其移动与行动。&lt;br&gt;&lt;br&gt;追随者无法为你拾取物品或参与对话。</content>
+<content contentuid="haf858203g5b99g48b9g960bgb6ff688f1756" version="1">部分角色会作为临时盟友加入队伍。他们会跟随某位同伴或化身，具体由其头像位置标识。选中该追随者即可直接控制其移动与行动。&lt;br&gt;&lt;br&gt;追随者无法为你拾取物品或参与对话。&lt;br&gt;&lt;br&gt;[IE_PartyManagement]管理队伍成员</content>
+<content contentuid="hb3c1a46fgdc59g49e7g8963g1505e0bed2d5" version="1">部分盟友将与你同甘共苦。同伴可作为队伍成员与你一同冒险，也可在营地等待召唤。所有同伴无论是否随你作战或留在营地，均会同步获得经验值。当同伴处于你的活跃队伍中时，你可像操控化身一样控制其移动与行动。&lt;br&gt;&lt;br&gt;请谨记——他们是拥有独立思想与情感的人，各有自己的观点与目标。若他们对你的态度降至过低，便会离你而去；但若态度足够高，你或能与之建立深厚羁绊。</content>
+<content contentuid="h3fdf6c88g1b8fg4fcdg8a9fgc93ef7405a04" version="1">部分盟友将与你同甘共苦。同伴可作为队伍成员与你一同冒险，也可在营地等待召唤。所有同伴无论是否随你作战或留在营地，均会同步获得经验值。当同伴处于你的活跃队伍中时，你可像操控化身一样控制其移动与行动。&lt;br&gt;&lt;br&gt;请谨记——他们是拥有独立思想与情感的人，各有自己的观点与目标。若他们对你的态度降至过低，便会离你而去；但若态度足够高，你或能与之建立深厚羁绊。</content>
+<content contentuid="hc018072ag0a0fg4e11g91aag66063473eeb1" version="1">你的队伍会以角色头像形式显示于屏幕左侧，展示其生命值、所受状态效果及是否可升级。若未处于隐藏状态，编组后的队伍成员将在世界中同步移动——你可通过拖拽相连的头像分离或合并队伍成员。相距过远的角色无法编入同一队伍。&lt;br&gt;&lt;br&gt;若需为新盟友腾出队伍位置，可随时通过对话让同伴在营地等待。</content>
+<content contentuid="he9612ff2g012eg47a0gbca6gcff24f46621d" version="1">你的队伍会以角色头像形式显示于屏幕左侧，展示其生命值、所受状态效果及是否可升级。若未处于隐藏状态，编组后的队伍成员将在世界中同步移动——你可通过拖拽相连的头像分离或合并队伍成员。相距过远的角色无法编入同一队伍。&lt;br&gt;&lt;br&gt;若需为新盟友腾出队伍位置，可随时通过对话让同伴在营地等待。&lt;br&gt;&lt;br&gt;[IE_PartyManagement]管理队伍成员</content>
+<content contentuid="h26eaa841g2369g4302ga5e6ge806be256c13" version="1">你的队伍最多可容纳四名同伴。若队伍已满，新招募的成员可被送往营地，或立即替换当前队伍中的成员。&lt;br&gt;&lt;br&gt;被替换的同伴可在营地与其对话后随时重新加入队伍。</content>
+<content contentuid="h4a10adcfg0e1cg4321gb1f0gb6670792a478" version="1">你的队伍最多可容纳四名同伴。若队伍已满，新招募的成员可被送往营地，或立即替换当前队伍中的成员。&lt;br&gt;&lt;br&gt;被替换的同伴可在营地与其对话后随时重新加入队伍。</content>
+<content contentuid="h1af0eafdge7c2g4bffga0e6g780143122260" version="2">你体内翻涌的奈瑟魔网渴望魔法物品。消耗一件物品，否则后果自负。&lt;br&gt;&lt;br&gt;[IE_ToggleInventory]打开物品栏&lt;br&gt;使用物品右键菜单进行消耗。</content>
+<content contentuid="h3619d13fga402g4321gb754g27a96b75a7ea" version="2">你体内翻涌的奈瑟魔网渴望魔法物品。消耗一件物品，否则后果自负。&lt;br&gt;&lt;br&gt;[IE_PanelSelect]打开物品栏&lt;br&gt;[IE_ContextMenu]使用物品右键菜单进行消耗。</content>
+<content contentuid="h43ee2fcdg04d6g4bccg89b8ga75b6d980ee5" version="3">饮用灵药可在下次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;前为角色提供多种增益效果。饮用新灵药将覆盖先前灵药提供的所有增益。你可在炼金菜单中制作灵药。&lt;br&gt;&lt;br&gt;[IE_PanelSelect]打开主菜单&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialAlchemyMenu"/&gt;在炼金菜单中制作灵药</content>
+<content contentuid="h161d50fbg47e8g4a5bgad38g27cf9396b819" version="4">饮用灵药可在下次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;前为角色提供多种增益效果。饮用新灵药将覆盖先前灵药提供的所有增益。你可在炼金菜单中制作灵药。&lt;br&gt;&lt;br&gt;按下[IE_UIToggleAlchemy]以打开炼金菜单并制作灵药。</content>
+<content contentuid="hbf8dcccbg591dg4f26g9169g48715e1ce94a" version="3">你可在隐藏状态下对角色进行扒窃。当贴近但未被角色发现时，可通过右键菜单选择扒窃，并指定欲窃取的物品。成功窃取需通过基于&lt;LSTag Tooltip="SleightOfHand"&gt;巧手&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;——物品价值越高，检定难度越大。检定失败将导致你被发现并被标记为罪犯。</content>
+<content contentuid="h0fc8c53eg0209g4f30ga9d4gacf146c8c8d3" version="1">你可在隐藏状态下对角色进行扒窃。当贴近但未被角色发现时，可通过右键菜单选择扒窃，并指定欲窃取的物品。成功窃取需通过基于&lt;LSTag Tooltip="SleightOfHand"&gt;巧手&lt;/LSTag&gt;技能的&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;——物品价值越高，检定难度越大。检定失败将导致你被发现并被标记为罪犯。</content>
+<content contentuid="h927420ecg8fe5g4d5eg9dd3gdce0a347d395" version="1">谨记：你的行为必将带来后果！拾取红色高亮物品或实施暴力行为均属犯罪。若你制造事端，角色可能会召唤相关守卫——导致罚款、监禁，甚至更糟的下场。</content>
+<content contentuid="h98514c70gac2cg468dg8c5agab512d720d85" version="1">谨记：你的行为必将带来后果！拾取红色高亮物品或实施暴力行为均属犯罪。若你制造事端，角色可能会召唤相关守卫——导致罚款、监禁，甚至更糟的下场。</content>
+<content contentuid="hb94eb1b8gbb15g47a8g958ag1a8c949ab748" version="4">当夺心魔寄生虫感染心智时，会以个体的心灵潜能为食并不断壮大。若击杀被感染者，你可获取其寄生虫并吸收其中储存的心灵能量以解锁新能力。&lt;br&gt;&lt;br&gt;首次消耗寄生虫后，你将自动吸收后续夺心魔样本的心灵潜能。这些蝌蚪所含的心灵精华将在全队共享。&lt;Br&gt;&lt;Br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;警告：每消耗一只寄生虫，你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;将永久减少6点，且无法逆转！&lt;br&gt;&lt;br&gt;[IE_ToggleInventory]打开物品栏&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialConsumableTadpole"/&gt;消耗蝌蚪</content>
+<content contentuid="h5227d7d5g9463g4560ga9f9g3cffad29aa79" version="5">当夺心魔寄生虫感染心智时，会以个体的心灵潜能为食并不断壮大。若击杀被感染者，你可获取其寄生虫并吸收其中储存的心灵能量以解锁新能力。&lt;br&gt;&lt;br&gt;首次消耗寄生虫后，你将自动吸收后续夺心魔样本的心灵潜能。这些蝌蚪所含的心灵精华将在全队共享。&lt;Br&gt;&lt;Br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;警告：每消耗一只寄生虫，你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;将永久减少6点，且无法逆转！&lt;br&gt;&lt;br&gt;[IE_PanelSelect]&lt;LSTag Type="Image" Info="TutorialInventory"/&gt;打开物品栏&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialConsumableTadpole"/&gt;消耗蝌蚪</content>
+<content contentuid="h00214889g4578g4eecg9e29g0ba72134b8cb" version="3">消耗夺心魔寄生虫的心灵潜能可赋予你新能力——包括主动技能或被动强化。消耗蝌蚪后，你可在夺心魔能力菜单中解锁新特性。&lt;br&gt;&lt;br&gt;同伴亦可学习夺心魔能力，但他们可能对涉足夺心魔魔法心存疑虑，不过或许能被说服。&lt;Br&gt;&lt;Br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;警告：每消耗一只寄生虫，你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;将永久减少6点，且无法逆转！&lt;br&gt;&lt;br&gt;[IE_PanelSelect]打开游戏菜单&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialIllithidPowersMenu"/&gt;打开夺心魔能力菜单</content>
+<content contentuid="h0de7e815gb861g4df4gab7ag198cd9efea25" version="1">消耗夺心魔寄生虫的心灵潜能可赋予你新能力——包括主动技能或被动强化。消耗蝌蚪后，你可在夺心魔能力菜单中解锁新特性。&lt;br&gt;&lt;br&gt;同伴亦可学习夺心魔能力，但他们可能对涉足夺心魔魔法心存疑虑，不过或许能被说服。&lt;Br&gt;&lt;Br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;警告：每消耗一只寄生虫，你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;将永久减少6点，且无法逆转！&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialIllithidPowers"/&gt;[IE_UIToggleTadpolePowers]打开夺心魔能力菜单</content>
+<content contentuid="hbd2754bag4503g4560g89eag70f620ef0f26" version="1">右键菜单允许你使用物品、将其标记为商品或发送给其他队伍成员。世界中的某些物品或物体具有特殊交互（如撬锁或攀爬），均可在右键菜单中找到。</content>
+<content contentuid="hd4217443gdafeg473fgb7f5g788b2cee4280" version="1">右键菜单允许你使用物品、将其标记为商品或发送给其他队伍成员。世界中的某些物品或物体具有特殊交互（如撬锁或攀爬），均可在右键菜单中找到。</content>
+<content contentuid="h227f9978gf7dbg45ffga3fcg30dea6b2927f" version="2">队伍界面允许你管理角色物品栏、法术及反应动作。装备亦可在此管理，包括处理负重、拆分物品堆叠、搜索特定物品及标记商品。队伍界面还可用于比较队伍成员的角色卡并查看职业特性。&lt;br&gt;&lt;br&gt;[IE_PanelSelect]打开游戏菜单&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialCharacterSheet"/&gt;打开角色卡</content>
+<content contentuid="hbe052c71gbecag4cbbgb7dcgdc33afdb1bfa" version="2">队伍界面允许你管理角色物品栏、法术及反应动作。装备亦可在此管理，包括处理负重、拆分物品堆叠、搜索特定物品及标记商品。队伍界面还可用于比较队伍成员的角色卡并查看职业特性。&lt;br&gt;&lt;br&gt;[IE_TogglePartyCharacterView]&lt;LSTag Type="Image" Info="TutorialPartyInventory"/&gt;打开队伍界面</content>
+<content contentuid="he50fa044g1bc1g42deg8045g4b21852d89d4" version="1">若拾取过多重型物品，你将进入&lt;LSTag Type="Image" Info="TutorialEncumbered"/&gt;超载&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;超载角色移动速度大幅降低，无法跳跃或攀爬，且在&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;以及基于力量、敏捷和体质的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中均承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。丢弃多余物品即可解除超载状态。</content>
+<content contentuid="h5faf55e3g64d2g4ef7g816bgdd5e01270507" version="2">若拾取过多重型物品，你将进入&lt;LSTag Type="Image" Info="TutorialEncumbered"/&gt;超载&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;超载角色移动速度大幅降低，无法跳跃或攀爬，且在&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;以及基于力量、敏捷和体质的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中均承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。丢弃多余物品即可解除超载状态。</content>
+<content contentuid="h6ecbb782g655dg4f49g99ceg633f00e736a5" version="3">你可使用染料清除剂移除装备上的染色效果。该物品可从商人处购买。</content>
+<content contentuid="h6f0ed264gb1d1g4950gabfeg1bfc2d0f721c" version="2">你可使用染料清除剂移除装备上的染色效果。该物品可从商人处购买。</content>
+<content contentuid="hdfd8a6eag904eg4f19g89deg1b5d41845233" version="1">日志记录了你至今的冒险历程——你曾帮助过谁、去过何处，以及下一步该前往何地。若任务目标指向特定地点，地图上将显示标记。你亦可在对话历史标签页中查看所有过往对话。&lt;br&gt;&lt;br&gt;[IE_PanelSelect]打开日志</content>
+<content contentuid="h5dc5b289g2c6ag4c5ag8b5fgb77417f458fd" version="1">日志记录了你至今的冒险历程——你曾帮助过谁、去过何处，以及下一步该前往何地。若任务目标指向特定地点，地图上将显示标记。你亦可在对话历史标签页中查看所有过往对话。&lt;br&gt;&lt;br&gt;[IE_ToggleJournal]打开日志</content>
+<content contentuid="h05c3bf8fga83fg4078gb960gd0d87c8cfa78" version="1">费伦大陆的特定地点标有发光的传送符文——路标。精明的冒险者可利用这些路标立即传送到曾到访过的地点。&lt;br&gt;&lt;br&gt;[IE_ToggleMap]打开地图</content>
+<content contentuid="h09ebd3cegffb6g472bg922fg94edf23a64cc" version="3">费伦大陆的特定地点标有发光的传送符文——路标。精明的冒险者可利用这些路标立即传送到曾到访过的地点。&lt;br&gt;&lt;br&gt;[IE_PanelSelect]打开游戏菜单&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialMap"/&gt;打开地图</content>
+<content contentuid="h00a5e5cagfc27g42c7gabbbg88ea2a353d32" version="1">地图展示你冒险途中探索过的区域。随着你前往更远方，地图将逐步揭示更多世界。你可借此查看任务地点、自定义标记，并在已发现的路标间即时传送。&lt;br&gt;&lt;br&gt;世界中的角色亦以彩色圆圈显示于地图：绿色为盟友，红色为敌人，黄色为中立阵营。圆圈旁的小箭头指示角色位于你的上方或下方。&lt;br&gt;行进时，屏幕角落会显示小地图——你可在选项菜单中调整小地图设置。&lt;br&gt;&lt;br&gt;[IE_PanelSelect]打开游戏菜单&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialMap"/&gt;打开地图</content>
+<content contentuid="h094ce01fg69e9g4a8fgb815g026180776eaf" version="1">地图展示你冒险途中探索过的区域。随着你前往更远方，地图将逐步揭示更多世界。你可借此查看任务地点、自定义标记，并在已发现的路标间即时传送。&lt;br&gt;&lt;br&gt;世界中的角色亦以彩色圆圈显示于地图：绿色为盟友，红色为敌人，黄色为中立阵营。圆圈旁的小箭头指示角色位于你的上方或下方。&lt;br&gt;行进时，屏幕角落会显示小地图——你可在选项菜单中调整小地图设置。&lt;br&gt;&lt;br&gt;[IE_ToggleMap]打开地图</content>
+<content contentuid="h13beacf7gba2fg41afgbc4fgf5403167806f" version="3">你可通过营地中的守墓人「迷途友人衣橱」将好友的化身召回队伍。只要队伍中有空位，他们便会加入。夜间无法执行此操作。</content>
+<content contentuid="h4d1ecd69gd88dg4822g9a3dgca60b7a8cd42" version="3">你可通过营地中的守墓人「迷途友人衣橱」将好友的化身召回队伍。只要队伍中有空位，他们便会加入。夜间无法执行此操作。</content>
+<content contentuid="hdd82226cg5cd7g4fb1g85f4g6bdf2d9a533f" version="4">好友离线时，其化身将留在你的队伍中。你可通过与其对话并选择「在营地等待」选项将其遣散。此操作存在限制：仅可遣散自定义化身（非起源角色），且仅在可抵达营地时生效。&lt;br&gt;&lt;br&gt;你可通过与营地中的守墓人「迷途友人衣橱」互动召回化身。若有玩家后续加入你的游戏，系统将优先分配已遣散的化身；仅当无未认领化身时，新玩家方可创建新角色。</content>
+<content contentuid="hc18eeff2g475ag4c7ega6bcgc277c6b6af7c" version="4">好友离线时，其化身将留在你的队伍中。你可通过与其对话并选择「在营地等待」选项将其遣散。此操作存在限制：仅可遣散自定义化身（非起源角色），且仅在可抵达营地时生效。&lt;br&gt;&lt;br&gt;你可通过与营地中的守墓人「迷途友人衣橱」互动召回化身。若有玩家后续加入你的游戏，系统将优先分配已遣散的化身；仅当无未认领化身时，新玩家方可创建新角色。</content>
+<content contentuid="hf9e3a5f0g19a5g4dc3gb4c5g23ee3753df21" version="1">你可标记物体、地点及生物，为自己与其他玩家高亮显示。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="TutorialPing"/&gt;[IE_Ping]标记</content>
+<content contentuid="hd9b6bb90gde99g4cc3ga995g901d6ae60b9c" version="1">你可标记物体、地点及生物，为自己与其他玩家高亮显示。&lt;br&gt;&lt;br&gt;[IE_ContextMenu]标记</content>
+<content contentuid="h782e3b47g0de5g4ceeg9b68gb7be783a49d6" version="1">在多人游戏会话中，你可通过点击参与对话的角色旁听他人对话。旁听时，你可选择对话选项向正在发言的玩家提出建议。</content>
+<content contentuid="h8c20a0e6gdba1g4b67g8987gf750f9f42534" version="1">在多人游戏会话中，你可通过点击参与对话的角色旁听他人对话。旁听时，你可选择对话选项向正在发言的玩家提出建议。</content>
+<content contentuid="ha8a3d3bdg7acbg43b2g8d74g2de450882e1c" version="1">许多人愿与你交易，但交易优劣取决于你受喜爱的程度。&lt;br&gt;&lt;br&gt;你可直接买卖物品，或通过讨价还价获取更优价格——若让利给商人，他们会更喜欢你，未来也将提供更优惠的价格。</content>
+<content contentuid="h29844f39gb20cg47fdg9ce9gb198dafb6c91" version="1">许多人愿与你交易，但交易优劣取决于你受喜爱的程度。&lt;br&gt;&lt;br&gt;你可直接买卖物品，或通过讨价还价获取更优价格——若让利给商人，他们会更喜欢你，未来也将提供更优惠的价格。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">GODS AND PERSONALITY</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca5425nogod" version="3">无神论者</content>
+<content contentuid="h8612a65dg446cg427bga712g7602ce2nogod" version="3">你不崇拜任何神明，或不认为自己与某种特定信仰有强烈联系。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcpersonality" version="3">性格</content>
+<content contentuid="h8612a65dg446cg427bga712g7personality" version="3">选择一项额外的性格特质。性格特质会影响你可用的对话选项。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca5425bnone" version="3">无</content>
+<content contentuid="h8612a65dg446cg427bga712g7602ce2bnone" version="3">你没有超出显而易见之外的额外性格特质。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca5425barba" version="3">热血冲动</content>
+<content contentuid="h8612a65dg446cg427bga712g7602ce2barba" version="3">你冲动直接，常因一时激愤而爆发。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca5425nbard" version="3">能言善辩</content>
+<content contentuid="h8612a65dg446cg427bga712g7602ce2nbard" version="3">你魅力十足、口齿伶俐，总能适时抛出一句妙语。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca542cleric" version="3">笃信虔诚</content>
+<content contentuid="h8612a65dg446cg427bga712g7602cecleric" version="3">你信念坚定，凡事皆以信仰为指引，从灵性角度理解世事。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca5425druid" version="3">顺应自然</content>
+<content contentuid="h8612a65dg446cg427bga712g7602ce2druid" version="3">你与自然节律共鸣，以生息循环之眼看世界。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca54fighter" version="3">坚毅不屈</content>
+<content contentuid="h8612a65dg446cg427bga712g7602cfighter" version="3">你意志如钢，无论前路多艰，必坚持到底。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca5425nmonk" version="3">静思明察</content>
+<content contentuid="h8612a65dg446cg427bga712g7602ce2nmonk" version="3">你天性沉静，纵处乱世亦求内心澄明。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca542ranger" version="3">务实审慎</content>
+<content contentuid="h8612a65dg446cg427bga712g7602ceranger" version="3">你观察敏锐、行事谨慎，总是以清晰而实际的判断评估局势。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca5425rogue" version="3">机智过人</content>
+<content contentuid="h8612a65dg446cg427bga712g7602ce2rogue" version="3">你聪慧狡黠，总能从细节中捕捉隐藏的机遇。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca5sorcerer" version="3">恣意奔放</content>
+<content contentuid="h8612a65dg446cg427bga712g7602sorcerer" version="3">你情绪起伏剧烈，性格深受体内澎湃之力塑造。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca54warlock" version="3">誓言所缚</content>
+<content contentuid="h8612a65dg446cg427bga712g7602cwarlock" version="3">你的行动与动机，或明或暗，皆受过往承诺所牵制。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gcca542wizard" version="3">格物穷理</content>
+<content contentuid="h8612a65dg446cg427bga712g7602cewizard" version="3">你分析入微，近乎执念，只为揭开问题背后的深层真相。</content>
+<content contentuid="h0160ada8gc451g4c15ga08bg4d6a65202a90" version="2">提尔</content>
+<content contentuid="h2e52ac7dg2619g4f6dgb3c0g4ec3a4e83b09" version="1">梅丽凯</content>
+<content contentuid="h3723f319g29dfg46a3g8745g6a2cc64c9b37" version="2">班恩</content>
+<content contentuid="h3dd583fag3348g4e4agab02g0df9aaf664be" version="2">米尔寇</content>
+<content contentuid="h3ea30052ga0fbg413cgb7adg1b45bc32d9c2" version="2">凯兰沃</content>
+<content contentuid="h3f7a3486g7ecbg49c1g8aaaga27b791f6b18" version="2">伊尔梅特</content>
+<content contentuid="h40e4943ag93d4g4a14g8876g5df8578ac476" version="1">海姆</content>
+<content contentuid="h424dcdc3g3e2bg489bga3e7g9b88a5b658f1" version="2">莎尔</content>
+<content contentuid="h661e3b22gf74cg4952g950ag555a443dec3d" version="3">海姆</content>
+<content contentuid="h6830c2acg119dg4aecg846dg685829f9e98f" version="2">密斯特拉</content>
+<content contentuid="h6f2ed899g25deg45e0gbfa1gdbd0b30d50cc" version="1">洛山达</content>
+<content contentuid="h78970a10ga684g4c82g8f2fgc61e1ec08039" version="2">伊莉丝翠</content>
+<content contentuid="h790eaa77ge697g49a8g8d8ag6836896c5f1a" version="3">拉杜格</content>
+<content contentuid="h831a99dcg5137g4a4cgb8b9gaa3ef736a35c" version="1">格乌什</content>
+<content contentuid="h8d7cf36eg3db9g4885gbabeg75d12b6951dd" version="1">巴哈姆特</content>
+<content contentuid="h91bdb028gffbcg4f0egbc44g39fee27fed7f" version="1">拉杜格</content>
+<content contentuid="ha1cddb35gcd4fg4d37gb3bcgc3913d2b2338" version="2">欧格玛</content>
+<content contentuid="ha7fbb66bgfe19g4a30gaceeg14e2a546fe55" version="2">罗丝</content>
+<content contentuid="hac9b42b6g0fafg4053g850bgdd3d4e0b2268" version="1">泰摩拉</content>
+<content contentuid="hae70879agd7f7g4281ga84cgf942e5f07a64" version="3">维拉基斯</content>
+<content contentuid="hb455b695g66abg46a3g81c3g5c4e4e1e7b16" version="3">悠坦拉</content>
+<content contentuid="hbb146368g6f1bg4d90gb5a9g89a6a9821025" version="1">至上真神</content>
+<content contentuid="hbe4de057g8105g420fg9d83gf02a15a12d3b" version="3">摩拉丁</content>
+<content contentuid="hbee34fd4gb359g42a9gbb76g1aa6aa53d87c" version="1">密斯特拉</content>
+<content contentuid="hc9cbfccdg24e3g4416g80feg9e2831319847" version="1">塔洛斯</content>
+<content contentuid="hca4b5645ge53fg4d13g84b7gf05e026c133b" version="1">至上真神</content>
+<content contentuid="hcb2af586gb16cg4566gbb69ge1e39bb45666" version="3">科瑞隆·拉瑞斯安</content>
+<content contentuid="hd5559499geed3g4675g9172g7b0ad360cde4" version="2">塞伦涅</content>
+<content contentuid="he2163839gec02g49dfg867dge95799dac6fe" version="1">提亚马特</content>
+<content contentuid="hebee59dfg9440g4c04ga787g8125a2c48636" version="2">坦帕斯</content>
+<content contentuid="hf6050ef3g4121g4975g8ce5gf645ef79a7b6" version="2">巴尔</content>
+<content contentuid="hf9671c0egeb44g4c08g870dg3a4513e81ebb" version="3">加尔 闪金</content>
+<content contentuid="h072340c0g50b5g484dgb395g285e2be21a64" version="2">班恩</content>
+<content contentuid="h157e76fdgb8c1g41ccg84f3g55cb0267b0dc" version="2">密斯特拉</content>
+<content contentuid="h2da694b6gdb23g4bcdgb649g6c0c3aee79a9" version="1">洛山达</content>
+<content contentuid="h31a1312eg65c0g48e0gac84g719baebd890e" version="3">摩拉丁</content>
+<content contentuid="h3457a3f8gf46cg48aag8d04gce67966ae967" version="2">海姆</content>
+<content contentuid="h46da3cacgc695g4973g87d5g385f073b6294" version="3">悠坦拉</content>
+<content contentuid="h4feab1f8gf372g4044g9f3ag6eb3569a0384" version="2">罗丝</content>
+<content contentuid="h517064e5gf5acg417ega6d1gaa6e0a400437" version="1">提亚马特</content>
+<content contentuid="h52c6eae1g30c0g48efga035g4c78ab6a9fd0" version="3">科瑞隆·拉瑞斯安</content>
+<content contentuid="h6ae5390cgdc22g4a19g974bge7b9549dc6d6" version="1">泰摩拉</content>
+<content contentuid="h704de4aeg457ag4135g9032g1cede1de01e8" version="2">伊莉丝翠</content>
+<content contentuid="h710d8fd3g4e1dg4df1g9238g3209e1864961" version="3">维拉基斯</content>
+<content contentuid="h8c307790g6355g4ecfgb456gaacb3fbad3d5" version="1">塔洛斯</content>
+<content contentuid="h96aa14f8g7ccfg4f50g872dgba73ade6307f" version="2">塞伦涅</content>
+<content contentuid="h9982a072g4b6bg4eb3g8130ge1c7bd03be26" version="2">欧格玛</content>
+<content contentuid="ha204b75bgefb5g44cega4fag9d1c79c51278" version="4">维拉基斯</content>
+<content contentuid="ha4288982g21c4g44e0g9b33g39e58d578c69" version="2">提尔</content>
+<content contentuid="hadc531begf348g4d74gbe54g2e7f74c147fe" version="3">加尔 闪金</content>
+<content contentuid="hae826047g245dg4af9g9f9dg91ac04211c19" version="1">格乌什</content>
+<content contentuid="hb89ddff2ga0a9g4a9fgadc2gf7e6db76dc81" version="1">巴哈姆特</content>
+<content contentuid="hba15336dg4566g4f35g974bg7d4cdf993c26" version="3">拉杜格</content>
+<content contentuid="hca59b96ag10cdg493bga69fgd5252a912885" version="2">凯兰沃</content>
+<content contentuid="hcc7b4e61gf950g4928g84a6g56245324167d" version="1">梅丽凯</content>
+<content contentuid="hd8533064g0806g4274gb35cge82f653cd5c3" version="2">伊尔梅特</content>
+<content contentuid="hddeecfe7gf119g4f89g8f83g81ee9a31ab94" version="2">莎尔</content>
+<content contentuid="hf6afe3aag33d6g4922ga6e5gb671fd878687" version="2">坦帕斯</content>
+<content contentuid="hfad0c132g3b91g409cg95c3g03c350218ea2" version="2">米尔寇</content>
+<content contentuid="hff37a806g3b3ag46fdgad68g10d996789b72" version="2">巴尔</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">CHARACTER TRAITS</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fdtrait" version="3">角色特质</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89trait" version="3">选择一项额外的角色特质。角色特质为你提供塑造角色的不同方式，可能带来正面或负面效果。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fdtnone" version="3">无</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89tnone" version="3">你没有额外的角色特质。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00001" version="3">肾上腺素激增</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000a" version="3">当生命值低于最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;的50%时，你额外造成&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的伤害。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00002" version="3">盲目情绪</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000b" version="3">你永久获得&lt;LSTag Type="Status" Tooltip="CALM_EMOTIONS"&gt;平静&lt;/LSTag&gt;状态。然而，你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;受到-4惩罚。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00003" version="3">血染战果</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000c" version="3">你造成的伤害获得等同于你&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的加值。然而，当你受到伤害时，也会额外承受等同于熟练加值的伤害。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00004" version="3">借时续命</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000d" version="3">在任何战斗遭遇开始时，你获得等同于等级×2的&lt;LSTag Tooltip="TemporaryHitPoints"&gt;临时生命值&lt;/LSTag&gt;。战斗结束后，你也将受到等同于等级×2的力场伤害。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00005" version="3">深呼吸</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000e" version="3">获得通过深呼吸&lt;LSTag Type="Status" Tooltip="HASTE"&gt;加速&lt;/LSTag&gt;自身的能力，那个回合结束时，你会立即陷入&lt;LSTag Type="Status" Tooltip="UNCONSCIOUS"&gt;昏迷&lt;/LSTag&gt;状态，持续三回合。此外，在你每个回合开始时，都有5%几率陷入昏迷，持续一回合。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd000z5" version="3">深呼吸</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000ze" version="3">获得通过深呼吸&lt;LSTag Type="Status" Tooltip="HASTE"&gt;加速&lt;/LSTag&gt;自身，回合结束时，你会立即陷入&lt;LSTag Type="Status" Tooltip="UNCONSCIOUS"&gt;昏迷&lt;/LSTag&gt;状态，持续三回合。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00006" version="3">迷之自信</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000f" version="3">施放法术时，有10%几率引发剧烈爆炸，对目标周围[1]范围内所有目标造成伤害。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00007" version="3">重击损失</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000g" version="3">进行基于武器的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的骰值减少2。但你的重击伤害永久减半。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00008" version="3">爱哭鬼</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000h" version="3">战斗开始时，你获得3回合&lt;LSTag Type="Status" Tooltip="CALM_EMOTIONS"&gt;平静&lt;/LSTag&gt;状态。然而，当你被&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;，会立即&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;并开始哭泣。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd000z8" version="3">哭泣</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000zh" version="3">受影响的生物在撒泼打滚。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00009" version="3">黑暗妄想</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000i" version="3">获得对黯蚀伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并对恐慌类效果免疫。但同时，你对光耀伤害变得&lt;LSTag Tooltip="Vulnerable"&gt;易伤&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00010" version="3">赌徒</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000j" version="3">战斗中每当你回合开始时，有10%几率使你本回合所有攻击均视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。但同时也有10%几率完全失去本回合行动机会。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00z10" version="3">赌徒：成功！</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000zj" version="3">受影响生物在当前回合结束前的所有攻击均视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd0zz10" version="3">赌徒：失败！</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f8900zzj" version="3">受影响生物陷入麻痹，无法行动。对其发动的所有攻击均自动视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00011" version="3">温柔巨人</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000k" version="3">你永久处于&lt;LSTag Type="Status" Tooltip="ENLARGE_BARBARIAN"&gt;巨大化&lt;/LSTag&gt;状态。但你的伤害非但不会增加[1]，反而会减少2。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00012" version="3">镀金窃取</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000l" version="3">造成伤害时，每10枚目标物品栏中的金币可额外造成1点伤害，并消耗相应金币。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00013" version="3">玻璃大炮</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000m" version="3">你可在获得额外一个&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;或&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;间切换。但你的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;承受-10减值，最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;减半，且在战斗中无法使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00014" version="3">灾厄之手</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000n" version="3">以近战&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;击杀敌人时，其周围[1]范围内所有目标将受到[2]。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00015" version="3">迅捷反射</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000o" version="3">获得额外一个&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;。但使用反应动作进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，需承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00016" version="3">重拳出击</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000p" version="3">所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得+10加值。但你无法触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00017" version="3">健康寒颤</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000q" version="3">被治疗时，你总是恢复最大可能的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。但每次被治疗后，你也会进入持续三回合的&lt;LSTag Type="Status" Tooltip="CHILL_TOUCH"&gt;冻寒之触&lt;/LSTag&gt;状态。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00018" version="3">重手重脚</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000r" version="3">近战&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;造成的伤害永远不会低于8点。但所有近战攻击检定均承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00019" version="3">过度专注</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000s" version="3">所有基于&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。但若你在回合开始时未处于专注状态，则有25%几率陷入&lt;LSTag Type="Status" Tooltip="STUNNED"&gt;震慑&lt;/LSTag&gt;并失去本回合行动机会。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00020" version="3">钢铁之躯</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000t" version="3">你被视为构装体，因此对多种状态效果免疫。但在战斗中，你无法被治疗。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00021" version="3">不动如山</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000u" version="3">你无法被强制移动，也不会陷入&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;状态。但你的先攻检定承受-4减值。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00022" version="3">左利手</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000v" version="3">获得以&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;进行副手武器攻击的能力，且所有副手&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。但主手攻击检定均承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00023" version="3">我来单挑</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000w" version="3">触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的骰值减少4，且你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;翻倍。但你无法使用&lt;LSTag Type="ActionResource" Tooltip="Attunement"&gt;同调&lt;/LSTag&gt;。&lt;Br&gt;&lt;Br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;警告：若你在拥有同调的状态下开始回合或进入战斗，将立即死亡。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00z11" version="3">猝死！</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000zk" version="3">受影响生物已死亡！</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00024" version="3">独狼</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000x" version="3">当仅与一名同伴同行时，你获得一个额外的&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;，且最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;翻倍。&lt;Br&gt;&lt;Br&gt;若完全独自旅行，则获得两个额外动作，且最大生命值变为三倍。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00025" version="3">嗜睡症</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000y" version="3">每当你回合开始时，有25%几率陷入&lt;LSTag Type="Status" Tooltip="SLEEP"&gt;睡眠&lt;/LSTag&gt;状态。不过，从基于睡眠的状态中苏醒后，你的下一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;必定&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00026" version="3">通灵体质</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f890000z" version="3">永久获得&lt;LSTag Type="Spell" Tooltip="Shout_DetectThoughts"&gt;侦测思想&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Shout_SpeakWithAnimals"&gt;动物交谈&lt;/LSTag&gt;和&lt;LSTag Type="Spell" Tooltip="Target_SpeakWithDead"&gt;死者交谈&lt;/LSTag&gt;的效果。但所有基于魅力的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;均承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00027" version="3">过载</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000aa" version="3">使用法术造成伤害时，额外造成等同于你&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的伤害。但所有基于体质的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;均承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00028" version="3">过度复杂</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000ab" version="3">你施放的法术其&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;增加2点。但所有&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;均承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00029" version="3">负重能手</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000ac" version="3">你的&lt;LSTag Tooltip="CarryWeight"&gt;负重上限&lt;/LSTag&gt;翻倍。但每回合有5%几率陷入&lt;LSTag Type="Status" Tooltip="OFF_BALANCED"&gt;失衡&lt;/LSTag&gt;状态。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00030" version="3">位面跃迁</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000ad" version="3">每回合可作为自由动作传送至多[1]距离。但每次传送时有33%几率被突然&lt;LSTag Type="Status" Tooltip="BANISHED_SPELL"&gt;放逐&lt;/LSTag&gt;，且你的&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;减少[2]。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00z30" version="3">位面跃迁</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f8900zad" version="3">作为自由动作传送至多[1]距离。但有33%几率被突然&lt;LSTag Type="Status" Tooltip="BANISHED_SPELL"&gt;放逐&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00031" version="3">反应迟钝</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000ae" version="3">你不再会引发&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;。但在战斗中无法使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00032" version="3">鲁莽</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000af" version="3">所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害掷骰均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。但同时对物理伤害变得&lt;LSTag Tooltip="Vulnerable"&gt;易伤&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00033" version="3">慢速滚压</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000ag" version="3">你的&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;减半。但以近战&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;命中敌人时，也会使其移动速度减半。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00z33" version="3">慢速滚压</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f8900zag" version="3">受影响生物的&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;减半。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00034" version="3">臭气熏天</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000ah" version="3">你对&lt;LSTag Type="Status" Tooltip="BIBBERBANG_FUMES"&gt;毒雾&lt;/LSTag&gt;状态效果免疫。但移动时会生成一片[1]范围的毒气云，且所有基于魅力的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;均承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00035" version="3">分心二用</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000ai" version="3">战斗中，获得使标准武器&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;同时瞄准三名不同生物的能力。但你的武器伤害减半。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00036" version="3">畏光</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000aj" version="3">处于隐蔽区域时，所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。但在非隐蔽区域时，攻击检定则承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00z36" version="3">畏光：隐蔽</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f8900zaj" version="3">受影响生物的所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00y36" version="3">畏光：非隐蔽</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f8900yaj" version="3">受影响生物的所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00037" version="3">精神失控</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000ak" version="3">战斗中击杀另一生物会立即恢复[1]。但若连续三回合未能击杀任何生物，你将陷入&lt;LSTag Type="Status" Tooltip="MADNESS"&gt;疯狂&lt;/LSTag&gt;状态，直至成功击杀或再过三回合为止。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00z37" version="3">精神失控</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f8900zak" version="3">受影响生物正逐渐陷入&lt;LSTag Type="Status" Tooltip="MADNESS"&gt;疯狂&lt;/LSTag&gt;。若在此状态结束前未能造成击杀，他们将陷入疯狂状态，直至成功击杀或再过三回合为止。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00038" version="3">不稳定源</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000al" version="3">战斗中每回合有10%几率触发正面的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;涌动。但每次从&lt;LSTag Type="Status" Tooltip="DOWNED"&gt;倒地&lt;/LSTag&gt;状态恢复时，必定触发负面的狂野魔法涌动。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00039" version="3">渐衰不朽</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000am" version="3">每提升一级，你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;上限增加4点。然而，每次你&lt;LSTag Type="Status" Tooltip="DOWNED"&gt;倒地&lt;/LSTag&gt;时，你的最大生命值将永久减少8点。此生命值削减无法被逆转。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00x39" version="3">渐衰不朽</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f8900xam" version="3">你的最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;因该状态层数每层减少8点。此生命值减少不可逆转。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00040" version="3">可怜虫</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000an" version="3">所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;均承受&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。&lt;Br&gt;&lt;Br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;警告：选择此特质将严重影响预期的游戏平衡性。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">CLASS ARCHETYPE</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchetype" version="3">职业典范</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchetype" version="3">选择一个职业典范。职业典范是强大的效果，能立即开启多种玩法风格，让你以独特而多样的方式构筑角色。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety00" version="3">无</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety00" version="3">你没有选择职业典范。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety01" version="3">奥术精准</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0a" version="3">进行基于法术的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的骰值减少2。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety02" version="3">战斗专精</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0b" version="3">你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得+4加值。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety03" version="3">坚定意志</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0c" version="3">你的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;获得等同于你&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的加值。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety04" version="3">威压意志</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0d" version="3">你施法或者施加状态的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;+2。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety05" version="3">破甲者</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0e" version="3">对敌人或物体造成伤害时，无视所有物理&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety06" version="3">武艺精准</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0f" version="3">进行基于武器的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的骰值减少2。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety07" version="3">疗愈之触</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0g" version="3">治疗另一生物时，额外恢复2×&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety08" version="3">强韧体魄</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0h" version="3">获得对所有物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety09" version="3">坚定心智</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0i" version="3">获得对所有元素伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety10" version="3">魔网破坏</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0j" version="3">对物体或敌人造成伤害时，无视所有元素&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">熟练项加值</content>
+<content contentuid="ha90cb8b6g3aa7g4b94ga7e3gfa0823672af1" version="1">保持强健体魄，完成各种高难度动作。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可使你的&lt;LSTag Tooltip="CarryWeight"&gt;负重能力&lt;/LSTag&gt;翻倍。</content>
+<content contentuid="h241bfb0fgffa2g4ccega96fgb26da384ecf8" version="1">维持身体平衡，落地稳如磐石。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可使你从高处坠落所受伤害减少50%。</content>
+<content contentuid="ha18e79b2g111ag441egb532g3ff79d4ba842" version="1">手指灵巧敏捷，擅长顺手牵羊。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可使你受到陷阱伤害时减少50%。</content>
+<content contentuid="hb2487d1bga7a8g4a2dgb6a8g447842179f6d" version="1">隐匿身形，融入阴影之中。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可使你获得对其他生物而言没有体积碰撞的能力。</content>
+<content contentuid="hda75bbd8g5613g4f40g8b8dgb8d3f4f6855d" version="1">辨识魔法，与附魔物品互动。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可使你拥有&lt;LSTag Type="Spell" Tooltip="Shout_DetectThoughts"&gt;侦测其他生物的思想的被动&lt;/LSTag&gt;。</content>
+<content contentuid="ha31089eegb95fg44d8gb191g302341c0b57a" version="1">铭记历史——世界的过往与众生的传说。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可使你在所有&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;中获得+1加值。</content>
+<content contentuid="h2a7019efgfaf7g455fg8fd9g4b7c275fbbfa" version="1">分析线索，破解谜团。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可使你免疫&lt;LSTag Type="Status" Tooltip="SURPRISED"&gt;受惊&lt;/LSTag&gt;状态。</content>
+<content contentuid="h94f2954eg8a71g49c9ga9bdg66b65a04a23c" version="1">辨识植物。拥抱自然。&lt;Br&gt;&lt;Br&gt;拥有&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可在抵抗中毒类状态效果时获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h3adc18e5gc8c3g459dgbe82gb27aca09da54" version="1">认知诸神，理解神圣仪式。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可使你施展&lt;LSTag Type="Spell" Tooltip="Target_SpeakWithDead"&gt;死者交谈&lt;/LSTag&gt;。</content>
+<content contentuid="hfa186a8cg869cg4ecdgadf3gb7326ab444c4" version="1">影响动物，抚摸所有狗狗。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可使你施展&lt;LSTag Type="Spell" Tooltip="Shout_SpeakWithAnimals"&gt;动物交谈&lt;/LSTag&gt;。</content>
+<content contentuid="h2eb576b5gc088g40e6gad9ag52751e1f9be7" version="1">洞察人心与局势，识破谎言。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可使敌人对你发动&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;时处于&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="h0eb7380bg4477g4d04ga797ge577e24aa856" version="1">识别症状。诊断疾病。&lt;Br&gt;&lt;Br&gt;拥有&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可在混合提取物时有几率一次酿造出两份炼金溶液，而非一份。</content>
+<content contentuid="h7896bd12g83b9g4058gbc2cg477ba13c728a" version="1">观察周遭环境，发现隐藏细节。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可在湿滑地面上行走时，对陷入&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;状态拥有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="had65a34cg53b1g4d6ag86d2g04258e4ed338" version="1">在荒野中求生，追踪猎物踪迹。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可在&lt;LSTag Tooltip="Downed"&gt;倒地&lt;/LSTag&gt;状态下自动成功&lt;LSTag Tooltip="SavingThrow"&gt;死亡豁免检定&lt;/LSTag&gt;。</content>
+<content contentuid="h5febcaf6g13f4g4662g9c68ge24ec3c2d80a" version="1">撒谎行骗，扭曲真相。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可在战斗中途加入时不会失去首个回合的行动权。</content>
+<content contentuid="h5e849499g23bfg4e5dga9f3gb6ce36f9abc2" version="1">恃强凌弱，威吓恐吓他人。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可在抵抗恐慌类状态效果时拥有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="ha6c0ffb0g73ccg4435g9d7ag8a24ee90a849" version="1">取悦观众，掌控舞台。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可使你能够演奏乐器，并免疫因坠入深渊而死亡的效果。</content>
+<content contentuid="h3d5ecb16g20f8g4febgba03g41ae11b9ddf2" version="1">魅力四射，巧言劝诱。&lt;Br&gt;&lt;Br&gt;拥有该&lt;LSTag Tooltip="Proficiency"&gt;熟练项&lt;/LSTag&gt;可在抵抗魅惑类状态效果时拥有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h7b5cbdbfg05acg4158ga1eeg382c44ff18b0" version="1">召唤物</content>
+<content contentuid="hefa4f2d8g4c9cg4d67gbb72g918e773ed491" version="1">受影响生物为召唤实体。所有召唤物使用你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;作为自身加值，并将其添加至&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;、&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;、伤害、&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;、&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;、先攻以及&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">AI控制</content>
+<content contentuid="115fb28f01e84e44b3536we568f4s684e8500" version="3">放弃控制</content>
+<content contentuid="115fb28f01e84e44b3536we568f4s684e85aa" version="3">放弃对一名或多名队伍成员或召唤物的控制，使其能够自主行动。</content>
+<content contentuid="115fb28f01e84e44b3536we568f01target01" version="3">放弃控制：近战</content>
+<content contentuid="115fb28f01e84e44b3536we568f01target0a" version="3">放弃对一名或多名队伍成员的控制，使其在战斗中自主行动。他们会尝试近距离攻击敌人。</content>
+<content contentuid="115fb28f01e84e44b3536we568f01targetz1" version="3">已放弃控制：近战</content>
+<content contentuid="115fb28f01e84e44b3536we568f01targetza" version="3">受影响生物的控制权已被放弃。他们在战斗中会尝试近距离攻击敌人。</content>
+<content contentuid="115fb28f01e84e44b3536we568f02target01" version="3">放弃控制：近战辅助</content>
+<content contentuid="115fb28f01e84e44b3536we568f02target0a" version="3">放弃对一名或多名队伍成员的控制，使其在战斗中自主行动。他们会尝试近距离攻击敌人，但主要专注于辅助。</content>
+<content contentuid="115fb28f01e84e44b3536we568f02targetz1" version="3">已放弃控制：近战辅助</content>
+<content contentuid="115fb28f01e84e44b3536we568f02targetza" version="3">受影响生物的控制权已被放弃。他们在战斗中会尝试近距离攻击敌人，但主要专注于辅助。</content>
+<content contentuid="115fb28f01e84e44b3536we568f03target02" version="3">放弃控制：远程</content>
+<content contentuid="115fb28f01e84e44b3536we568f03target0b" version="3">放弃对一名或多名队伍成员的控制，使其在战斗中自主行动。他们会尝试从远处攻击敌人。</content>
+<content contentuid="115fb28f01e84e44b3536we568f03targetz2" version="3">已放弃控制：远程</content>
+<content contentuid="115fb28f01e84e44b3536we568f03targetzb" version="3">受影响生物的控制权已被放弃。他们在战斗中会尝试从远处攻击敌人。</content>
+<content contentuid="115fb28f01e84e44b3536we568f04target02" version="3">放弃控制：远程辅助</content>
+<content contentuid="115fb28f01e84e44b3536we568f04target0b" version="3">放弃对一名或多名队伍成员的控制，使其在战斗中自主行动。他们会尝试从远处攻击敌人，同时主要专注于辅助。</content>
+<content contentuid="115fb28f01e84e44b3536we568f04targetz2" version="3">已放弃控制：远程辅助</content>
+<content contentuid="115fb28f01e84e44b3536we568f04targetzb" version="3">受影响生物的控制权已被放弃。他们在战斗中会尝试从远处攻击敌人，但主要专注于辅助。</content>
+<content contentuid="115fb28f01e84e44b3536we568f4s01aura01" version="3">放弃控制：召唤物</content>
+<content contentuid="115fb28f01e84e44b3536we568f4s01aura0a" version="3">被动放弃对召唤生物的控制，使其在战斗中根据自身装备与能力自主行动。&lt;Br&gt;&lt;Br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;再次施放此能力将切换该效果。</content>
+<content contentuid="115fb28f01e84e44b3536we568f4s01auraz1" version="3">已放弃控制：召唤师</content>
+<content contentuid="115fb28f01e84e44b3536we568f4s01auraza" version="3">受影响生物的召唤物将在战斗中根据其装备与能力自主行动。</content>
+<content contentuid="115fb28f01e84e44b3536we568f4s01auray1" version="3">已放弃控制：召唤物</content>
+<content contentuid="115fb28f01e84e44b3536we568f4s01auraya" version="3">受影响生物的控制权已被放弃。他们在战斗中会根据自身装备与能力尝试攻击敌人。</content>
+<content contentuid="115fb28f01e84e44b3536we568f4recover00" version="3">放弃控制：资源恢复</content>
+<content contentuid="115fb28f01e84e44b3536we568f4recoveraa" version="3">使你已放弃控制的生物在每次战斗结束后恢复其资源。&lt;Br&gt;&lt;Br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;再次施放此能力将切换该效果。</content>
+<content contentuid="115fb28f01e84e44b3536we568f4recoverzz" version="3">放弃控制：资源恢复</content>
+<content contentuid="115fb28f01e84e44b3536we568f4recoveryy" version="3">受影响生物将在每次战斗结束后恢复其资源。</content>
+<content contentuid="115fb28f01e84e44b3536we568f4sregain00" version="3">重新控制</content>
+<content contentuid="115fb28f01e84e44b3536we568f4sregainaa" version="3">重新获得对一名或多名队伍成员的控制权。</content>
+<content contentuid="hba0d4fd0ga762g43bfgb86fg1c9c8982c6b2" version="3">动作</content>
+<content contentuid="hfcd95fc3g4707g4262g80f7gacb371aa8e92" version="3">动作是你在战斗中的主要资源。你最多可同时拥有四个动作。</content>
+<content contentuid="h7a2b85d6g3761g4f1fgb6b2g53cf10b449ea" version="2">附赠动作</content>
+<content contentuid="he0e99cd2g0e0dg4e68ga411g1ddbb114a19b" version="3">附赠动作是你在战斗中的次要资源。你最多可同时拥有四个附赠动作。</content>
+<content contentuid="h43f4dbfeg0d62g49eegbecagad62630e032d" version="2">反应</content>
+<content contentuid="hb8abe274g41c8g481dgbd39g8a1c1c692457" version="3">反应是你对某些事件做出的回应，可在你自己的回合内外触发。你最多可同时拥有四个反应。</content>
+<content contentuid="h0089509agc899g43d0g991bg6974279ceb44" version="4">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h09b31492g952bg4e5fg8f84ged1ace0ccf5e" version="1">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h09f5efb9g4e3bg412ag8b33gde60127b046c" version="4">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h120fab4fg0eafg4254ga19eg0e7087563daa" version="1">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h1d2e5159g39d4g42bagb90egb48a837fdfc2" version="4">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h264cd9e9gbe19g4e44g9c76g564d77bd3592" version="3">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h28ad4b09g0c12g4c47g86cagcfb4b59e2913" version="1">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h4bc9842bg62deg4d7ag88a7g87fb02312dcf" version="1">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h4c79a339g5d45g479dgbbabg7eb0579ce7fe" version="5">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h4cfc6c2bgec3eg4703g93fbgff6640b77db7" version="1">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h53a47f89ga288g497fga3a3g3e4d5a77c55f" version="1">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h8696ab6bg57f1g48ecga1adg9df8c61cea66" version="3">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h91b31197g455eg4e3cg8172g32b65e1951f5" version="1">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h9fc1d1a2ga5c9g4bf0g9815gb0e0a4851bf3" version="4">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="ha21caf1cg7705g4a37g952ag8154a7d3920d" version="2">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="ha8040c09g97e4g46ffgb9acg90364529c667" version="3">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="hb71f491cg1c66g4c77g9c2egf0dc5075e657" version="3">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="hbb5c16e0g3f77g448fg9062ga41287a65c6a" version="1">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="hf18b81d6gc28ag4367g9062ge7b3cd4a435d" version="6">你获得[3]个[4]环法术位，这些法术位在&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;后恢复。</content>
+<content contentuid="h9426bff1g05d0gd470g372dgbbf7cfcd0fb6" version="1">以太悬置</content>
+<content contentuid="h4e31b13dgba1dg3215g0412g31583b8245c2" version="1">启用后，该角色将不参与战斗遭遇。所有非参与者会在战斗开始时消失，并在战斗结束后重新出现。&lt;br&gt;&lt;br&gt;若队伍中其他所有成员逃离战斗，该角色将有三回合时间离开战斗。若三回合后仍处于战斗中，该角色将立即死亡。&lt;br&gt;&lt;br&gt;若队伍所有成员均已被击败或处于非参与状态，游戏将立即结束。</content>
+<content contentuid="h9426bff1g05d0gd470g372dgbbf7cfc88998" version="1">以太悬置：背水一战</content>
+<content contentuid="h4e31b13dgba1dg3215g0412g31583b8ff5d8" version="1">启用后，该角色初始时不参与战斗遭遇。所有非参与者会在战斗开始时消失，并在战斗结束后重新出现。&lt;br&gt;&lt;br&gt;一旦所有友方活跃战斗成员被击杀、&lt;LSTag Type="Status" Tooltip="DOWNED"&gt;倒地&lt;/LSTag&gt;、逃离战斗，或处于&lt;LSTag Type="Status" Tooltip="BANISHED"&gt;以太悬置&lt;/LSTag&gt;效果下，该角色将重新加入战斗。</content>
+<content contentuid="h356abfd1g783eg3926g8f93g93731f596a27" version="1">以太悬置</content>
+<content contentuid="hc809783ag7ad4gd6e1ge509g97c25f69ecbe" version="1">受影响的生物将不参与本次战斗遭遇。</content>
+<content contentuid="h356abfd1g783eg3926g8f93g93731f532352" version="1">以太悬置：背水一战</content>
+<content contentuid="hc809783ag7ad4gd6e1ge509g97c25f666687" version="1">受影响的生物将不参与本次战斗遭遇，直至所有友方活跃战斗成员被击杀、&lt;LSTag Type="Status" Tooltip="DOWNED"&gt;倒地&lt;/LSTag&gt;、逃离战斗，或处于&lt;LSTag Type="Status" Tooltip="BANISHED"&gt;以太悬置&lt;/LSTag&gt;效果下为止。</content>
+<content contentuid="h9426bff1g05d0gd470g372dgbbf7cfc35654" version="1">背水一战</content>
+<content contentuid="h4e31b13dgba1dg3215g0412g31583b897855" version="1">受影响的生物是最后的防线！成败在此一举！</content>
+<content contentuid="h356abfd1g783eg3926g8f93g93731f6sd852" version="1">失能</content>
+<content contentuid="hc809783ag7ad4gd6e1ge509g97c25f6s9d58" version="1">受影响的生物无法行动，并将在当前战斗遭遇结束前保持&lt;LSTag Type="Status" Tooltip="DOWNED"&gt;倒地&lt;/LSTag&gt;状态。</content>
+<content contentuid="h356abfd1g783eg3926g8f93g93731f566968" version="1">抛下等死</content>
+<content contentuid="hc809783ag7ad4gd6e1ge509g97c25f65d6f8" version="1">若该状态结束时战斗仍未结束，受影响的生物将死亡。</content>
+<content contentuid="hb6964c304cb94ecfbf9e855a44188a1ede99" version="1">子职业随机生成器</content>
+<content contentuid="hb30ed2d16f384cfeab24d003aceee0c00001" version="1">奇械师: 奥术师</content>
+<content contentuid="h72cddc14e86d4ba589829b2d8c927f300002" version="1">奇械师: 魔炮师</content>
+<content contentuid="h72cddc14e86d4ba589829b2d8c95sdf00003" version="1">奇械师: 战地匠师</content>
+<content contentuid="5c47cf647c2047debf86a2bf2a73b57d00001" version="1">奇械师：掷弹兵</content>
+<content contentuid="hda932ea0461d44f892254ee645d855000004" version="1">奇械师: 附魔术匠</content>
+<content contentuid="hda932ea0461d44f892254ee645d855000005" version="1">奇械师：突击手</content>
+<content contentuid="hb30ed2d16f384cfeab24d003aceee0ce0744" version="1">野蛮人: 狂野之心</content>
+<content contentuid="h72cddc14e86d4ba589829b2d8c927f3d9304" version="1">野蛮人: 狂战士</content>
+<content contentuid="h72cddc14e86d4ba589829b2d8c95sdf8f454" version="1">狂战士：霜击者</content>
+<content contentuid="hda932ea0461d44f892254ee645d8550d7f6f" version="1">野蛮人: 巨人血脉</content>
+<content contentuid="h7ee37cc71e0c41a48da2d6df19815c6529e6" version="1">野蛮人: 狂野之魂</content>
+<content contentuid="hda932ea0461d44f892254ee645d855000006" version="1">野蛮人：玫棘哀魂</content>
+<content contentuid="h64b0fa64a67f4e20bb166b95c40999270d36" version="1">吟游诗人: 迷惑学院</content>
+<content contentuid="h55dffb99b6624d6dadaadbc793e2923400cd" version="1">吟游诗人: 逸闻学院</content>
+<content contentuid="ee555ab1ab2342fcba14e5536443952900001" version="1">吟游诗人：终亡学院</content>
+<content contentuid="h084ed28ed7454e629237c972eff098409040" version="1">吟游诗人: 剑刃学院</content>
+<content contentuid="04384b7fb68c4ff3a97d71e881e058740000a" version="1">吟游诗人：怀旧学院</content>
+<content contentuid="h9250ba68eb664a1cb210c08a3c89e7eeg248" version="1">吟游诗人: 勇气学院</content>
+<content contentuid="had7693e9874e466b8b9501021d0feb43d844" version="1">牧师: 死亡领域</content>
+<content contentuid="had7693e9874e466b8b9501021aslduif9pwe" version="1">牧师: 锻造领域</content>
+<content contentuid="h670f385de99a4f6d8641062d09cb412c8114" version="1">牧师: 生命领域</content>
+<content contentuid="8c7b7791d5dd48b6a749729b327e07470f6d5" version="1">牧师：幻象领域</content>
+<content contentuid="h988e7e8d83e64ee69e0cdced053127c8e7f2" version="1">牧师: 风暴领域</content>
+<content contentuid="ha4f7ddc08e144bbd89108ce54da37ab1e8ee" version="1">牧师: 战争领域</content>
+<content contentuid="hce77bbc6faab4af68df9778e8922d5f45d66" version="1">德鲁伊: 元素结社</content>
+<content contentuid="hce77bbc6faab4af68df9778e89b4b1c91e59" version="1">德鲁伊: 大地结社</content>
+<content contentuid="h937c303643d243128ee28e429ffc02fbdc89" version="1">德鲁伊: 月亮结社</content>
+<content contentuid="h4d4b577779a048fbb78cd244e0b84b17b85b" version="1">德鲁伊: 孢子结社</content>
+<content contentuid="ha82b54fa9f7949ce9a572079139362c3046d" version="1">德鲁伊: 星辰结社</content>
+<content contentuid="h9766190f1fd349f88a57bf00f99c3419fbf1" version="1">战士: 魔射手</content>
+<content contentuid="h8e07c781f6be48bb8d11f539e1c8b49bg65b" version="1">战士: 冠军勇士</content>
+<content contentuid="h8e07c781f6be48bb8d11f539e12d5f3d5f65" version="1">战士: 龙裔守卫</content>
+<content contentuid="hc956224f7f584e9096e7a3c79458d1cc9bg3" version="1">战士: 奥法骑士</content>
+<content contentuid="hb2ff7aec766b4e64b8113c7656e78468c3a3" version="1">战士: 边境骑士</content>
+<content contentuid="he4b572ffeab94f5abe81a1a1cf592b3f16f8" version="1">武僧: 四象宗</content>
+<content contentuid="hd8792c892dc84db3af6522385b14d22579f5" version="1">武僧: 醉拳宗</content>
+<content contentuid="h5a5318c3f19b4e7cb289bd094bfee3f80aa4" version="1">武僧: 散打宗</content>
+<content contentuid="h3358a14e04844f9598c3eb0f6098f96f160d" version="1">武僧: 暗影宗</content>
+<content contentuid="h5689281b356a4051921b16eb13a486a4bea7" version="1">圣武士: 古贤守卫</content>
+<content contentuid="h72389daf54ac4fad93c7dcc2f902c9e0f209" version="1">圣武士: 加冕凤凰</content>
+<content contentuid="h33046c15ea574ec5a91bd4c8709dead4a46g" version="1">圣武士: 虔诚奉献</content>
+<content contentuid="h20453170b9ff4b9c8c32d33a020357b50ac9" version="1">圣武士: 弃誓者</content>
+<content contentuid="hf4ed1f7d36d94c2abcda899d07b9e943ab47" version="1">圣武士: 破誓者</content>
+<content contentuid="he2f1a1df896949edb5d6b3530f25289178g6" version="1">游侠: 驯兽师</content>
+<content contentuid="hd6c7fa424e574445908ea18fb4f6d8de3b9c" version="1">游侠: 阴影追猎者</content>
+<content contentuid="h621dfdee398b463792b18ff7d88eb5d75127" version="1">游侠: 猎人</content>
+<content contentuid="h437731e40ccf4eed92b833bf3e3a7c8e2e55" version="1">游侠: 集群牧者</content>
+<content contentuid="h437731e40ccf4eed92b833bf3e3a7c8etwin" version="1">游侠: 獠牙双子</content>
+<content contentuid="h887976b614304ec78b4449ad1d3e45012f6e" version="1">游荡者: 诡术师</content>
+<content contentuid="h5ac4211b67404f48a9e8976bf17a7b077674" version="1">游荡者: 刺客</content>
+<content contentuid="h5ac4211b67404f48a9e8976bf2se5f6s54ef" version="1">游荡者: 隐秘毒师</content>
+<content contentuid="h1a147cb174bc46c59e2a8a8997501d256223" version="1">游荡者: 风流剑客</content>
+<content contentuid="hf3a37e1adfa04e18a9f37b5103b8aead7e76" version="1">游荡者: 盗贼</content>
+<content contentuid="h74cb6d76f7084d1d9ccca5ba1622140f3c7d" version="1">术士: 龙族血脉</content>
+<content contentuid="h73a8aafef8874258bc6950b4c4d569b0842e" version="1">术士: 幽影魔法</content>
+<content contentuid="h304a5e34541a42f098df489329c48ee49a00" version="1">术士: 风暴术士</content>
+<content contentuid="h0c1d71fc32044f7480d64ef77b978f2d1eea" version="1">术士: 狂野魔法</content>
+<content contentuid="hc3c6d414533e4e019f42a85c9ef4acc7020g" version="1">邪术师: 刃之魔契</content>
+<content contentuid="hb462d35d35dd41e5ad91cfea37e0429dbc0b" version="1">邪术师: 链之魔契</content>
+<content contentuid="hfaac57ba1de244f3abc2cb0eeedea64c5931" version="1">邪术师: 半影魔契</content>
+<content contentuid="hfaac57ba1de244f3abc2c2s5ef56f5e8f454" version="1">邪术师：原初魔契</content>
+<content contentuid="h4eda45b1312b481bbdb967db21001156768a" version="1">邪术师: 书之魔契</content>
+<content contentuid="h7a8fbc177eec490588472d84bb58ffdd6266" version="1">法师: 奥术之刃</content>
+<content contentuid="h4eb2a8ec440643a49fcb8159c8ba72df4689" version="1">法师: 防护学派</content>
+<content contentuid="he3784714c0d84b9e9326b760ead1364c71g7" version="1">法师: 塑能学派</content>
+<content contentuid="h297875b8c2474e7ca666ffeba2832cd21893" version="1">法师: 死灵学派</content>
+<content contentuid="he3784714c0d84b9e6689b760ea3s5d2e5888" version="1">法师：辉光汇流</content>
+<content contentuid="h4d0c77c3g56aag4077g80c4g3bk231251215" version="1">寂静之声</content>
+<content contentuid="h078069acgf62bg4c64g9322938r645686545" version="1">通过魔法，你无需发出声音即可传达你的&lt;LSTag Type="Spell" Tooltip="Shout_Bard_Perform_Whistle"&gt;表演&lt;/LSTag&gt;，使其作用范围减半，但能让你自由行动。表演期间，你也可随时启用此效果以立即结束表演。</content>
+<content contentuid="h6836c376g7c23g42fbgb5ceg5b1cbf054975" version="1">施法能力</content>
+<content contentuid="h06a71ef5g7c5eg4b21g95dfg0cb4c47431b8" version="1">所有利用&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;的状态和减益效果，都被视为物理或精神类型。施加物理状态时，计算&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;总是使用你力量或敏捷属性中的较高者。施加精神状态时，此职业使用该能力来计算你的难度等级。</content>
+<content contentuid="haa5dbcd2gaf52g4258g90d8g517922ac8294" version="3">非致命攻击</content>
+<content contentuid="hf1d4af21g03b3g406eg8b43g4b1bbbb3f0e5" version="5">将目标击至&lt;LSTag Type="Status" Tooltip="UNCONSCIOUS"&gt;昏迷&lt;/LSTag&gt;而非杀死。对不死生物和构装体无效。此选项可随时切换。</content>
+<content contentuid="hc9172302ge2acg4594g8bbcga4c5ae49ca22" version="1">借机攻击</content>
+<content contentuid="h91cb0e9fg1751g4157g8754g4e53aa094c79" version="3">攻击一个正离开你触及范围的敌人。</content>
+<content contentuid="hc9172302ge2acg4594g8bbcga4c5ae49crit" version="1">关键借机</content>
+<content contentuid="h91cb0e9fg1751g4157g8754g4e53aa09crit" version="3">攻击一名对你或你的盟友投出大失败的敌人。</content>
+<content contentuid="efd780185cfe4411af813ecef0047f6200001" version="1">戏法</content>
+<content contentuid="efd780185cfe4411af813ecef0047f620000a" version="3">戏法比法术弱，但施放时不会消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="efd780185cfe4411af813ecef0047f62zzzz1" version="1">反击动作</content>
+<content contentuid="efd780185cfe4411af813ecef0047f62zzzza" version="3">作为进攻性反击动作的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;需要消耗此资源才能正常运作。</content>
+<content contentuid="383a69a977ec41f5982506e9d512790100001" version="1">法术</content>
+<content contentuid="383a69a977ec41f5982506e9d51279010000a" version="3">法术比戏法强大，但施放需要消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。&lt;Br&gt;&lt;br&gt;你可以在3、7和11级时选择任意法术。</content>
+<content contentuid="2308f2d16d384c75b3281d5bb3ce365d00001" version="1">戏法</content>
+<content contentuid="2308f2d16d384c75b3281d5bb3ce365d0000a" version="3">戏法比法术弱，但施放时不会消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="115fb28f01e84e44b3536f4741b47c3500001" version="1">法术</content>
+<content contentuid="115fb28f01e84e44b3536f4741b47c350000a" version="3">法术比戏法强大，但施放需要消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。&lt;Br&gt;&lt;br&gt;作为吟游诗人，你可以选择任意法术。</content>
+<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f001" version="1">法术</content>
+<content contentuid="115fb28f01e84e44b3536f4741b47sdfe5d0a" version="3">法术比戏法更强大，但施放时需要消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。&lt;Br&gt;&lt;br&gt;作为奇械师，你可以选择任意法术。</content>
+<content contentuid="2308f2d16d384c75b3281d5bb3ce365d000a1" version="1">戏法</content>
+<content contentuid="2308f2d16d384c75b3281d5bb3ce365d000aa" version="3">戏法比法术弱，但施放时不会消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="115fb28f01e84e44b3536f4741b47c35000a1" version="1">法术</content>
+<content contentuid="115fb28f01e84e44b3536f4741b47c35000aa" version="3">法术比戏法强大，但施放需要消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。&lt;Br&gt;&lt;br&gt;在奥术之道下，你可以选择任意法术。</content>
+<content contentuid="h549cca93gf9e4g4525s98dfsudu8f88ufffd" version="1">武艺精通</content>
+<content contentuid="hfe30431cgc831g46a239489w8ef79d8ffdee" version="3">你将&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;加到所有武器的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;上。</content>
+<content contentuid="hc4558204g2c77g4b58gafb6g0ba6b39af458" version="1">决斗家充能</content>
+<content contentuid="h098941ccgc4ecg49f2gb22agabed0b035677" version="3">用于在&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，或迫使敌人攻击你时处于&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;或击杀敌人可恢复一个决斗家充能。</content>
+<content contentuid="h87dd56ecg2a9ag45b0ga933g10795072c609" version="1">近战攻击</content>
+<content contentuid="h5fafec24g30d5g425cg952cga9c53752059c" version="2">使用你的主手武器进行一次近战攻击。</content>
+<content contentuid="h81ed88e5gbedcg4e19g820ag3c711ffb0fc3" version="1">远程攻击</content>
+<content contentuid="h94959b2fg6b0eg45c1g96d0gea9ccb23cf7a" version="7">使用你的主手武器进行一次远程攻击。</content>
+<content contentuid="h3b04f82ag28deg481agb077gaacc255f4caf" version="1">副手攻击（近战）</content>
+<content contentuid="hb5a39b8cg5f7cg4dafg9256g9d10f6da2c8d" version="2">使用你的副手武器进行一次近战攻击。</content>
+<content contentuid="h68d30360g0be4g4c36ga657geb25bdbb4daa" version="2">副手攻击（远程）</content>
+<content contentuid="h3cef7c68ge983g4735g979eg25c197ee9962" version="5">使用你的副手武器进行一次远程攻击。</content>
+<content contentuid="h87dd56ecg2a9ag45b0ga933g10795076a454" version="1">双持近战攻击</content>
+<content contentuid="h5fafec24g30d5g425cg952cga9c5375dd8f5" version="2">使用你的两把近战武器各进行一次近战攻击。</content>
+<content contentuid="h87dd56ecg2a9ag45b0ga933g1079507ff9s7" version="1">双持远程攻击</content>
+<content contentuid="h5fafec24g30d5g425cg952cga9c5375aa978" version="2">使用你的两把远程武器各进行一次远程攻击。</content>
+<content contentuid="hc7e6e2cbg26fbg465dg8a2ag9402190ff0b1" version="1">魔杖</content>
+<content contentuid="h1c62f7c0g083eg4ad5ga754g12b2a1086245" version="1">魔杖</content>
+<content contentuid="h27008081g482fg49e3ga4f6gbfb9f2d77a05" version="1">魔杖</content>
+<content contentuid="h323a3ea7gd7c5g4219g80b7gba3dff598553" version="1">魔杖</content>
+<content contentuid="h32446704g1833g425bg9fc0g2ca98c1f3182" version="1">魔杖</content>
+<content contentuid="h88b8cd86gdf58g466ag9dbaga8b649339a55" version="1">魔杖</content>
+<content contentuid="he15d0698gdc2fg4918g8dc5g7cf44e8402f6" version="2">+1 魔杖</content>
+<content contentuid="hfb502717g447cg4038g95bbg4ff7a448f733" version="2">+2 魔杖</content>
+<content contentuid="hf8205efdgf1f5g4581g8391g829af9b98138" version="1">魔杖</content>
+<content contentuid="ha4c5f0cfg93ebg47ecg8eecg6524ad70aee0_8" version="1">魔杖</content>
+<content contentuid="had1b08b7g4ed1g44dfgbdc0gc2652ea075cb" version="3">魔杖熟练项</content>
+<content contentuid="c8a7d57e1b594803adef8be646e0b31600001" version="1">魔杖攻击</content>
+<content contentuid="c8a7d57e1b594803adef8be646e0b3160000a" version="2">使用你的魔杖进行一次远程攻击。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf9288diiu8g" version="1">额外法术</content>
+<content contentuid="9b7b811b9c3043e189f945540200798f7dufd" version="11">从下方列表中选择额外法术。此列表中的法术会根据你选择的子职业而变化。施放法术需要消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;，除非有特性另有说明。</content>
+<content contentuid="haaf3959ag320eg4f68ga9c9gc143d7f64a8c" version="1">肌肉与物理力量。提升你使用&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战&lt;/LSTag&gt;武器时的命中率和伤害。&lt;Br&gt;&lt;Br&gt;此外，当你副手未持握武器时，还会为所有物理近战伤害提供额外的全局加成，并提升你的&lt;LSTag Type="Spell" Tooltip="Projectile_Jump"&gt;跳跃&lt;/LSTag&gt;距离和&lt;LSTag Tooltip="CarryWeight"&gt;负重&lt;/LSTag&gt;能力。</content>
+<content contentuid="hbf128ebdgdfffg4ea9gbf4bg1659ccefd287" version="1">敏捷与平衡。提升你使用&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程&lt;/LSTag&gt;和&lt;LSTag Tooltip="Finesse"&gt;灵巧&lt;/LSTag&gt;武器时的命中率和伤害。&lt;Br&gt;&lt;Br&gt;此外，提升你的先攻值，以及在穿着布甲、轻甲或中甲时的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;。</content>
+<content contentuid="h7a02f64dg4593g408fgbf93gb0dbabc182c9" version="1">耐力与身体韧性。增加你每等级获得的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;数量，并在穿着中甲或重甲时减少受到的物理伤害。</content>
+<content contentuid="h411a732ag4b4cg4094g9a5egd325fecf4645" version="1">机敏与记忆。提升游荡者和法师的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法能力&lt;/LSTag&gt;，以及他们施加状态效果的能力。&lt;Br&gt;&lt;Br&gt;同时为所有法术和&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;造成的伤害提供额外的全局加成。</content>
+<content contentuid="h35233e68gf68ag461cgac5fgc15806be3dc7" version="1">感知与直觉。提升牧师、德鲁伊、武僧和游侠的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法能力&lt;/LSTag&gt;，以及他们施加状态效果的能力。&lt;Br&gt;&lt;Br&gt;同时提升你的先攻。</content>
+<content contentuid="h441085efge3a5g4004gba8dgf2378e8986c8" version="1">坚韧与韧性。提升野蛮人、吟游诗人、战士、圣武士、术士和邪术师的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法能力&lt;/LSTag&gt;，以及他们施加状态效果的能力。&lt;Br&gt;&lt;Br&gt;此外，在穿戴中甲或重甲时，减少所受的元素伤害。</content>
+<content contentuid="hb5a027a4g2934g40bfga5e1g7c00d2f5s698" version="1">全局加成</content>
+<content contentuid="hb5a027a4g2934g40bfga5e1g7c225ds5f648" version="1">全金属</content>
+<content contentuid="hb5a027a4g2934g40bfga5e1g7c225ds22564" version="1">当你穿戴中甲或重甲时，受到攻击时的物理伤害将减少等同于你的&lt;LSTag Tooltip="AbilityModifier"&gt;体质调整值&lt;/LSTag&gt;的数值，元素伤害则减少等同于你的魅力调整值的数值；穿戴中甲时，你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;同样增加2×人物等级。</content>
+<content contentuid="h4333422eg15d9g4c6egbfbeg9f06915940d1" version="1">&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;加值上限为+2。&lt;Br&gt;&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;上限为-2。</content>
+<content contentuid="h24a49208g1912g4270g9d2dgc2986ab10ae0" version="1">&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;不受你的&lt;LSTag Tooltip="Dexterity"&gt;敏捷&lt;/LSTag&gt;影响。&lt;Br&gt;&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;无上限限制。</content>
+<content contentuid="h0bdd92afge500g4484g820dgbb225d655458" version="1">伤害减免</content>
+<content contentuid="h65d96dbcg7697g4779g87c5g3266d9858858" version="1">当你即将因近战或远程&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;命中，或因法术而受到物理伤害时，你会利用盔甲减轻打击，从而减少所受伤害。物理伤害将减少等同于你&lt;LSTag Tooltip="AbilityModifier"&gt;体质调整值&lt;/LSTag&gt;的数值，元素伤害则减少等同于你魅力调整值的数值。</content>
+<content contentuid="hcf90a672g10deg4b3egad4fg9094c6ac6224" version="1">额外攻击</content>
+<content contentuid="he37249cfg5d71g499cg82d9gc369133f2066" version="2">每回合一次，在你进行过一次徒手或武器&lt;LSTag Tooltip="AttackRoll"&gt;攻击&lt;/LSTag&gt;后，你可以免费再进行一次攻击。&lt;Br&gt;&lt;Br&gt;该攻击不能是法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;。</content>
+<content contentuid="h3e6c622egb059g47e7gb925g7e82eae32521" version="2">额外攻击：武艺激涌</content>
+<content contentuid="h36aba2dbg6f37g4343ga32egcab0fd7d5f68" version="1">始终获得一个额外的&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;或&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;，在战斗外可以切换。&lt;br&gt;&lt;br&gt;此被动能力将替代&lt;LSTag Type="Passive" Tooltip="ExtraAttack"&gt;额外攻击&lt;/LSTag&gt;。</content>
+<content contentuid="hb5a027a4g2934g40bfga5e1g7cb821278a54" version="1">额外攻击：钢铸连击</content>
+<content contentuid="h87a4cfdbg2ba1g4a61gbbe7g540a28a9a966" version="2">每回合一次，在你进行过一次徒手或武器&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;，或施放过一个法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;之后，你可以免费再进行一次攻击或施放一个&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此被动能力将替代&lt;LSTag Type="Passive" Tooltip="ExtraAttack"&gt;额外攻击&lt;/LSTag&gt;。</content>
+<content contentuid="h3e6c622egb059g47e7gb925g7e82eae1bfda" version="2">月之本能</content>
+<content contentuid="h36aba2dbg6f37g4343ga32egcab0fd7edcb3" version="1">当你处于&lt;LSTag Type="Spell" Tooltip="Shout_WildShape"&gt;荒野&lt;/LSTag&gt;形态时，获得一个额外的&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;。</content>
+<content contentuid="h3e6c622egb059g47e7gb925g7e82eae12525" version="2">兽性本能</content>
+<content contentuid="h36aba2dbg6f37g4343ga32egcab0fd766684" version="1">获得一个额外的&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;。</content>
+<content contentuid="h631e68c7g95f2g4437ga8cfg13e7449d375f" version="1">结束当天并恢复所有&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;和资源。
+
+要进行长休，请前往营地并使用&lt;LSTag Tooltip="CampSupplies"&gt;营地补给&lt;/LSTag&gt;。如果你没有足够的营地补给，将无法恢复任何资源。</content>
+<content contentuid="hd3e502cfgad92g4e41g9b96gcb5d2f304652" version="1">使用篝火按钮前往营地，恢复&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;和&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。
+
+完全休息需要消耗&lt;LSTag Tooltip="CampSupplies"&gt;营地补给&lt;/LSTag&gt;。如果你没有足够的补给，将无法恢复任何资源。</content>
+<content contentuid="hae826c89g4f7eg4a64g976fgf6cbebab7564" version="1">&lt;LSTag Type="Image" Info="SoftWarning"/&gt;警告：你将无法恢复任何资源。</content>
+<content contentuid="h046bbfd4g708cg42eag87bfg5fe550161183" version="1">&lt;LSTag Type="Image" Info="SoftWarning"/&gt;警告：你将无法恢复任何资源。</content>
+<content contentuid="h446e0ad1gfd15g47a2gb144ge583b8svgale" version="1">盖尔的断手法师之手</content>
+<content contentuid="hd0d5c5b6g213bg4a73g984espicytiefling" version="1">辛辣</content>
+<content contentuid="h0749c679gda4bg4fc7gaf23spicytiefling" version="1">当你被基于近战的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;命中并受到伤害时，攻击者会受到[1]。</content>
+
+<content contentuid="5b9c6b9f8fb541f3839d6c3738507a9c00000" version="1">德鲁伊：暗影结社</content>
+<content contentuid="5b9c6b9f8fb541f3839d6c3738507a9c00001" version="1">战士：盾垒</content>
+<content contentuid="5b9c6b9f8fb541f3839d6c3738507a9c00002" version="1">武僧：柔拳宗</content>
+<content contentuid="5b9c6b9f8fb541f3839d6c3738507a9c00003" version="1">武僧：淬钢宗</content>
+<content contentuid="5b9c6b9f8fb541f3839d6c3738507a9c00004" version="1">圣武士：暴君</content>
+<content contentuid="5b9c6b9f8fb541f3839d6c3738507a9c00005" version="1">游侠：泥沼迷雾</content>
+<content contentuid="5b9c6b9f8fb541f3839d6c3738507a9c00006" version="1">游荡者：毒烈士</content>
+<content contentuid="5b9c6b9f8fb541f3839d6c3738507a9c00007" version="1">术士：狂乱之魂</content>
+<content contentuid="5b9c6b9f8fb541f3839d6c3738507a9c00009" version="1">邪术师：断离魔契</content>
+<content contentuid="5b9c6b9f8fb541f3839d6c3738507a9c00010" version="1">法师：元素使</content>
+<content contentuid="hb5a027a4g2934g40bfga5e1g7cb821226454" version="1">钢铸施法</content>
+<content contentuid="h87a4cfdbg2ba1g4a61gbbe7g540a28a22585" version="2">受影响的生物可以免费再进行一次攻击或施放一个&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00z35" version="3">分心二用（近战）</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f8900zai" version="3">以装备的近战武器瞄准三名不同生物。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00y35" version="3">分心二用（远程）</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f8900yai" version="3">以装备的远程武器瞄准三名不同生物。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety16" version="3">混沌命运</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0p" version="3">战斗中每回合，你有5%的几率经历一次正面&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety12" version="3">受控畔援</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0l" version="3">战斗中，敌人视你为优先目标。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety19" version="3">强化召唤</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0s" version="3">你召唤的生物获得+2的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;、&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;、伤害、&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;、&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;、先攻、&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety11" version="3">坚固护甲</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0k" version="3">不穿戴轻甲时，你的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;+2；不穿戴重甲时，你的&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;+2。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety14" version="3">铁拳</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0n" version="3">你的物理徒手伤害+4。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety18" version="3">武艺平衡</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0r" version="3">你将全局&lt;LSTag Tooltip="AbilityModifier"&gt;力量调整值&lt;/LSTag&gt;加入双持近战武器时的伤害。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety17" version="3">奥法克制</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0q" version="3">你的区域型伤害法术对盟友不造成伤害。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety13" version="3">快速反应</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0m" version="3">你的先攻+4。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety20" version="3">反应报复</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0t" version="3">一名盟友受伤时，你可以&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;对攻击者进行近战武器攻击。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchetz20" version="3">反应报复</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchetz0t" version="3">一名盟友受伤时，对攻击者进行近战武器攻击。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sarchety15" version="3">无羁之力</content>
+<content contentuid="h8612a65dg446cg427bga712g6sdarchety0o" version="3">你的武器伤害增加&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00x13" version="3">玻璃大炮</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000xm" version="3">获得一个&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;或&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00z13" version="3">玻璃大炮（动作）</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000zm" version="3">获得一个额外的&lt;LSTag Type="ActionResource" Tooltip="ActionPoint"&gt;动作&lt;/LSTag&gt;。</content>
+<content contentuid="h6eb72b35g6633g4642gaf97gc5sd4fd00y13" version="3">玻璃大炮（附赠动作）</content>
+<content contentuid="h8612a65dg446cg427bga712g6sd8f89000ym" version="3">获得一个额外的&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;。</content>
+</contentList>

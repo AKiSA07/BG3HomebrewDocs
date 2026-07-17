@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">奇械师</content>
+
+	<content contentuid="66523fb3deaa14de1766304e0918494800001" version="1">喇叭铳</content>
+	<content contentuid="66523fb3deaa14de1766304e0918494800002" version="1">燧发枪</content>
+	<content contentuid="66523fb3deaa14de1766304e0918494800003" version="1">火铳</content>
+	<content contentuid="66523fb3deaa14de1766304e091849480000a" version="2">玩家当前装备的火器。</content>
+
+	<content contentuid="66523fb3deaa14de1766304e096s5d4f68e54" version="1">弹药：3</content>
+	<content contentuid="77523fb3deaa14de1766304e09s56ef956e84" version="2">获得三发弹药，用于施展你当前装备火器的专属动作。你可以通过&lt;LSTag Type="Spell" Tooltip="Shout_Reload_Firearm"&gt;装填&lt;/LSTag&gt;或完成一次&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;来恢复弹药。每场战斗结束后，弹药也会自动重新装填。</content>
+
+	<content contentuid="66523fb3deaa14de1766304e0911fbc49ae66" version="1">奇械师</content>
+	<content contentuid="77523fb3deaa14de1766304e0911fbc49ae77" version="2">作为发明大师，奇械师运用巧思与魔法，赋予物品非凡的能力。他们将魔法视为一套复杂的系统，等待被破译并加以驾驭。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f00001" version="1">火力</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f0000a" version="2">获得三把火器，每把都有独特用途。随着你在奇械师职业中升级，它们将造成额外伤害并获得新效果。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;你可随时切换火器，且不会消耗&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f00002" version="1">强化火力</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f0000b" version="2">你的火器工艺大幅精进，造成额外伤害并拥有新效果。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;你可随时切换火器，且不会消耗&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f00003" version="1">卓越火力</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f0000c" version="2">你的火器已臻至工艺巅峰，造成额外伤害并拥有新效果。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;你可随时切换火器，且不会消耗&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000x1" version="1">近身猛攻手</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000xa" version="2">当对彼此距离在[1]以内的多个敌人开火时，此武器的所有伤害掷骰均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000y1" version="1">溅射射击</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000ya" version="2">使用此武器造成击杀时，目标会爆炸，对其周围[2]范围内的所有敌人造成[1]。</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000z1" version="1">双管霰弹</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000za" version="2">若在一回合内使用此武器对同一敌人造成两次伤害，则第二次命中必定视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f00zz1" version="1">双管终结</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f00zza" version="2">受影响的生物若被喇叭铳造成伤害，将被视为遭受&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000x2" version="1">速拔射击</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000xb" version="2">当使用此武器对尚未行动的敌人造成伤害时，你造成最大可能的伤害值。</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000y2" version="1">别看这边，伦尼</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000yb" version="2">当目标背对你时，此武器造成的额外伤害等于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000z2" version="1">神射手</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000zb" version="2">使用此武器攻击时，你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000x3" version="1">稳如磐石</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000xc" version="2">使用此武器开火时，若你在本回合未进行移动，则造成额外伤害，数值等同于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000y3" version="1">确认击杀</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000yc" version="2">使用此武器对生命值低于其最大值33%的敌人造成伤害时，将造成最大可能的伤害值。</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000z3" version="1">膛内一发</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f000zc" version="2">使用此武器对生命值低于其最大值33%的敌人造成伤害时，必定视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">奥术师</content>
+
+	<content contentuid="34523fb3deaa14de1766304e0911fbc49ae33" version="1">奥术师</content>
+	<content contentuid="45523fb3deaa14de1766304e0911fbc49ae44" version="2">擅长将奥术与机械结合以产生神秘效应，是奇械师最古老的传承之一。奥术师的多才多艺在战时与和平时期都备受珍视。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d56sd5f2e8d5f00001" version="1">称手工具</content>
+	<content contentuid="h509b8e00gacb9g46e8d5ffs5e8f5e5f0000a" version="2">你可在每个等级选择任意两个法术。但所选法术必须从你的法术书中装备。你可同时装备的法术数量等于你的职业等级加上你的&lt;LSTag Tooltip="AbilityModifier"&gt;智力调整值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;此外，你的火器在进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算时，使用你的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法关键属性&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46e8d56sd5f2e8d5f000z1" version="2">称手工具</content>
+	<content contentuid="h509b8e00gacb9g46e8d5ffs5e8f5e5f000za" version="10">受影响的武器视为魔法武器，其拥有者在进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算时使用&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法关键属性&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d56sd5f2e8d5f00002" version="1">秘术装填</content>
+	<content contentuid="h509b8e00gacb9g46e8d5ffs5e8f5e5f0000b" version="2">每回合一次，当你以&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;造成击杀时，恢复一个&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。所恢复法术位的环阶等于你奇械师等级的一半（向上取整）。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d56sd5f2e8d5f00003" version="1">奥术弹道</content>
+	<content contentuid="h509b8e00gacb9g46e8d5ffs5e8f5e5f0000c" version="2">施放一个法术后，你在本回合剩余时间内可使用&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;进行一次&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d56sd5f2e8d5f00004" version="1">弹道跳击</content>
+	<content contentuid="h509b8e00gacb9g46e8d5ffs5e8f5e5f0000d" version="2">每回合一次，当你以&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;造成伤害后，会生成一枚&lt;LSTag Type="Spell" Tooltip="Projectile_ConjureTurret_ArcaneMissile"&gt;奥术飞弹&lt;/LSTag&gt;，自动追踪另一名目标。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d56sd5f2e8d5f00005" version="1">符文装填模块</content>
+	<content contentuid="h509b8e00gacb9g46e8d5ffs5e8f5e5f0000e" version="2">当你&lt;LSTag Type="Spell" Tooltip="Shout_Reload_Firearm"&gt;装填&lt;/LSTag&gt;火器后，你所施放的法术在进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害掷骰时均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46e8d56sd5f2e8d5f000z5" version="1">符文装填模块</content>
+	<content contentuid="h509b8e00gacb9g46e8d5ffs5e8f5e5f000ze" version="2">受影响生物所施放的法术在进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害掷骰时均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d56sd5f2e8d5f00006" version="1">奥术瞄准</content>
+	<content contentuid="h509b8e00gacb9g46e8d5ffs5e8f5e5f0000f" version="2">每回合一次，当你以&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，你可以不消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;施放一个法术。</content>
+	<content contentuid="h509b8e00gacb9g46e8d56sd5f2e8d5f000z6" version="1">奥术瞄准</content>
+	<content contentuid="h509b8e00gacb9g46e8d5ffs5e8f5e5f000zf" version="2">受影响生物可不消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;施放一个法术。</content>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">魔炮师</content>
+
+	<content contentuid="38523fb3deaa14de1766304e0911fbc49ae33" version="1">魔炮师</content>
+	<content contentuid="49523fb3deaa14de1766304e0911fbc49ae44" version="2">魔炮师专精于远程投射弹药，并在战场上制造各种类型的爆炸。这种毁灭性的力量被众多世界中的军队所重视。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f00001" version="1">穿甲弹</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f0000a" version="2">当你以&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;造成伤害时，无视目标对穿刺伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f00002" version="1">反器材弹药</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f0000b" version="2">造成击杀后，你可在本回合使用&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;进行&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f000z2" version="1">反器材弹药</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f000zb" version="2">受影响生物可使用&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;进行&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f00003" version="1">标记压制</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f0000c" version="2">当你以&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;对敌人造成伤害时，会对其施加&lt;LSTag Type="Status" Tooltip="MARKED_SUPPRESSION"&gt;标记&lt;/LSTag&gt;。当你或你的盟友对该被标记生物进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，该检定具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。同一时间只能标记一个敌人。</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f000z3" version="1">已标记</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f000zc" version="2">受影响生物已被标记。对其发动的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。同一时间只能标记一个敌人。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f00004" version="1">集火</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f0000d" version="2">当你以仅针对单一目标的&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;对其造成伤害时，施加一层&lt;LSTag Type="Status" Tooltip="FOCUSFIRE"&gt;集火&lt;/LSTag&gt;效果。此后每次该目标再受到远程武器攻击伤害时，将额外承受等于当前集火层数的伤害。&lt;br&gt;&lt;br&gt;若你攻击其他目标或攻击失手，则集火层数重置为零。</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f000z4" version="1">集火：目标</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f000zd" version="2">受影响生物在被施加此状态的攻击者以&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;命中时，将承受额外伤害。&lt;br&gt;&lt;br&gt;额外伤害数值等于攻击者当前拥有的&lt;LSTag Type="Status" Tooltip="FOCUSFIRE_FOCUSING"&gt;集火：专注&lt;/LSTag&gt;层数。</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f00zz4" version="1">集火：专注</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f00zzd" version="2">受影响生物在对所专注的目标使用&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;时，造成的额外伤害等于其当前剩余的&lt;LSTag Type="Status" Tooltip="FOCUSFIRE_FOCUSING"&gt;集火专注&lt;/LSTag&gt;层数。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f00005" version="1">掩护火力</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f0000e" version="2">每回合一次，当你以&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;造成击杀时，恢复一个&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f00006" version="1">尽极储备</content>
+	<content contentuid="h509b8e00gacb9g46a5sd6f456e4ef4f0000f" version="2">额外获得9发&lt;LSTag Type="ActionResource" Tooltip="FirearmAmmo"&gt;弹药&lt;/LSTag&gt;。</content>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">BATTLE SYNTHETIC</content>
+
+	<content contentuid="33523fb3deaa14de1766304e0911fbc49ae33" version="1">战地匠师</content>
+	<content contentuid="44523fb3deaa14de1766304e0911fbc49ae44" version="2">军队需要保护，而一旦防线崩溃，总得有人负责修复。战地匠师擅长在战场上守护他人并进行紧急维修。为了协助工作，每位战械师都会配备一台自动机仆从。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd65df45e4f2f00001" version="1">稳定弹药</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566e8f5d8s0000a" version="2">你的&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;会使目标周围[1]范围内的盟友恢复[2]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46a5sd65df45e4f2f000z1" version="1">召唤小G</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566e8f5d8s000za" version="2">召唤你专属的自动机仆从“小G”。随着你作为战地匠师升级，小G的力量也会同步成长。</content>
+	<content contentuid="h509b8e00gacb9g46a5sd65df45e4f2f00zz1" version="1">小G</content>
+	<content contentuid="h509b8e00gacb9g46a5sd65df45e4f2f0zzz1" version="1">毕格比·精金</content>
+
+	<content contentuid="h91ec86e6g082bg46dagb37dgc42e6d65sd4f" version="1">隐形模块</content>
+	<content contentuid="ha575c773g771eg40c2gae4dg2b1se54s5e8f" version="1">激活内置隐形模块，使你进入&lt;LSTag Type="Status" Tooltip="INVISIBILITY"&gt;隐形&lt;/LSTag&gt;状态。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd65df45e4f2f00002" version="1">定点修复循环</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566e8f5d8s0000b" version="2">当你以&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;对敌人造成伤害时，该敌人将被施加&lt;LSTag Type="Status" Tooltip="SYNTHETIC_MARK"&gt;合成标记&lt;/LSTag&gt;，持续至其下一回合结束。盟友对被标记生物造成伤害时，将恢复[1]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。同一时间只能标记一个敌人。</content>
+	<content contentuid="h509b8e00gacb9g46a5sd65df45e4f2f000z2" version="1">合成标记</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566e8f5d8s000zb" version="2">受影响生物在受到伤害时，将为攻击者恢复[1]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd65df45e4f2f00003" version="1">乖乖吃药</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566e8f5d8s0000c" version="2">你的火器基础动作在瞄准盟友时可为其提供治疗。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd65df45e4f2f00004" version="1">小G[强力治疗]</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566e8f5d8s0000d" version="2">站在小G周围[1]范围内的盟友每回合恢复一定&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd65df45e4f2f00005" version="1">快速复原装填</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566e8f5d8s0000e" version="2">当你&lt;LSTag Type="Spell" Tooltip="Shout_Reload_Firearm"&gt;装填&lt;/LSTag&gt;火器时，你周围[1]范围内的盟友在本回合内所受治疗将恢复最大可能的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46a5sd65df45e4f2f000z5" version="1">快速复原</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566e8f5d8s000ze" version="2">受影响生物在受到治疗时将恢复最大可能的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd65df45e4f2f00006" version="1">毕格比·精金</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566e8f5d8s0000f" version="2">小G已成长为庞然巨物，力量前所未有地强大！</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd65d2df15dff00001" version="1">奥术电流</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566s8d5f4s0000a" version="2">向附近目标发射一道奥术能量光束。此光束会自动追踪目标，且必定命中。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd65d2df15dff00002" version="1">净化光束</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566s8d5f4s0000b" version="2">向附近一名盟友发射一道奥术能量光束，清除其所有失明、疾病、中毒、麻痹或毒素状态。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd65d2df15dff00003" version="1">自毁</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566s8d5f4s0000c" version="2">启动自毁程序，在爆炸时对附近所有目标造成巨额伤害。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd65d2df15dff00004" version="1">引力子</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f4566s8d5f4s0000d" version="2">将附近所有敌人拉向你所在位置。</content>
+
+	<content contentuid="h509b8e00gacb9g46a5sd654s6d54f6w8s4ef" version="1">对不起，父亲！</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f456awe6we8f48454" version="2">小G对自己的所作所为深感愧疚……但他还是会去做！</content>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">GRENADIER</content>
+
+	<content contentuid="52fe1476d95548e2a19d5671c3e1507100000" version="1">掷弹兵</content>
+	<content contentuid="52fe1476d95548e2a19d5671c3e150710000z" version="2">枪械、爆炸与充沛的破坏欲让你成为一股不可忽视的力量——并非源于魔法或精妙技巧，而是因为你深知如何把东西炸得粉碎。</content>
+
+	<content contentuid="52fe1476d95548e2a19d5671c3e1507100001" version="1">《无政府主义者食谱》</content>
+	<content contentuid="52fe1476d95548e2a19d5671c3e150710000a" version="2">战斗中每回合，你都会生成一枚人工手榴弹或爆炸物，持续至你本回合结束。</content>
+
+	<content contentuid="52fe1476d95548e2a19d5671c3e1507100002" version="1">激波理论</content>
+	<content contentuid="52fe1476d95548e2a19d5671c3e150710000b" version="2">你的手榴弹和爆炸物造成伤害时，会使目标陷入&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;状态。</content>
+
+	<content contentuid="52fe1476d95548e2a19d5671c3e1507100003" version="1">高爆弹药</content>
+	<content contentuid="52fe1476d95548e2a19d5671c3e150710000c" version="2">以&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;造成击杀时，会触发剧烈爆炸，对目标周围[1]范围内的所有生物造成伤害。此效果可随时开启或关闭。</content>
+
+	<content contentuid="52fe1476d95548e2a19d5671c3e1507100004" version="1">多重迫击</content>
+	<content contentuid="52fe1476d95548e2a19d5671c3e150710000d" version="2">你可使用&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;进行&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物。此能力可随时开启或关闭。</content>
+
+	<content contentuid="52fe1476d95548e2a19d5671c3e1507100005" version="1">附带损伤</content>
+	<content contentuid="52fe1476d95548e2a19d5671c3e150710000e" version="2">你的手榴弹和爆炸物所造成的伤害不再因成功的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;而减少。</content>
+
+	<content contentuid="52fe1476d95548e2a19d5671c3e1507100006" version="1">终极爆破</content>
+	<content contentuid="52fe1476d95548e2a19d5671c3e150710000f" version="2">完成一次&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;后，你获得一瓶符文火药。</content>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">INFUSED ARCSMITH</content>
+
+	<content contentuid="36523fb3deaa14de1766304e0911fbc49ae33" version="1">附魔术匠</content>
+	<content contentuid="47523fb3deaa14de1766304e0911fbc49ae44" version="2">对附魔术匠而言，肉体不过是可塑的画布。通过魔法不断强化与精炼，以释放其潜能。随着实验与羁绊的深入，术匠的力量也将日益精进。</content>
+
+	<content contentuid="88523fb3deaa14de1766304e0911fbc49ae88" version="1">矩阵充能</content>
+	<content contentuid="99523fb3deaa14de1766304e0911fbc49ae99" version="2">用于注入盟友或敌人，施加各类效果。</content>
+
+	<content contentuid="h509b8e00gacb9g46a583898dfj5df2f00001" version="1">注入矩阵</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f45623r4ff8s0000a" version="2">获得注入盟友或敌人的能力，以施加强力增益或减益。此外，当你&lt;LSTag Type="Spell" Tooltip="Shout_Reload_Firearm"&gt;装填&lt;/LSTag&gt;火器时，恢复1点&lt;LSTag Type="ActionResource" Tooltip="InfusionSlots"&gt;矩阵充能&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46a583898dfj5df2f000z1" version="1">注入目标</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f45623r4ff8s000za" version="2">根据你选择的“优化矩阵”或“破坏矩阵”，对盟友或敌人注入不同效果。</content>
+
+	<content contentuid="h509b8e00gacb9g46a583898dfj5df2f00002" version="1">自适应干预</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f45623r4ff8s0000b" version="2">你可以消耗1点&lt;LSTag Type="ActionResource" Tooltip="InfusionSlots"&gt;矩阵充能&lt;/LSTag&gt;，使一名盟友在进行&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;时获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，当一名盟友或敌人即将受到伤害时，你可消耗1点矩阵充能，立即对其施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;状态。</content>
+	<content contentuid="h509b8e00gacb9g46a583898dfj5df2f000z2" version="1">自适应干预（增益）</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f45623r4ff8s000zb" version="2">使一名盟友在进行&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;时获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46a583898dfj5df2f000y2" version="1">自适应干预（增益状态）</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f45623r4ff8s000yb" version="2">受影响生物在进行&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+	<content contentuid="h509b8e00gacb9g46a583898dfj5df2f0zzz2" version="1">自适应干预（盟友防御）</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f45623r4ff8s0zzzb" version="2">当一名盟友即将受到伤害时，立即对其施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;状态。</content>
+	<content contentuid="h509b8e00gacb9g46a583898dfj5df2f00zz2" version="1">自适应干预（敌人攻击）</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f45623r4ff8s00zzb" version="2">当一名盟友即将对敌人造成伤害时，立即对该敌人施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;状态。</content>
+
+	<content contentuid="h509b8e00gacb9g46a583898dfj5df2f00003" version="1">分布式子程序</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f45623r4ff8s0000c" version="2">你现在可以同时对两个生物施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;状态。</content>
+
+	<content contentuid="h509b8e00gacb9g46a583898dfj5df2f00004" version="1">肆意处理</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f45623r4ff8s0000d" version="2">每回合一次，当你造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复1点&lt;LSTag Type="ActionResource" Tooltip="InfusionSlots"&gt;矩阵充能&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h509b8e00gacb9g46a583898dfj5df2f00005" version="1">超频子程序</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f45623r4ff8s0000e" version="2">你现在可以同时对三个生物施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;状态。</content>
+
+	<content contentuid="h509b8e00gacb9g46a583898dfj5df2f00006" version="1">实验性强化</content>
+	<content contentuid="h5b8e00gacb9g46a5sd6f45623r4ff8s0000f" version="2">当你对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，其将触发一次正面的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;涌动；若注入的是敌人，则会触发负面的狂野魔法涌动。此效果每回合最多触发一次。</content>
+
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400000" version="1">优化矩阵</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc400000" version="2">选择一种效果，在注入盟友时对其施加。</content>
+
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40xxyz" version="1">已注入</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40xyzz" version="2">受影响生物将根据附魔术匠所选的“优化矩阵”或“破坏矩阵”而受到多种效果影响。</content>
+
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400001" version="1">优化矩阵：自适应护盾</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000a" version="2">在对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其获得对所有元素伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400002" version="1">优化矩阵：装甲强化</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000b" version="2">在对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;获得+2加值。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400003" version="1">优化矩阵：镇静子程序</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000c" version="2">在对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其进入&lt;LSTag Type="Status" Tooltip="CALMED"&gt;平静&lt;/LSTag&gt;状态。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400004" version="1">优化矩阵：专注锁定</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000d" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的盟友不会失去&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400005" version="1">优化矩阵：暴击缓冲器</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000e" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的盟友触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的掷骰数值减少1点。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400006" version="1">优化矩阵：伤害增幅器</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000f" version="2">在对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其所有伤害增加其&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400007" version="1">优化矩阵：防御校准</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000g" version="2">在对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其所有&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;获得+2加值。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400008" version="1">优化矩阵：应急装甲</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000h" version="2">在对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其获得等于其等级×2的&lt;LSTag Tooltip="TemporaryHitPoints"&gt;临时生命值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一盟友多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400009" version="1">优化矩阵：规避协议</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000i" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的盟友立即执行一次&lt;LSTag Type="Status" Tooltip="DASH"&gt;疾走&lt;/LSTag&gt;和一次&lt;LSTag Type="Status" Tooltip="DISENGAGE"&gt;撤离&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一盟友多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400010" version="1">优化矩阵：治疗覆写</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000j" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的盟友在受到治疗时，将恢复最大可能的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400011" version="1">优化矩阵：动能斥力场</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000k" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的盟友在造成伤害时，将敌人向后推开[1]。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400012" version="1">优化矩阵：最大输出</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000l" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的盟友在接下来的一回合内，其武器伤害骰提升为D20。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一盟友多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400013" version="1">优化矩阵：输出保障</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000m" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的盟友在造成伤害时，伤害掷骰结果至少为4。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400014" version="1">优化矩阵：精准增强</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000n" version="2">在对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得+4加值。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400015" version="1">优化矩阵：预测瞄准模块</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000o" version="2">在对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400016" version="1">优化矩阵：主动过载</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000p" version="2">在对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，给予其一回合&lt;LSTag Type="Status" Tooltip="HASTE"&gt;加速&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400017" version="1">优化矩阵：抗性覆写</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000q" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的盟友无视所有形式的伤害&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400018" version="1">优化矩阵：法术校准序列</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000r" version="2">在对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;获得+2加值。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400019" version="1">优化矩阵：法术位绕过</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000s" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的盟友可施放一个法术而不消耗&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一盟友多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc400020" version="1">优化矩阵：稳定矩阵</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40000t" version="2">在对盟友施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其所有&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z000" version="1">破坏矩阵</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z000" version="2">选择一种效果，在注入敌人时对其施加。</content>
+
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z001" version="1">破坏矩阵：装甲攻克</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00a" version="2">在对敌人施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;承受-2减值。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z002" version="1">破坏矩阵：专注突破</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00b" version="2">在对敌人施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，其立即失去&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一敌人多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z003" version="1">破坏矩阵：暴击封锁</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00c" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人无法掷出&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z004" version="1">破坏矩阵：神经义体错乱</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00d" version="2">在对敌人施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，其将在一回合内陷入&lt;LSTag Type="Status" Tooltip="MADNESS"&gt;疯狂&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一敌人多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z005" version="1">破坏矩阵：防御降级</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00e" version="2">在对敌人施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其所有&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;承受-2减值。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z006" version="1">破坏矩阵：直接系统损伤</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00f" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人将受到1d8点力场伤害，再乘以你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一敌人多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z007" version="1">破坏矩阵：系统信息泄露</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00g" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人将被所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;以&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;进行攻击。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z008" version="1">破坏矩阵：深度催眠</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00h" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人将在其注入效果结束时陷入&lt;LSTag Type="Status" Tooltip="SLEEPING"&gt;睡眠&lt;/LSTag&gt;状态。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z009" version="1">破坏矩阵：治疗封锁</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00i" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人无法恢复&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z010" version="1">破坏矩阵：最小产出</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00j" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人在一回合内，其武器伤害骰降低为D4。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一敌人多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z011" version="1">破坏矩阵：行动锁定</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00k" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人在一回合内陷入&lt;LSTag Type="Status" Tooltip="CRIPPLED"&gt;跛足&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一敌人多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z012" version="1">破坏矩阵：输出限幅</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00l" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人在一回合内处于&lt;LSTag Type="Status" Tooltip="REDUCE"&gt;缩小&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一敌人多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z013" version="1">破坏矩阵：精准度退化</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00m" version="2">在对敌人施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;承受-2减值。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z014" version="1">破坏矩阵：反应抑制</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00n" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人无法使用其&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z015" version="1">破坏矩阵：豁免失稳</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00o" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人进行所有&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z016" version="1">破坏矩阵：护盾崩溃</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00p" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人将失去所有&lt;LSTag Tooltip="TemporaryHitPoints"&gt;临时生命值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一敌人多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z017" version="1">破坏矩阵：信号静默</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00q" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人在一回合内处于&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;对同一敌人多次注入不会叠加此效果。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z018" version="1">破坏矩阵：法术干扰</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00r" version="2">在对敌人施加&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;时，使其&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;承受-1减值。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z019" version="1">破坏矩阵：瞄准扰乱</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00s" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+	<content contentuid="88523fb3deaa2d5f5ef6304e0911fbc40z020" version="1">破坏矩阵：武器衰减</content>
+	<content contentuid="99523fb3deaasdf5e8f6304e0911fbc40z00t" version="2">你所&lt;LSTag Type="Status" Tooltip="INFUSION"&gt;注入&lt;/LSTag&gt;的敌人使用基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的武器进行的所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;造成的伤害减半。</content>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">STRIKER</content>
+
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100000" version="1">突击手</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e1aaaaa" version="2">战争以策而非以力取胜。你精于运筹谋划——凭借实据，层层论证，步步为赢。</content>
+
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100001" version="1">先发制人</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e10000a" version="2">你不会再&lt;LSTag Type="Status" Tooltip="SURPRISED"&gt;受惊&lt;/LSTag&gt;。此外，你于战斗的第一回合获得&lt;LSTag Type="Status" Tooltip="ALPHA_STRIKE"&gt;阿尔法突袭&lt;/LSTag&gt;。</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e1000z1" version="1">阿尔法突袭</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e1000za" version="2">受影响生物的&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;可瞄准两名目标或一名目标两次。对有区域效应的行动无效。</content>
+
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100002" version="1">掌控节奏</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e10000b" version="2">获得&lt;LSTag Type="Status" Tooltip="EXPEDITE_TURN"&gt;驱促&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="DELAY_TURN"&gt;推延&lt;/LSTag&gt;一名生物回合的能力。</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e1000z2" version="1">掌控节奏</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e1000zb" version="2">&lt;LSTag Type="Status" Tooltip="EXPEDITE_TURN"&gt;驱促&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="DELAY_TURN"&gt;推延&lt;/LSTag&gt;一名生物的回合。</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e1000a2" version="1">驱促回合</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e1000ab" version="2">给予一名生物+20先攻</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e1000b2" version="1">推延回合</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e1000bb" version="2">惩罚一名生物-20先攻</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100za2" version="1">被驱促</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100zab" version="2">受影响的生物先攻+20</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100zb2" version="1">被推延</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100zbb" version="2">受影响的生物先攻-20</content>
+
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100003" version="1">致命公司</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e10000c" version="2">造成击杀将延长&lt;LSTag Type="Status" Tooltip="ALPHA_STRIKE"&gt;阿尔法突袭&lt;/LSTag&gt;状态一回合。</content>
+
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100004" version="1">推延反应</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e10000d" version="2">被&lt;LSTag Type="Status" Tooltip="DELAY_TURN"&gt;推延&lt;/LSTag&gt;的生物无法使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。</content>
+
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100005" version="1">协同打击</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e10000e" version="2">被&lt;LSTag Type="Status" Tooltip="EXPEDITE_TURN"&gt;驱促&lt;/LSTag&gt;的生物在伤害掷骰中具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，对被&lt;LSTag Type="Status" Tooltip="DELAY_TURN"&gt;推延&lt;/LSTag&gt;的生物发起的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有优势。</content>
+
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100006" version="1">击杀窗口</content>
+	<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e10000f" version="2">&lt;LSTag Type="Status" Tooltip="ALPHA_STRIKE"&gt;阿尔法突袭&lt;/LSTag&gt;激活期间，你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;必定&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">被动</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f123" version="1">奥术注入</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe5zzz" version="2">创造彰显辉煌，由奥术回响塑形。&lt;br&gt;力量的造物，因你的巧思而诞生。</content>
+
+	<content contentuid="115fb28f01e84e44b00000475sd5f4ef2f001" version="1">自适应装甲</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500a" version="2">当你被其他生物造成伤害时，获得等于你&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;×2的&lt;LSTag Tooltip="TemporaryHitPoints"&gt;临时生命值&lt;/LSTag&gt;。若你已拥有临时生命值，则此效果无效。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f002" version="1">奥术校准矩阵</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500b" version="2">你的火器不会发生&lt;LSTag Type="Status" Tooltip="FIREARM_MALFUNCTION"&gt;哑火&lt;/LSTag&gt;。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f003" version="1">自行抑法</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500c" version="2">当一名敌人施放法术时，你可以消耗一发&lt;LSTag Type="ActionResource" Tooltip="FirearmAmmo"&gt;弹药&lt;/LSTag&gt;，使用你的火器对其发动一次&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f0z3" version="1">自行抑法</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe50zc" version="2">当一名敌人施放法术时，使用你的火器对其发动一次&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f004" version="1">堡垒防御</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500d" version="2">获得在距离你[1]范围内部署一座炮塔的能力。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f0z4" version="1">部署炮塔</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe50zd" version="2">在距离你[1]范围内部署两座奥术炮塔。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;禁言&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2fzz4" version="1">奥术飞弹</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe5zzd" version="2">发射一枚奥术飞弹，自动追踪你所选择的生物。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;禁言&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f005" version="1">死角校准</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500e" version="2">你使用火器触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的掷骰数值减少1点。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f006" version="1">元素载荷</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500f" version="2">获得使你装备的武器引发局部元素冲击的能力，使其额外造成1d4点你所选类型的伤害。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f0z6" version="1">元素载荷</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe50zf" version="2">使你装备的武器引发局部元素冲击，使其造成额外伤害。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;禁言&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2d01" version="1">元素载荷：强酸</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2d02" version="1">元素载荷：寒冷</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2d03" version="1">元素载荷：火焰</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2d04" version="1">元素载荷：力场</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2d05" version="1">元素载荷：闪电</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2d06" version="1">元素载荷：黯蚀</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2d07" version="1">元素载荷：毒素</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2d08" version="1">元素载荷：心灵</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2d09" version="1">元素载荷：光耀</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2d10" version="1">元素载荷：雷鸣</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2d0a" version="2">为你装备的武器注入额外的元素伤害。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;禁言&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd6s5d5f2dza" version="2">受影响的生物使用其装备的武器造成伤害时，额外造成[1]。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f007" version="1">紧急电源</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500g" version="2">每回合一次，当你&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;未命中时，返还你的&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f008" version="1">失效保护注入</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500h" version="2">每场战斗一次，若你在战斗中开始自己的回合时生命值低于最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;的75%，则自动消耗一瓶合成药剂。该药剂将在你回合结束时恢复[1]点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f009" version="1">燃烧弹</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500i" version="2">使用火器造成伤害时，会使目标进入&lt;LSTag Type="Status" Tooltip="BURNING"&gt;燃烧&lt;/LSTag&gt;状态。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f010" version="1">动能反馈环路</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500j" version="2">当一名盟友受到伤害时，你可以消耗一发&lt;LSTag Type="ActionResource" Tooltip="FirearmAmmo"&gt;弹药&lt;/LSTag&gt;，使用你的火器对其攻击者发动一次&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2fz10" version="1">动能反馈环路</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe50zj" version="2">当一名盟友受到伤害时，使用你的火器对其攻击者发动一次&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f011" version="1">分秒不差</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500k" version="2">你的先攻检定获得+4加值。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f012" version="1">模块增强</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500l" version="2">为一名盟友提供+2加值，可选择应用于其&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;、&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;、伤害掷骰或&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;。每种效果同一时间只能作用于一名盟友。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2fa12" version="1">模块增强：护甲等级</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe50al" version="2">为一名盟友的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;提供+2加值。此效果同一时间只能作用于一名盟友。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;禁言&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2fb12" version="1">模块增强：攻击</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe50bl" version="2">为一名盟友的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;提供+2加值。此效果同一时间只能作用于一名盟友。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;禁言&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2fc12" version="1">模块增强：伤害</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe50cl" version="2">为一名盟友的武器伤害掷骰提供+2加值。此效果同一时间只能作用于一名盟友。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;禁言&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2fd12" version="1">模块增强：难度等级</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe50dl" version="2">为一名盟友的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;提供+2加值。此效果同一时间只能作用于一名盟友。&lt;br&gt;&lt;br&gt;此&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;可在&lt;LSTag Type="Status" Tooltip="HEAVILY_SILENCED"&gt;禁言&lt;/LSTag&gt;或&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态下施放，且不会打破&lt;LSTag Type="Status" Tooltip="SNEAKING"&gt;隐藏&lt;/LSTag&gt;。</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe5zal" version="2">受影响生物的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;已获得+2加值。</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe5zbl" version="2">受影响生物的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;已获得+2加值。</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe5zcl" version="2">受影响生物的武器伤害掷骰已获得+2加值。</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe5zdl" version="2">受影响生物的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;已获得+2加值。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f013" version="1">纳米散射力场</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500m" version="2">使用火器造成伤害时，将目标向后击退[1]。此效果可随时切换开关。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f014" version="1">超频</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500n" version="2">造成伤害时，你的伤害掷骰结果至少为4。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f015" version="1">精密膛线</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500o" version="2">每回合一次，当你以&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一发&lt;LSTag Type="ActionResource" Tooltip="FirearmAmmo"&gt;弹药&lt;/LSTag&gt;。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f016" version="1">后座补偿</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500p" version="2">每回合一次，当你使用火器造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，可消耗一发&lt;LSTag Type="ActionResource" Tooltip="FirearmAmmo"&gt;弹药&lt;/LSTag&gt;，立即再次对目标开火。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2fz16" version="1">后座补偿</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe50zp" version="2">受影响生物将被其攻击者再次射击。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f017" version="1">保险</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500q" version="2">在你回合结束时，获得&lt;LSTag Type="Status" Tooltip="BLADE_WARD"&gt;剑刃防护&lt;/LSTag&gt;效果，持续至你下个回合开始。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f018" version="1">快装弹巢</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500r" version="2">在造成击杀后，你可以以一个自由动作&lt;LSTag Type="Spell" Tooltip="Shout_Reload_Firearm"&gt;重新装填&lt;/LSTag&gt;你的火器。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2fz18" version="1">快装弹巢</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe50zr" version="2">受影响生物可以以一个自由动作&lt;LSTag Type="Spell" Tooltip="Shout_Reload_Firearm"&gt;重新装填&lt;/LSTag&gt;其火器。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f019" version="1">合成动作经济</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500s" version="2">战斗中一次，你可用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;来重获你的&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;。</content>
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2fz19" version="1">合成动作经济</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe50zs" version="2">消耗你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;来重获&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;。</content>
+
+	<content contentuid="115fb28f01e84e44b3536f475sd5f4ef2f020" version="1">要害瞄准</content>
+	<content contentuid="115fb28f01e84e44b3536f4741b47sdfe500t" version="2">当你以&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，将对目标施加&lt;LSTag Type="Status" Tooltip="GAPING_WOUND"&gt;开放伤口&lt;/LSTag&gt;效果。</content>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">FIREARMS</content>
+
+	<content contentuid="hc5bd4565g187cg49e2ga99eg43b33c5b8142" version="1">火器</content>
+	<content contentuid="hd3609ad8g5803g4f9agb367ga913bf9ebb1b" version="1">火器</content>
+	<content contentuid="hba72d63dga543g4a7cgbc1bg2124e02884bf" version="1">火器</content>
+	<content contentuid="h9cd08861g50cfg4a67gb598gdbe47fbce245" version="1">火器</content>
+	<content contentuid="h580c8190g2815g4121g8324g2d29cd19e621" version="1">火器</content>
+	<content contentuid="h271cca3cg444fg4996g825eg01896a1b3043" version="1">火器</content>
+	<content contentuid="h85154083g4345g4064gb20dg3c76fd6486c8" version="1">火器</content>
+	<content contentuid="h5a44d0e9g1563g40a5gbb5ag69619456954c" version="1">火器</content>
+	<content contentuid="hfd394f99ge717g4b41ga956g51531e822c41" version="3">火器熟练</content>
+
+	<content contentuid="h39d01fe9647646449a44ba72ce26fb562c4d" version="1">弹药</content>
+	<content contentuid="hd2b13a17eb1745489b41121e677f9c7b60ac" version="1">用于发射你当前装备火器的专属动作。</content>
+
+	<content contentuid="h4eb05b30f89b4d3fa9ea58a29dc17fb78c6g" version="1">喇叭铳</content>
+	<content contentuid="h19b1e375f56847abba0b91fe963663a025ab" version="1">喇叭铳</content>
+	<content contentuid="hf23219f4d0914655a282c7f6327b33e54g3d" version="1">强化喇叭铳</content>
+	<content contentuid="h1138118bce9b41628c10a095c9fbbb6b4776" version="1">精制喇叭铳</content>
+	<content contentuid="hc20cdb98d4cf407d8686bc7af76360a75181" version="1">这支喇叭铳似乎由冈迪安工匠以精湛技艺打造而成，通体采用冈迪安金属工艺。开火时会发出响亮而不规则的爆鸣声。</content>
+
+	<content contentuid="h5bd072ff8e674f1c9c4d544b43ba51123gf5" version="1">燧发枪</content>
+	<content contentuid="h79c3ecdb17104a25a3ed85df12dfebb98ff9" version="1">燧发枪</content>
+	<content contentuid="he816d8955eb9414db00ee78b1a46f2cbc209" version="1">强化燧发枪</content>
+	<content contentuid="h641e9744362f43f3a9813d49fed8be0c4396" version="1">精制燧发枪</content> 
+	<content contentuid="h8b48e08f01fb4bb49b3fdae19cf0afb7de55" version="1">这是一把流线而优雅的火器，代表了个人武器技术的重大飞跃。开火时，其独特的击发系统通过燧石撞击钢片产生火花点燃火药。</content> 
+
+	<content contentuid="hf180b3c3b984470a98b16721ee33d3bd888c" version="1">火铳</content>
+	<content contentuid="h16eb2966208447609f43970d0c8d3c879d25" version="1">火铳</content>
+	<content contentuid="hc810809c2a8a47759e12218aedc3563477b0" version="1">强化火铳</content>
+	<content contentuid="h457e4699e73c45129ead27f35b301d53ga5d" version="1">精制火铳</content>
+	<content contentuid="hf7ade17af6e1465ea6fb6829f80523fb9979" version="1">这支沉重而华丽的火器拥有长枪管，其上雕刻着繁复纹样，并配备了精良的燧发点火装置。开火时能射出毁灭性的铅弹。</content>
+
+	<content contentuid="h81ed88e5gbedcg4e19g820ag3c711ff35215" version="1">近程攻击</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f65sd5" version="1">发射一枚霰弹，可重创附近的敌人。</content>
+	<content contentuid="he372cfbe906a4cce81d8ba5d822f26f0e402" version="1">霰弹射击</content>
+	<content contentuid="h8b1fb58660b4428a847534430560a5d140d2" version="1">从你的喇叭铳中发射一枚霰弹，在区域内造成伤害，且目标无法闪避。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此动作不会失手，因此也无法触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+
+	<content contentuid="h81ed88e5gbedcg4e19g820ag3c711ff35216" version="1">远程攻击</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f65sd6" version="1">用你的燧发枪发射一发子弹。</content>
+	<content contentuid="hdb5d21b859214bef87372ff3b901eaa7cf98" version="1">双弹头</content>
+	<content contentuid="h621af9ae545f4b8da48885e1216678342f7b" version="1">同时从你的燧发枪中发射两发子弹。</content>
+
+	<content contentuid="h81ed88e5gbedcg4e19g820ag3c711ff35217" version="1">远程攻击</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e5fee8d5f65sd7" version="1">从你的火铳中发射一发远程子弹。</content>
+	<content contentuid="h1699213a6f194fa6ac028aaf1119707e2162" version="1">精准瞄准</content>
+	<content contentuid="h691a4d59f41f4427978220a7c85d3cc70921" version="1">进入蹲伏姿态，使你的火铳射程翻倍，并使&lt;LSTag Type="Passive" Tooltip="BootsontheGround"&gt;稳如磐石&lt;/LSTag&gt;提供的额外伤害翻倍。在此蹲伏姿态下，你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，消耗一发&lt;LSTag Type="ActionResource" Tooltip="FirearmAmmo"&gt;弹药&lt;/LSTag&gt;，且&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;降为0。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;再次使用此动作将使你站起，恢复移动能力。</content>
+	<content contentuid="h1699213a6f194fa6ac028aaf1119707e2163" version="1">精准瞄准</content>
+	<content contentuid="h691a4d59f41f4427978220a7c85d3cc70922" version="1">受影响生物已进入蹲伏姿态，使其火铳射程翻倍，并使&lt;LSTag Type="Passive" Tooltip="BootsontheGround"&gt;稳如磐石&lt;/LSTag&gt;提供的额外伤害翻倍。在此蹲伏姿态下，其&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，消耗一发&lt;LSTag Type="ActionResource" Tooltip="FirearmAmmo"&gt;弹药&lt;/LSTag&gt;，且&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;降为0。</content>
+
+	<content contentuid="h509b8e00gacb9g46e8d55s6d5f4ef4500000" version="1">召唤火器</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e6as8dfe800000" version="2">召唤三把独特火器之一。随着你在奇械师职业中升级，它们将造成额外伤害并获得新效果。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;召唤火器可在任意时刻以一个自由动作完成。</content>
+	<content contentuid="h509b8e00gacb9g46e8d55s6d5f4ef4500001" version="1">召唤喇叭铳</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e6as8dfe80000a" version="2">召唤一把喇叭铳，可在短距离内对多个目标造成高额伤害。</content>
+	<content contentuid="h509b8e00gacb9g46e8d55s6d5f4ef4500002" version="1">召唤燧发枪</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e6as8dfe80000b" version="2">召唤一把燧发枪，可在中距离造成稳定的伤害。</content>
+	<content contentuid="h509b8e00gacb9g46e8d55s6d5f4ef4500003" version="1">召唤火铳</content>
+	<content contentuid="h509b8e00gacb9g46e8d5f4e6as8dfe80000c" version="2">召唤一把火铳，可在远距离对单个目标造成高额伤害。</content>
+
+	<content contentuid="h9948c4df266c474c8f2a9e9f7c75bd508e81" version="1">重新装填</content>
+	<content contentuid="h60fad97c1f12406089daa939fafbde5dc671" version="1">恢复3发&lt;LSTag Type="ActionResource" Tooltip="FirearmAmmo"&gt;弹药&lt;/LSTag&gt;供应，并清除&lt;LSTag Type="Status" Tooltip="FIREARM_MALFUNCTION"&gt;哑火&lt;/LSTag&gt;状态。</content>
+
+	<content contentuid="h6e14d0af00b24f35a154d0b96e68a1b067d4" version="1">哑火</content>
+	<content contentuid="he84edbeb69df4c939af10bdf09d10c4966ga" version="1">受影响生物的火器发生故障，在其下个回合开始前无法开火。&lt;br&gt;&lt;br&gt;可通过&lt;LSTag Type="Spell" Tooltip="Shout_Reload_Firearm"&gt;重新装填&lt;/LSTag&gt;清除。</content>
+
+<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100zz1" version="1">阿尔法突袭</content>
+<content contentuid="862d4e8f8c41462d8a2a4a2cfd5b81e100zza" version="2">以装备的远程武器瞄准两名目标或一名目标两次。</content>
+</contentList>

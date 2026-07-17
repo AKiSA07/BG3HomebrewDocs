@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">PALADIN</content>
+<content contentuid="h4c613264gb41123r6egb91283492873re98f" version="4">引导誓言充能：3</content>
+<content contentuid="h50416111g8a61g43fs5492387497898f7df3" version="2">你每次&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;可获得三枚引导誓言充能，具体效果由你所选的子职业决定。</content>
+<content contentuid="h4c613264gb41123r6egb992839r7987fe983" version="4">圣武士斩击充能：3</content>
+<content contentuid="h50416111g8a61g43fs54fs9283r9w78rw97f" version="2">你每次&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;可获得三枚斩击充能，用于对敌人造成巨额伤害。</content>
+<content contentuid="9b7b811b9c3043e189f94554a64sw6df84fed" version="3">允许重选专长</content>
+<content contentuid="9b7b811b9c3043e189f94556s8ef4e8f45845" version="3">你可获得“破誓者”对话标签，并禁用重选专长功能，或者移除“破誓者”对话标签，从而允许重选专长。此选项可随时切换。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116eff200" version="5">誓约</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116ess60z" version="1">坚守的誓约赋予力量以恒久，由你的信念所强化。你曾向何种理想立下誓言？&lt;br&gt;&lt;br&gt;背弃誓约将招致严重后果。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116eff204" version="6">仲裁之誓</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116ess60d" version="1">你已立誓运用智慧，在任何情境中辨明更高尚的道德，并为之而战；惩戒那些肆意作恶之人，将其祸害从世间彻底铲除。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116eff202" version="6">文明之誓</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116ess60b" version="1">你已立誓守护文明与律法之理想，服务于社会以确保其延续；始终维护并捍卫大多数民众的信念，即便你自己未必认同。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116eff201" version="6">守护之誓</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116ess60a" version="1">你已立誓展现仁慈，在绝望最深的幽谷中点燃希望之光；对抗意图扼杀此光的邪恶，成为众人追随的繁荣灯塔。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116eff203" version="6">试炼之誓</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116ess60c" version="1">你已立誓在逆境中展现勇气，无畏地投身行动，并为需要帮助之人伸出援手；恪尽职守，扶持那些托付于你照看之人。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e12a52" version="3">斩击</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e6a954" version="3">坚定的誓言揭示了守护理想的康庄大道。&lt;br&gt;让破晓之锤降临于罪有应得者之上。</content>
+<content contentuid="h8cc0935fg68b5g47f8ga3b5gca464609021c" version="2">圣武士斩击</content>
+<content contentuid="h1839885agdd92g42a6gac45gf96f9ea0eda0" version="1">你可将信念之力化为无情斩击的次数。</content>
+<content contentuid="h25d1fb0cg356dg49e4gb43bg597ee721f740" version="1">圣武士斩击</content>
+<content contentuid="h8df46bbbg30b8g491ag835dg0096665s5e2f" version="3">熔炉裁决</content>
+<content contentuid="hf44d4aedgce78g4700gb024gfc7d5e5f4e56" version="3">每回合一次，当你使用任意一种斩击法术击杀一个生物时，立即恢复1点&lt;LSTag Type="ActionResource" Tooltip="WarPriestActionPoint"&gt;圣武士斩击&lt;/LSTag&gt;充能。</content>
+<content contentuid="h8df46bbbg30b8g491ag835dg009666a21584" version="3">斩击</content>
+<content contentuid="hf44d4aedgce78g4700gb024gfc7d56a92315" version="3">将敌人彻底摧毁。&lt;br&gt;彰显你的信念。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de6a921" version="3">神圣圣武士</content>
+<content contentuid="fe6f4159abae42539029e284001d12de3a697" version="3">获得&lt;LSTag Type="Spell" Tooltip="CTarget_Smite_Divine"&gt;至圣斩&lt;/LSTag&gt;。</content>
+<content contentuid="h940c3156gad0fg4a92g8573gff26b0472ef2" version="1">至圣斩</content>
+<content contentuid="he9150fbcg1b55g49aegaa3egc4717c987024" version="2">以神圣之怒制裁目标。命中并造成伤害后，所有针对该目标的后续&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;均具有优势。此动作本身的攻击检定始终具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h940c3156gad0fg4a92g8573gff26b06a9522" version="1">神圣审判</content>
+<content contentuid="he9150fbcg1b55g49aegaa3egc4717c99ddff" version="2">受影响的生物已被圣武士标记。针对此生物的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h28716118g877cg44ddgb1d7ga74d0018f2ff" version="1">至圣斩：重击</content>
+<content contentuid="h940c3156gad0fg4a92g8573gff26b0472int" version="1">至圣斩</content>
+<content contentuid="he9150fbcg1b55g49aegaa3egc4717c987int" version="2">以神圣之怒制裁目标。命中并造成伤害后，所有针对该目标的后续&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;均具有优势。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de11111" version="3">破誓</content>
+<content contentuid="fe6f4159abae42539029e284001d12de22222" version="3">获得&lt;LSTag Type="Spell" Tooltip="CTarget_Smite_Oathbroken"&gt;破誓斩&lt;/LSTag&gt;。</content>
+<content contentuid="h940c3156gad0fg4a92g8573gff26b0433333" version="1">破誓斩</content>
+<content contentuid="he9150fbcg1b55g49aegaa3egc4717c944444" version="2">以死灵之怒粉碎目标的心智，使其陷入&lt;LSTag Type="Status" Tooltip="SPITEFUL_SUFFERING_1"&gt;恶意折磨&lt;/LSTag&gt;。此动作的攻击检定始终具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;若以尸体为目标，则会立即召唤一名暗影仆从，持续至当前战斗遭遇结束。</content>
+<content contentuid="h940c3156gad0fg4a92g8573gff26b0455555" version="1">破誓斩</content>
+<content contentuid="he9150fbcg1b55g49aegaa3egc4717c966666" version="2">以死灵之怒粉碎目标的心智，使其陷入&lt;LSTag Type="Status" Tooltip="SPITEFUL_SUFFERING_1"&gt;恶意折磨&lt;/LSTag&gt;。</content>
+<content contentuid="h5b946111g68b0g402dg8509g7e0582a72f04" version="1">破誓斩：重击</content>
+<content contentuid="fe6f4159abae42539029e284001enametyrant" version="3">暴君之怒</content>
+<content contentuid="fe6f4159abae42539029e284001d12detyrant" version="3">获得&lt;LSTag Type="Spell" Tooltip="CTarget_Smite_Tyrant"&gt;暴君斩&lt;/LSTag&gt;。</content>
+<content contentuid="h940c3156gad0fg4a92g8573gff26b04tyrant" version="1">暴君斩</content>
+<content contentuid="he9150fbcg1b55g49aegaa3egc4717c9tyrant" version="2">迫使目标跪倒在你脚下并&lt;LSTag Type="Status" Tooltip="COMMAND_GROVEL"&gt;匍匐&lt;/LSTag&gt;。此动作的检定始终具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h940c3156gad0fg4a92g8573gffreacttyrant" version="1">暴君斩</content>
+<content contentuid="he9150fbcg1b55g49aegaa3egc4reacttyrant" version="2">迫使目标跪倒在你脚下并&lt;LSTag Type="Status" Tooltip="COMMAND_GROVEL"&gt;匍匐&lt;/LSTag&gt;。</content>
+<content contentuid="h5b946111g68b0g402dg8509g7e0582atyrant" version="1">暴君斩：重击</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00011" version="3">致盲斩</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000k" version="3">获得&lt;LSTag Type="Spell" Tooltip="CTarget_Smite_Blinding"&gt;致盲斩&lt;/LSTag&gt;。</content>
+<content contentuid="h8a44e5a9g1396g471fgb4afgbb351beefb55" version="2">致盲斩</content>
+<content contentuid="hec1e0a79g535cg42a8gb247ga676b74f3657" version="7">唤起一道神圣强光，使目标陷入&lt;LSTag Type="Status" Tooltip="BLINDING_SMITE_BLINDED"&gt;目盲&lt;/LSTag&gt;状态。</content>
+<content contentuid="he3a71986g5883g47abga640gef19f5cc42bc" version="1">致盲斩:重击</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00012" version="3">印记斩</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000l" version="3">获得&lt;LSTag Type="Spell" Tooltip="CTarget_Smite_Branding"&gt;印记斩&lt;/LSTag&gt;。</content>
+<content contentuid="h8df46bbbg30b8g491ag835dg009666ed95df" version="1">印记斩</content>
+<content contentuid="hf44d4aedgce78g4700gb024gfc7d53df20c2" version="3">以献祭之印烙印目标，使其无法使用&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;。</content>
+<content contentuid="h4014f0eagc865g4cebgb21dg68127e7e1b65" version="1">印记斩</content>
+<content contentuid="hf9e96185ge2c2g4f53g9fe4g6f76595c1747" version="2">受影响的生物无法使用&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;。</content>
+<content contentuid="he3f6059cgb449g4675gae5agf8637b8f7432" version="1">印记斩：重击</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00013" version="3">炽焰斩</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000m" version="3">获得&lt;LSTag Type="Spell" Tooltip="CTarget_Smite_Searing"&gt;炽焰斩&lt;/LSTag&gt;。</content>
+<content contentuid="h34f9400ag765dg4854ga064g934f247033b5" version="1">炽焰斩</content>
+<content contentuid="h322c23a7g6c1ag4ad9g8b8dgd7ae4c194acf" version="4">用神圣火焰包裹目标，使其陷入&lt;LSTag Type="Status" Tooltip="SEARING_SMITE"&gt;灼烧&lt;/LSTag&gt;状态。</content>
+<content contentuid="ha8eb8677g44ceg4252gbcc7gb4dc6fa872d9" version="1">炽焰</content>
+<content contentuid="hee69a6b8gcc7dg4bebg9b40gf7a2336c41fd" version="3">受影响的生物每回合受到[1]。</content>
+<content contentuid="h4ffd404agcb0cg4b4egb6b6g359d86f797ee" version="1">炽焰斩: 重击</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00014" version="3">惊惧斩</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000n" version="3">获得&lt;LSTag Type="Spell" Tooltip="CTarget_StaggeringSmite"&gt;惊惧斩&lt;/LSTag&gt;。</content>
+<content contentuid="hfded7aacg619dg46f2gb05ag9cb1277cf737" version="2">惊惧斩</content>
+<content contentuid="heebc23deg28bbg4929g8253g4c1091c49dfe" version="5">粉碎目标的意志，使其陷入&lt;LSTag Type="Status" Tooltip="STAGGERING_SMITE"&gt;惊惧&lt;/LSTag&gt;状态。</content>
+<content contentuid="h29429dfdge33fg4fbfgafb2g4df2bccf23b3" version="2">惊惧斩</content>
+<content contentuid="h342e4f42g1648g4482g9067gd41718d6f711" version="3">受影响的生物进行&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="hd6bd51d3gcabag4a8dga2ccg7a6c696e9805" version="1">惊惧斩：重击</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00015" version="3">雷鸣斩</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000o" version="3">获得&lt;LSTag Type="Spell" Tooltip="CTarget_Smite_Thunderous"&gt;雷鸣斩&lt;/LSTag&gt;。</content>
+<content contentuid="hc501c354g0acfg4cf2ga8a8g68a571de054a" version="1">雷鸣斩</content>
+<content contentuid="hb828b89bg758eg4ed1gac15g20c3efb94d9b" version="2">将目标推至极限，迫使其向后移动[1]并将其击倒至&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;状态。</content>
+<content contentuid="h502a4082gc715g497cg85efgf95c990a3689" version="1">雷鸣斩: 重击</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00016" version="3">激愤斩</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000p" version="3">获得&lt;LSTag Type="Spell" Tooltip="CTarget_Smite_Wrathful"&gt;激愤斩&lt;/LSTag&gt;。</content>
+<content contentuid="h9c4f50ecg9696g4163gb993gacf6212e1d1c" version="1">激愤斩</content>
+<content contentuid="h3cc84672g37a4g48aegb70eg881a98f6231c" version="4">摧毁目标的信心，使其陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;状态。</content>
+<content contentuid="hf9bc66c0ge547g45b9g8c82gea3af1490fda" version="1">激愤斩: 重击</content>
+<content contentuid="fe6f4159abae42539029e28400120938489fd" version="3">受祝击</content>
+<content contentuid="fe6f4159abae42539029e28400149r99gdf9f" version="3">当你使用斩击进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，检定获得+20加值。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">OATH OF THE ANCIENTS</content>
+<content contentuid="h2a7352eag799cg44afgaf7cg1ad3e9fbbf42" version="1">古贤守卫</content>
+<content contentuid="h7bd98082g8d1cg49b7gbdd9g5d45924e8d01" version="1">作为生命与光明的守护者，你将誓约系于自然那静默而坚韧的力量。在希望顽强生长之处，在黑暗被时光逐渐磨蚀之地，你的光芒便如灯塔般闪耀，昭示着希望与繁荣。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a8af6ad54" version="1">远古审判</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330e4d6asdf" version="3">对精类的生物进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或造成伤害时，检定具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。每回合一次，当你对妖精敌人造成击杀时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="WarPriestActionPoint"&gt;圣武士斩击&lt;/LSTag&gt;的充能。</content>
+<content contentuid="hbab5946eg8740g4466g98a2g004ef00cfba3" version="1">治愈光辉</content>
+<content contentuid="h7792b966gf7b8g4a36g82a7g8357ae633290" version="3">为你自身及[1]范围内的所有盟友恢复[2]。当此状态结束时，再次恢复[2]。</content>
+<content contentuid="hbab5946eg8740g4466g98a2g004ef00cfba4" version="1">治愈光辉</content>
+<content contentuid="h7792b966gf7b8g4a36g82a7g8357ae633291" version="3">为你自身及[1]范围内的所有盟友恢复[2]。</content>
+<content contentuid="hd545e2f3g7d65g45ceg8e98g644247ca9ca2" version="1">治愈光辉</content>
+<content contentuid="heea9b291g431dg4608g8c6dgdf159e2b35e7" version="3">受影响的生物在此状态结束时，会自动再次施放&lt;LSTag Type="Spell" Tooltip="Shout_HealingRadiance"&gt;治愈光辉&lt;/LSTag&gt;。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a8af6a35a" version="1">束缚光辉</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330e4dd5c0d" version="3">使一名敌人陷入&lt;LSTag Type="Status" Tooltip="NATURES_WRATH"&gt;束缚&lt;/LSTag&gt;状态，无法移动。对其的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。其所有基于敏捷的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;均具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="hae3bd4a6g45c4g4239g8651g4654829d3821" version="1">束缚光辉</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad22d3d6d584" version="1">抚慰光辉</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1336d6668458" version="3">你的&lt;LSTag Type="Spell" Tooltip="Shout_HealingRadiance"&gt;治愈光辉&lt;/LSTag&gt;现在同时具有&lt;LSTag Type="Spell" Tooltip="Target_LesserRestoration"&gt;次级复原术&lt;/LSTag&gt;的效果。目标在抵抗&lt;LSTag Type="Spell" Tooltip="Target_NaturesWrath"&gt;束缚光辉&lt;/LSTag&gt;时，其&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="hdf505853g3437g496dg8732gf741d6ae1ebb" version="1">驱散无信者</content>
+<content contentuid="h0c6caa26gbea1g4841g8ad9g816bac6717c7" version="2">对附近的敌人施加&lt;LSTag Type="Status" Tooltip="TURNED"&gt;驱散&lt;/LSTag&gt;效果，并在过程中对其造成伤害。受影响的敌人将被迫逃离，无法靠近你。精类生物在此动作中受到的伤害加倍。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a8af6a851" version="1">誓言延展</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330e4dasdf5" version="3">你的&lt;LSTag Type="Spell" Tooltip="Shout_HealingRadiance"&gt;治愈光辉&lt;/LSTag&gt;的作用范围翻倍。此外，&lt;LSTag Type="Spell" Tooltip="Target_NaturesWrath"&gt;束缚光辉&lt;/LSTag&gt;现在可选择最多三个目标。</content>
+<content contentuid="hd8ffaca7g8aa7g4e02ga546g3592286387a8" version="2">守护灵光</content>
+<content contentuid="h3728832agb688g4081gad4eg7dcab2a79276" version="5">战斗中，你散发出一股灵光，使你和盟友在进行&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;时获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="hdfe1f27agb8e1g487cg88fdg8ca4b3c795fc" version="2">守护灵光</content>
+<content contentuid="hc3749f97g4b86g46e8g9f1bg8bd2293a8de0" version="4">受影响的生物释放一道覆盖[1]范围的灵光，使其自身及盟友在&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h5d27ac75g5b53g4844gba19g9c87ff56d98a" version="2">守护灵光</content>
+<content contentuid="hf20fdd4bg5dbcg4d9cg851cge25980a53bc0" version="4">在距离施加此状态的圣武士[1]范围内时，具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;进行&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a8a22d3f4" version="1">誓约守护者</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330e422d35f" version="3">你的&lt;LSTag Type="Spell" Tooltip="Shout_HealingRadiance"&gt;治愈光辉&lt;/LSTag&gt;现在提供&lt;LSTag Tooltip="Resistant"&gt;伤害抗性&lt;/LSTag&gt;，直至你再次施放该法术。当你对受你&lt;LSTag Type="Spell" Tooltip="Target_NaturesWrath"&gt;束缚光辉&lt;/LSTag&gt;影响的目标造成伤害时，所有伤害骰均以&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;掷出。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">OATH OF THE CROWNED PHOENIX</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb27081e8db2" version="2">加冕凤凰</content>
+<content contentuid="hb0043457gfdd6g470agbfd6g6594b92ca488" version="2">你与那象征意志的不灭之焰紧密相连，纵使跌落亦能重生不屈。每一次失败都化作星火，昭示着即便身陷灰烬，火焰之志亦将永存。</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb2708100001" version="2">加冕审判</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb270810000a" version="2">对异怪类型的生物进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或造成伤害时，检定具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。每回合一次，当你对异怪敌人造成击杀时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="WarPriestActionPoint"&gt;圣武士斩击&lt;/LSTag&gt;的充能。</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb27081000a1" version="2">凤凰降临</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb27081000aa" version="2">传送到你可见的区域，用灼热的烈焰灼烧[1]范围内的所有生物。</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb27081000b1" version="2">炽焰庇护</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb27081000ba" version="2">当一名位于你[1]范围内的盟友即将受到伤害时，你可以承受等于你等级四倍的火焰伤害，为其恢复等量生命值，并在此过程中与该盟友交换位置。该盟友的生命值必须低于其最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;的一半。</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb2708100002" version="2">向阳而生</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb270810000b" version="2">使用&lt;LSTag Type="Spell" Tooltip="Target_PhoenixLanding"&gt;凤凰降临&lt;/LSTag&gt;或&lt;LSTag Type="Spell" Tooltip="Target_SearingProtection"&gt;炽焰庇护&lt;/LSTag&gt;会使你获得持续三回合的&lt;LSTag Type="Status" Tooltip="SUNSCORCHED"&gt;烈阳灼烧&lt;/LSTag&gt;状态。此外，你还将获得对火焰伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb27081000s2" version="2">烈阳灼烧</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb27081000sb" version="2">受影响的生物每缺失10%的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;，其造成的伤害额外增加[1]。</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb2708100003" version="2">驱散异怪</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb270810000c" version="2">对附近的敌人施加&lt;LSTag Type="Status" Tooltip="TURNED"&gt;驱退&lt;/LSTag&gt;效果，并在过程中对其造成伤害。受影响的敌人将被迫逃离，无法靠近你。异怪类生物在此动作中受到的伤害加倍。</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb2708100004" version="2">焦土领域</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb270810000d" version="2">当&lt;LSTag Type="Status" Tooltip="SUNSCORCHED"&gt;烈阳灼烧&lt;/LSTag&gt;状态生效时，你可以使用&lt;LSTag Type="Spell" Tooltip="Target_Fly"&gt;飞行&lt;/LSTag&gt;，并且对被火焰吞噬的生物进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，你还将获得对火焰伤害的&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb2708100005" version="2">余烬灵光</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb270810000e" version="2">战斗中，你散发出一股灵光，使敌人受到&lt;LSTag Type="Status" Tooltip="SEARING_SMITE"&gt;炽焰&lt;/LSTag&gt;效果，并使你的盟友获得&lt;LSTag Type="Status" Tooltip="WARDING_BOND"&gt;守护之链&lt;/LSTag&gt;的效果。</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb27081000s5" version="2">余烬灵光</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb27081000se" version="2">受影响的生物会对其周围[1]范围内的所有敌人施加&lt;LSTag Type="Status" Tooltip="SEARING_SMITE"&gt;炽焰&lt;/LSTag&gt;效果，并使其盟友获得&lt;LSTag Type="Status" Tooltip="WARDING_BOND"&gt;守护之链&lt;/LSTag&gt;的效果。</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb2708100006" version="2">浴火重生</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb270810000f" version="2">当你于一场战斗中首次&lt;LSTag Type="Status" Tooltip="DOWNED"&gt;倒地&lt;/LSTag&gt;时，你会立即恢复全部&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;，并引发一次无法控制的爆炸，同时获得&lt;LSTag Type="Status" Tooltip="SUNSCORCHED"&gt;烈阳灼烧&lt;/LSTag&gt;状态，持续三回合。以这种方式从倒地状态恢复后，你保留你的&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;和&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb27081000s6" version="2">重生</content>
+<content contentuid="hf8d923abg2aeeg446agac9dgbb27081000sf" version="2">受影响的生物必须进行一次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;，才能再次触发自我复活效果。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">OATH OF DEVOTION</content>
+<content contentuid="h07d494ebg069ag42a7g8fdfge1cb3672bac5" version="1">虔诚奉献</content>
+<content contentuid="h238b6cb3gdff0g4151gbd79g2af569925479" version="1">你乃行走于世的誓约化身。剑锋坚定，意志不屈——你是真理的灯塔，面对迫近的黑暗亦不知何为动摇。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a8afasdfd" version="1">神圣审判</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330e4dwerdd" version="3">对邪魔类型的生物进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或造成伤害时，检定具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。每回合一次，当你对邪魔敌人造成击杀时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="WarPriestActionPoint"&gt;圣武士斩击&lt;/LSTag&gt;的充能。</content>
+<content contentuid="h98a22f43g54dag44e2g813fg114101b546c2" version="1">神圣叱责</content>
+<content contentuid="h43b9bd02g20f5g4734gb8d4g27f829d90ec8" version="2">为你自身或一名盟友赋予复仇光环，任何以近战攻击伤害该目标的生物都会受到三层&lt;LSTag Type="Status" Tooltip="MAG_RADIANT_RADIATING_ORB"&gt;光耀法球&lt;/LSTag&gt;状态效果。</content>
+<content contentuid="hbd2a51fag6d82g42b9g8b23g2d9f01ee3069" version="1">神圣叱责</content>
+<content contentuid="h21e0c285g77d7g4573g8b55gfb72243328a1" version="1">受影响的生物受到复仇光环的保护。&lt;br&gt;&lt;br&gt;攻击者在以近战攻击伤害该生物时，会受到三层&lt;LSTag Type="Status" Tooltip="MAG_RADIANT_RADIATING_ORB"&gt;光耀法球&lt;/LSTag&gt;状态效果。</content>
+<content contentuid="h15927ab8ga1f6g48dcga9abgfae62d3dff49" version="1">神圣武器</content>
+<content contentuid="ha966a6f3g23bdg4601ga9a9g19aef4128526" version="2">用神圣光辉照亮你的武器。它将有更高的命中几率，并在[1]范围内发出明亮的光芒。</content>
+<content contentuid="h4ac2da0fgc744g47c7gabb3gdaca2aed57cf" version="1">神圣武器</content>
+<content contentuid="h35572396g0398g4fa5g9a19ga44db89fe53f" version="1">受影响的武器在进行&lt;LSTag Tooltip="AbilityModifier"&gt;攻击检定&lt;/LSTag&gt;时，可加上持有者的&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;。该武器变为魔法武器，并在[1]范围内散发出明亮的光辉。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gasd2f1s2df15" version="1">神圣誓约</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dgsd4f6s4df484" version="3">施放&lt;LSTag Type="Spell" Tooltip="Target_HolyRebuke"&gt;神圣叱责&lt;/LSTag&gt;时，额外选择两个目标。此外，使用你的&lt;LSTag Type="Spell" Tooltip="Shout_SacredWeapon"&gt;神圣武器&lt;/LSTag&gt;造成伤害时，会恢复你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;，恢复量等于你的&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;。</content>
+<content contentuid="hb27de5a4g2331g490cgbbd5g86200d758e5e" version="1">驱散不洁</content>
+<content contentuid="h3961da1bg0e72g49a3gb0c0g2e5d38ac39ba" version="3">对附近的敌人施加&lt;LSTag Type="Status" Tooltip="TURNED"&gt;驱退&lt;/LSTag&gt;效果，并在过程中对其造成伤害。受影响的敌人将被迫逃离，无法靠近你。异怪类生物在此动作中受到的伤害加倍。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a8afsdfs1" version="1">光辉反射</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1asdf4dasdf5" version="3">当&lt;LSTag Type="Spell" Tooltip="Target_HolyRebuke"&gt;神圣叱责&lt;/LSTag&gt;生效期间受到伤害时，你的攻击者会受到[1]。此外，你的&lt;LSTag Type="Spell" Tooltip="Shout_SacredWeapon"&gt;神圣武器&lt;/LSTag&gt;在造成伤害时，现在会使目标获得一层&lt;LSTag Type="Status" Tooltip="MAG_RADIANT_RADIATING_ORB"&gt;光耀法球&lt;/LSTag&gt;状态效果。</content>
+<content contentuid="ha12ebad1gfaf7g4b82g827fg125b781e62a7" version="2">勇气灵光</content>
+<content contentuid="h6dc7d859g0635g4fc0gabbfg80e4218d0c89" version="4">在战斗中释放一道覆盖[1]范围的灵光，使你自身及盟友获得&lt;LSTag Type="Status" Tooltip="HEROISM"&gt;英雄气概&lt;/LSTag&gt;，以及对所有恐惧类状态效果的&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="h619c3982ga449g4c32gbd32g7259e2bdac53" version="2">勇气灵光</content>
+<content contentuid="h2d139c7bgeb89g44cbgaed4g688c42570f41" version="5">受影响的生物释放一道覆盖[1]范围的灵光，使其自身及盟友获得&lt;LSTag Type="Status" Tooltip="HEROISM"&gt;英雄气概&lt;/LSTag&gt;，以及对所有恐惧类状态效果的&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="hac89c8ceg3aaag4f93ga5bfg52a93dc45905" version="2">勇气灵光</content>
+<content contentuid="h883a2333g00cag41c3gbc95g563f6c765164" version="4">在距离施加此状态的圣武士[1]范围内时，获得&lt;LSTag Type="Status" Tooltip="HEROISM"&gt;英雄气概&lt;/LSTag&gt;，以及对所有恐惧类状态效果的&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad22d3d1f1d5" version="1">纯粹光辉</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg136s6d5f4d54" version="3">当你对带有&lt;LSTag Type="Status" Tooltip="MAG_RADIANT_RADIATING_ORB"&gt;光耀法球&lt;/LSTag&gt;状态效果的生物进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，检定具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，并额外造成[1]。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">OATH OF VENGEANCE</content>
+<content contentuid="h83972695g2797g49bdg8e3bga526a352143d" version="1">复仇骑士</content>
+<content contentuid="h573bd5d7g78ccg467cga56dg4392c97ad6ba" version="1">你是正义那锯齿般的锋刃——毫不妥协、无情而冷峻，是复仇的化身，只为那些呼求正义之人而活。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a8afsdf98" version="1">正义审判</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330e4derere" version="3">对不死生物类型的生物进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或造成伤害时，检定具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。每回合一次，当你对不死生物敌人造成击杀时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="WarPriestActionPoint"&gt;圣武士斩击&lt;/LSTag&gt;的充能。</content>
+<content contentuid="hcf1bdf5bg6399g4460g881fg174d780e68c0" version="1">检察官的威能</content>
+<content contentuid="h0f21e528gda66g4bb7g988cg9039f7eaa2a6" version="2">为自身或一名盟友的武器注入能量，使其攻击额外造成[1]，并可能使敌人陷入持续1回合的&lt;LSTag Type="Status" Tooltip="DAZED"&gt;眩晕&lt;/LSTag&gt;状态。</content>
+<content contentuid="h0af19e18g2a2dg4907ga5e0g8bb939887b84" version="1">检察官的威能</content>
+<content contentuid="h64863ad5gd1acg47eegbca9g9fe7aeac4b7f" version="1">受影响生物的武器攻击额外造成[1]，并且有几率使目标陷入&lt;LSTag Type="Status" Tooltip="DAZED"&gt;眩晕&lt;/LSTag&gt;状态，持续1回合。</content>
+<content contentuid="h223d26fcg98feg43d7gbf4bg2ba7317cb6d4" version="1">破胆斥喝</content>
+<content contentuid="h05f4d72eg41c6g4570g8acdg4c3ec6779276" version="6">使一名敌人陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;状态。</content>
+<content contentuid="hb27de5a4g2331g490cgbbd5g86sd2f5d6f58" version="1">神圣指令</content>
+<content contentuid="h3961da1bg0e72g49a3gb0c0g2e5sdf56d8f7" version="3">每场战斗遭遇中，你可以将&lt;LSTag Type="Spell" Tooltip="Target_AbjureEnemy"&gt;破胆斥喝&lt;/LSTag&gt;或&lt;LSTag Type="Spell" Tooltip="Target_InquisitorsMight"&gt;检察官的威能&lt;/LSTag&gt;作为免费动作施放。在非战斗状态下，这些法术可以免费施放。</content>
+<content contentuid="hb27de5a4g2331g490cgbbd5g86200d7asdf9" version="1">驱散亡魂</content>
+<content contentuid="h3961da1bg0e72g49a3gb0c0g2e5d38a234dd" version="3">对附近的敌人施加&lt;LSTag Type="Status" Tooltip="TURNED"&gt;驱退&lt;/LSTag&gt;效果，并在过程中对其造成伤害。受影响的敌人将被迫逃离，无法靠近你。异怪类生物在此动作中受到的伤害加倍。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gaasdfafsdfs1" version="1">斥退弱者</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1sdfsddasdf5" version="3">当你对受到&lt;LSTag Type="Spell" Tooltip="Target_AbjureEnemy"&gt;破胆斥喝&lt;/LSTag&gt;影响的目标造成伤害时，伤害骰检定具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，&lt;LSTag Type="Spell" Tooltip="Target_InquisitorsMight"&gt;检察官的威能&lt;/LSTag&gt;还会使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有优势。</content>
+<content contentuid="hce5530e4g3326g4a39ga467gf5d023c89bcd" version="2">防卫灵光</content>
+<content contentuid="h7b194af9ge1fbg47b4g95ebg4b5d0eebb313" version="9">在战斗中，释放一道覆盖[1]范围的灵光，使你自身及盟友获得对法术伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="hd2abbfe7g0d50g4bbega5bdg8d1977439ff6" version="2">防卫灵光</content>
+<content contentuid="hbffabd18gf3d3g40b5gbfd1gc6d5bcb7c11e" version="5">受影响的生物释放一道覆盖[1]范围的灵光，使其自身及盟友获得对法术伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="ha87fa9dbg5e60g4a75ga11bgba1fb919d196" version="2">防卫灵光</content>
+<content contentuid="h32aa4439g4e6eg4398gb2f1g160c7ceab346" version="6">在距离施加此状态的圣武士[1]范围内时，获得对法术伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a822d3f45" version="1">我即复仇</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330e4ss6d85" version="3">每场战斗一次，爆发神圣怒火。你的武器攻击额外造成[1]，持续三回合，并且你进行的所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a8af00001" version="1">复仇之相</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330e4a0000a" version="3">爆发神圣怒火。你的武器攻击额外造成[1]，并且所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a8af000z1" version="1">复仇之相</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330e4a000za" version="3">受影响的生物已爆发神圣怒火。其武器攻击额外造成[1]，并且所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">OATHBREAKER</content>
+<content contentuid="ha612b54dg48c5g45cegbe8fg273c791e5a41" version="1">奴役生物</content>
+<content contentuid="h7c01bf17g01deg4907gb001g8280ca511db6" version="3">运用你破碎誓约的力量控制一个敌对生物，驱使其攻击自己的盟友。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Passive" Tooltip="Fatal_Encounter"&gt;致命遭遇&lt;/LSTag&gt;无法被驯服。</content>
+<content contentuid="hb02ee372ga5eag4cb9g98eegdf84c040f8f1" version="1">被奴役</content>
+<content contentuid="hd7ff90f2gdbe7g475aga57ege03e858ceb9f" version="1">受影响的生物意志已被背誓者扭曲，会不分青红皂白地攻击其盟友。</content>
+<content contentuid="hbe9433acg21f7g450fg8e4dg52d76d77c680" version="1">恶意折磨</content>
+<content contentuid="hd646ac32g6ba7g4baagb3beg2ddef1a43dac" version="2">以恶意满满的怨愤猛攻目标，使其内心充满压迫性的恐惧。所有对其发起的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;均以&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;进行。当目标死亡时，其恐惧将化作一道阴影，听从你的号令。&lt;br&gt;&lt;br&gt;若以此能力瞄准一具尸体，则会立即召唤一名阴影仆从，效力至当前战斗遭遇结束为止。</content>
+<content contentuid="h32f822f1g557fg4f77g9e90gbe3d36acc9eb" version="1">恶意折磨</content>
+<content contentuid="h058b7513g6ddcg4f92gafc7gd608373e8c13" version="1">受影响的生物陷入强烈的压迫性恐惧之中。所有对其发起的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;均以&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;进行。当该生物死亡时，其恐惧将化作一道阴影，效忠于施加此状态的角色。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a8afasdfs" version="1">凶残谴责</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330e4d2398u" version="3">击杀目标后，你对其施加一道可怕的诅咒，将其心智击碎成碎片并囚禁于你所装备的武器中，使你额外造成[1]。只要其心智仍被困于你的武器中，使用该武器造成伤害时可能会使其他生物陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;状态。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a82422545" version="1">凶残谴责</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330asd66987" version="3">受影响的生物使用主手武器攻击时额外造成[1]，并在造成伤害时可能使其他生物陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;状态。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a82415d56" version="1">凶残谴责</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330asdf8584" version="3">受影响的武器额外造成[1]，并在造成伤害时可能使其他生物陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;状态。</content>
+<content contentuid="hb27de5a4g2331g490cgbbd5g86200d79a878" version="1">驱散生者</content>
+<content contentuid="h3961da1bg0e72g49a3gb0c0g2e5d38aasdf5" version="3">使你周围[1]范围内的所有敌人陷入&lt;LSTag Type="Status" Tooltip="SPITEFUL_SUFFERING_1"&gt;恶意折磨&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;此外，你周围[1]范围内的所有尸体将立即被唤起，成为阴影仆从，效力至当前战斗遭遇结束为止。</content>
+<content contentuid="heb5cd4e1g2b8bg4fd7ga15bgc13cbd621245" version="1">吸取生命</content>
+<content contentuid="hfedc0248gd215g47d3gbeaag829f4db66858" version="3">吸取你选择的目标的生命精华。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gaasdfafasdfa" version="1">残酷奴役</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1sdfsdddfsdd" version="3">被&lt;LSTag Type="Status" Tooltip="UNHOLY_SUBJUGATION"&gt;奴役&lt;/LSTag&gt;的敌人在对其他生物造成伤害时，造成的伤害为该伤害类型的最高值。</content>
+<content contentuid="h927a9140g56d3g460fg9314g40fbd232b361" version="2">仇恨灵光</content>
+<content contentuid="h0c2bc9a2g8e6bg4550ga8b9gfba7b2e8462d" version="7">战斗中，你散发出一股灵光，使你自己、处于&lt;LSTag Type="Status" Tooltip="UNHOLY_SUBJUGATION"&gt;被奴役&lt;/LSTag&gt;状态的生物以及所有友方不死生物获得对所有造成伤害的加值。</content>
+<content contentuid="h8aa4cdf9ga9e7g46d5gb7a1gb32901defe3c" version="2">仇恨灵光</content>
+<content contentuid="h1b60bee0geb62g4184ga679g1e7f6de42926" version="3">受影响的生物释放一道覆盖[1]范围的灵光，使其自身、&lt;LSTag Type="Status" Tooltip="UNHOLY_SUBJUGATION"&gt;被奴役&lt;/LSTag&gt;的生物以及附近的不死生物盟友造成的伤害额外增加[2]。</content>
+<content contentuid="hfa4ad8dfge9efg4f7fg8bc2g664c49a83964" version="2">仇恨灵光</content>
+<content contentuid="hb90cac90gf224g4f5dg85aeg85fb08a983d9" version="3">在距离施加此状态的圣武士[1]范围内时，造成的伤害额外增加[2]。</content>
+<content contentuid="h298b9a29g5657g4aa9gaad6gad3a8af1a141" version="1">破誓之巅</content>
+<content contentuid="hb2400634gf3e4g46f1gb93dg1330e4asd141" version="3">使生物陷入&lt;LSTag Type="Status" Tooltip="SPITEFUL_SUFFERING_1"&gt;恶意折磨&lt;/LSTag&gt;状态时，现在还会使其&lt;LSTag Type="Status" Tooltip="FEARED"&gt;恐惧&lt;/LSTag&gt;一回合。</content>
+<content contentuid="05ba80fa2f9c43a3b2da424d8e82080b00000" version="1">暴君</content>
+<content contentuid="05ba80fa2f9c43a3b2da424d8e82080bzzzzz" version="1">畏惧之中，方能臣服。在绝对的威权下，弱者早被肃清，桀骜之人也只能低头从事。</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee200001" version="1">暴君裁决</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee20000a" version="3">当你对受益于&lt;LSTag Type="Status" Tooltip="LOCKDOWN_CONDITION"&gt;压制免疫&lt;/LSTag&gt;的生物进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;或造成伤害时，掷骰具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。每回合一次，当你击杀一个受益于压制免疫的敌人时，恢复一层&lt;LSTag Type="ActionResource" Tooltip="WarPriestActionPoint"&gt;圣武士斩击&lt;/LSTag&gt;充能。</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee2000z1" version="1">统御攫握</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee2000za" version="3">以你支配性的意志命令一个敌对生物。对&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;生物使用时，此动作的检定具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="hfec496d6g4fd4g44f9g80f4ge01f6bbgrasp" version="2">统御攫握：靠近</content>
+<content contentuid="h864f6f10gdc36g46a7g8dc4gf58decagrasp" version="2">统御攫握：丢弃</content>
+<content contentuid="ha3578590gf6f5g48d3gafe0g8753a56grasp" version="2">统御攫握：逃离</content>
+<content contentuid="h688e52f7g7c0cg4e72ga96fg0a5af0bgrasp" version="2">统御攫握：匍匐</content>
+<content contentuid="he94ac9a1g3bf8g4d3dg8665g15b7364grasp" version="2">统御攫握：静止</content>
+<content contentuid="hbe9433acg21f7g450fg8e4dg52d76d7reign" version="1">恐惧统治</content>
+<content contentuid="hd646ac32g6ba7g4baagb3beg2ddef1areign" version="2">将你征服性的意志强加于附近所有敌人，使其陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;。</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee200002" version="1">拜服于我</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee20000b" version="1">每回合一次，当你使用&lt;LSTag Type="Spell" Tooltip="CTarget_Smite_Tyrant"&gt;暴君斩&lt;/LSTag&gt;后，你周围[1]范围内陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;的敌人可能&lt;LSTag Type="Status" Tooltip="COMMAND_GROVEL"&gt;匍匐&lt;/LSTag&gt;一回合。</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee200003" version="1">驱叛逐逆</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee20000c" version="1">&lt;LSTag Type="Status" Tooltip="TURNED"&gt;驱散&lt;/LSTag&gt;附近敌人，并在过程中对其造成伤害。它们会被迫逃离且无法接近你。受益于&lt;LSTag Type="Status" Tooltip="LOCKDOWN_CONDITION"&gt;压制免疫&lt;/LSTag&gt;的生物会受到此动作两倍的伤害。</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee200004" version="1">恐惧升级</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee20000d" version="1">对&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;敌人造成伤害时，可能使其陷入一回合的&lt;LSTag Type="Status" Tooltip="FEARED"&gt;惊恐&lt;/LSTag&gt;。</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee200005" version="1">征服气场</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee20000e" version="5">战斗中，你会散发一道灵光，使[1]范围内的敌人陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;。</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee2000z5" version="2">征服气场</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee2000ze" version="4">受影响生物正在散发灵光，使其周围[1]范围内的敌人陷入&lt;LSTag Type="Status" Tooltip="FRIGHTENED"&gt;恐慌&lt;/LSTag&gt;。</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee200006" version="1">暴君之拳</content>
+<content contentuid="acb55f4f68334da6s574wdf96s87fee20000f" version="1">每回合一次，当你用&lt;LSTag Type="Spell" Tooltip="CTarget_Smite_Tyrant"&gt;暴君斩&lt;/LSTag&gt;对另一个生物造成伤害后，你召唤一只巨大的班恩之拳。你的回合结束时，此拳将坠落，对其下方的任何生物造成巨额伤害。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e00007" version="3">精进裁决</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e0000g" version="3">怀着崭新的决心，你屹立为信念的壁垒。&lt;br&gt;而狂暴的黑暗，始终在悬崖边缘徘徊。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">PASSIVES</content>
+<content contentuid="fe6f4159abae42539029e284001d12de2a621" version="3">赎罪</content>
+<content contentuid="fe6f4159abae42539029e284001d12de6a954" version="3">当你消耗一次&lt;LSTag Type="ActionResource" Tooltip="ChannelOath"&gt;引导誓言&lt;/LSTag&gt;或&lt;LSTag Type="ActionResource" Tooltip="WarPriestActionPoint"&gt;圣武士斩击&lt;/LSTag&gt;充能时，有33%的几率恢复一点另一种资源。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de659aa" version="3">关键誓言</content>
+<content contentuid="fe6f4159abae42539029e284001d12desdf64" version="3">每回合一次，当你掷出&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，立即恢复一次&lt;LSTag Type="ActionResource" Tooltip="ChannelOath"&gt;引导誓言&lt;/LSTag&gt;充能。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00009" version="3">死亡判决</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000i" version="3">在每回合开始时，你有33%的几率恢复一点&lt;LSTag Type="ActionResource" Tooltip="WarPriestActionPoint"&gt;圣武士斩击&lt;/LSTag&gt;充能。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00001" version="3">神佑</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000a" version="3">获得对毒素与黯蚀伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。每回合一次，当你对敌人造成击杀时，恢复+1d6点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;，并乘以你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00002" version="3">神圣复苏</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000b" version="3">在战斗中，每三回合恢复一次&lt;LSTag Type="ActionResource" Tooltip="WarPriestActionPoint"&gt;圣武士斩击&lt;/LSTag&gt;充能。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de000z2" version="3">神圣复苏</content>
+<content contentuid="fe6f4159abae42539029e284001d12de000zb" version="3">当此状态结束时，受影响的生物将恢复一次&lt;LSTag Type="ActionResource" Tooltip="WarPriestActionPoint"&gt;圣武士斩击&lt;/LSTag&gt;充能。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00003" version="3">神圣感知</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000c" version="3">对异怪、妖精、邪魔和不死生物进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00004" version="3">神圣庇护</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000d" version="3">受到伤害后，对该类伤害获得&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，持续三回合。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00005" version="3">神圣圣击</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000e" version="3">每回合一次，当你用斩击对另一个生物造成伤害时，神圣能量会在你周围爆发，治疗距离你[1]范围内的盟友。所恢复的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;数量随你斩击的强度而提升。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00006" version="3">神圣之怒</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000f" version="3">每回合一次，当你用斩击对另一个生物造成伤害时，获得持续三回合的&lt;LSTag Type="Status" Tooltip="DIVINE_FAVOR"&gt;神恩&lt;/LSTag&gt;与&lt;LSTag Type="Status" Tooltip="SHIELD_OF_FAITH"&gt;虔诚护盾&lt;/LSTag&gt;效果。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00007" version="3">无懈可击的灯塔</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000g" version="3">在战斗中，释放一道覆盖[1]范围的灵光，迫使敌人在攻击除你之外的任何目标时，其&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;承受-5的惩罚。此效果激活期间，你被视为优先目标。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00008" version="3">圣疗</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000h" version="3">消耗你的&lt;LSTag Type="ActionResource" Tooltip="ChannelOath"&gt;引导誓言&lt;/LSTag&gt;充能，使双手灌注神圣力量，以治疗目标或解除其大部分负面状态。</content>
+<content contentuid="h13826709gf888g4a58gbd2eg44c87eb0a527" version="1">圣疗：治疗</content>
+<content contentuid="hae864256g28abg4753gb730g8650d592e226" version="1">使双手灌注神圣力量，治疗一名目标。</content>
+<content contentuid="h84f7b18eg4548g4b9bg82b0gbe90954f66b5" version="1">圣疗：净化</content>
+<content contentuid="hc5c1a0dfgabe9g4c1bgbd8dg8cf1d148bf27" version="1">使双手灌注神圣力量，为一名生物解除大部分负面状态。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00018" version="3">引导誓言</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000r" version="3">消耗&lt;LSTag Type="ActionResource" Tooltip="ChannelOath"&gt;引导誓言&lt;/LSTag&gt;充能，以恢复&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h7d59230fg2bf7g436dgb436g08e0b4e64a84" version="3">引导誓言</content>
+<content contentuid="h55bbf5cbg00d0g4cc7gad26g80b943e6a848" version="3">消耗&lt;LSTag Type="ActionResource" Tooltip="ChannelOath"&gt;引导誓言&lt;/LSTag&gt;充能，以恢复&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h7d59230fg2bf7g436dgb436g08e0b4e64a85" version="3">初级引导誓言</content>
+<content contentuid="h55bbf5cbg00d0g4cc7gad26g80b943e6a845" version="3">消耗一次&lt;LSTag Type="ActionResource" Tooltip="ChannelOath"&gt;引导誓言&lt;/LSTag&gt;充能，恢复一个一级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h7d59230fg2bf7g436dgb436g08e0b4e64a86" version="3">中级引导誓言</content>
+<content contentuid="h55bbf5cbg00d0g4cc7gad26g80b943e6a846" version="3">消耗两次&lt;LSTag Type="ActionResource" Tooltip="ChannelOath"&gt;引导誓言&lt;/LSTag&gt;充能，恢复一个二级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h7d59230fg2bf7g436dgb436g08e0b4e64a87" version="3">高级引导誓言</content>
+<content contentuid="h55bbf5cbg00d0g4cc7gad26g80b943e6a847" version="3">消耗三次&lt;LSTag Type="ActionResource" Tooltip="ChannelOath"&gt;引导誓言&lt;/LSTag&gt;充能，恢复一个三级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de9s90s" version="3">誓言重铸</content>
+<content contentuid="fe6f4159abae42539029e284001d12deafioi" version="3">在战斗中，每三回合恢复一次&lt;LSTag Type="ActionResource" Tooltip="ChannelOath"&gt;引导誓言&lt;/LSTag&gt;充能。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de9s90f" version="3">誓言重铸</content>
+<content contentuid="fe6f4159abae42539029e284001d12deafiow" version="3">当此状态结束时，受影响的生物将恢复一次&lt;LSTag Type="ActionResource" Tooltip="ChannelOath"&gt;引导誓言&lt;/LSTag&gt;充能。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00010" version="3">信念准则</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000j" version="3">对异怪、精类、邪魔或不死生物造成伤害时，额外造成12点伤害。</content>
+<content contentuid="h3e63e6aag19b0g400agb559g2e125483261f" version="3">驱逐邪魔</content>
+<content contentuid="h90dc6c92g4bdag440cg8119g6a95df4567cf" version="3">所有与你距离[1]以内的敌人，在其回合开始时受到等同于你&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;的伤害。所造成的伤害类型会根据你选择的子职业而变化。</content>
+<content contentuid="h3e63e6aag19b0g400agb559g2e125489a321" version="3">辉光回响</content>
+<content contentuid="h90dc6c92g4bdag440cg8119g6a95df4adf44" version="3">使用法术治疗另一生物时，立即为你自身额外恢复等于你&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;乘以&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的生命值。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00017" version="3">制裁即正义</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000q" version="3">每回合一次，使用斩击法术击杀敌人后，恢复一次&lt;LSTag Type="ActionResource" Tooltip="ChannelOath"&gt;引导誓言&lt;/LSTag&gt;充能。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00019" version="3">坚毅迸发</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000s" version="3">每回合一次，使用斩击法术击杀敌人后，自动获得&lt;LSTag Type="Status" Tooltip="HEROISM"&gt;英雄气概&lt;/LSTag&gt;状态，持续三回合。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e2a623" version="3">坚毅决心</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116easdf9" version="3">受到的所有元素伤害减少，减少量等于你的&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;。</content>
+<content contentuid="fe6f4159abae42539029e284001d12de00020" version="3">圣洁威仪</content>
+<content contentuid="fe6f4159abae42539029e284001d12de0000t" version="3">在进行&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;时，获得等于你&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;的加值。</content>
+
+</contentList>

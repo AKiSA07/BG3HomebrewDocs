@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">ABILITY IMPROVEMENT</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00001" version="1">属性提升</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000a" version="4">选择两项&lt;LSTag Tooltip="Abilities"&gt;属性&lt;/LSTag&gt;，其数值各提升等同于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000a1" version="1">力量提升</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000a0" version="4">你的力量属性提升，提升的数值等于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000b1" version="1">敏捷提升</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000b0" version="4">你的敏捷属性提升，提升的数值等于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000c1" version="1">体质提升</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000c0" version="4">你的体质属性提升，提升的数值等于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000d1" version="1">智力提升</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000d0" version="4">你的智力属性提升，提升的数值等于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000e1" version="1">感知提升</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000e0" version="4">你的感知属性提升，提升的数值等于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000f1" version="1">魅力提升</content>
+<content contentuid="8a87461fd8dd4f5b9098dekkdke898ff000f0" version="4">你的魅力属性提升，提升的数值等于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">ACCORD OF THE ARCANE</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00002" version="1">奥术协定</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000b" version="4">学习两个你选择的&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;。此外，原本消耗&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;施放的戏法，可改为消耗&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;施放。此模式可随时切换。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000z2" version="1">奥术协定</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000zb" version="4">原本需要消耗一个&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;施放的戏法，现在可以改为消耗一个&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;来施放。此模式可随时切换。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">ALERT</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00003" version="1">警觉</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000c" version="3">你获得+8先攻加值，且不会&lt;LSTag Type="Status" Tooltip="SURPRISED"&gt;受惊&lt;/LSTag&gt;。战斗开始时，或你在&lt;LSTag Type="Status" Tooltip="FLANKED"&gt;受威胁&lt;/LSTag&gt;状态下开始回合时，立即执行&lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;疾走&lt;/LSTag&gt;与&lt;LSTag Type="Spell" Tooltip="Shout_Disengage"&gt;撤离&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">COMPOSED</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00004" version="1">运动健将</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000d" version="7">你的&lt;LSTag Type="Spell" Tooltip="Projectile_Jump"&gt;跳跃&lt;/LSTag&gt;距离翻倍。此外，你获得额外的&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">DEFENSIVE DUELLIST</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00005" version="2">冲锋</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000e" version="4">每回合一次，你可消耗一个&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;向附近敌人冲锋，并在过程中进行&lt;LSTag Type="Spell" Tooltip="Rush_Charger_Attack"&gt;冲锋：武器攻击&lt;/LSTag&gt;或&lt;LSTag Type="Spell" Tooltip="Rush_Charger_Push"&gt;冲锋：推击&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00055" version="2">冲锋：武器攻击</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000ee" version="4">冲向附近的敌人，对接触到的第一个敌人进行一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00555" version="2">冲锋：推击</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00eee" version="4">冲向附近的敌人，将接触到的第一个敌人&lt;LSTag Type="Spell" Tooltip="Target_Shove"&gt;推击&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">DUELLISTS INSTICT</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa2d1f2" version="2">职业专精：奇械师</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa6s8d5" version="4">从工匠被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00006" version="2">职业专精：野蛮人</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000f" version="4">从野蛮人被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00007" version="2">职业专精：吟游诗人</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000g" version="4">从吟游诗人被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00008" version="2">职业专精：牧师</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000h" version="4">从牧师被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00009" version="2">职业专精：德鲁伊</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000i" version="4">从德鲁伊被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00010" version="2">职业专精：战士</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000j" version="4">从战士被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00011" version="2">职业专精：武僧</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000k" version="4">从武僧被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00012" version="2">职业专精：圣武士</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000l" version="4">从圣武士被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00013" version="2">职业专精：游侠</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000m" version="4">从游侠被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00014" version="2">职业专精：游荡者</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000n" version="4">从游荡者被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00015" version="2">职业专精：术士</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000o" version="4">从术士被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00016" version="2">职业专精：邪术师</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000p" version="4">从邪术师被动技能列表中选择两项。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00017" version="2">职业专精：法师</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000q" version="4">从法师被动技能列表中选择两项。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">DUNESIS</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00018" version="2">沉着冷静</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000r" version="4">当你被敌人造成伤害时，可消耗&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;，为自己及周围盟友恢复1d6×&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。此外，当你成功对敌人进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，也可消耗反应，为目标周围的盟友（包括你）恢复&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00z18" version="2">重振镇定</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000zr" version="4">当你被敌人造成伤害时，为你自己及[1]范围内的所有盟友恢复生命值，数值为1d6乘以你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0zz18" version="2">精准镇定</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00zzr" version="4">当你对敌人成功进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，为该敌人[1]范围内的所有盟友（包括你自己）恢复生命值，数值为1d6乘以你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">DURABLE</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00019" version="2">防御式决斗</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000s" version="4">当你被攻击时，可免费将&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;加入&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;。随后，你可再消耗一次&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;对攻击者进行一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。此外，你获得额外的反应。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00z19" version="2">防御式决斗</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000zs" version="4">当被攻击时，将你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;加到你的&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;上。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0zz19" version="2">防御反击</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00zzs" version="4">在成功规避一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;后，立即对攻击者进行一次你自己的攻击检定。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">ELEMENTAL ADEPT</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00020" version="2">决斗者本能</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000t" version="4">双持武器时，你可消耗&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;进行副手攻击，且你发动的&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;会同时使用两把武器。&lt;br&gt;&lt;br&gt;此外，你获得3点&lt;LSTag Type="ActionResource" Tooltip="DualWield"&gt;决斗者充能&lt;/LSTag&gt;。你可消耗充能，使&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，或使敌人攻击你时具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。每回合一次，当你击杀敌人或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复1点充能。&lt;br&gt;&lt;br&gt;最后，双持攻击时，你将全局&lt;LSTag Tooltip="AbilityModifier"&gt;力量调整值&lt;/LSTag&gt;加入武器伤害。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00a20" version="2">决斗者本能</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00a0t" version="4">获得对&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;的&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，并迫使敌人对你进行攻击时具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每回合第一次造成或承受伤害时，消耗1点&lt;LSTag Type="ActionResource" Tooltip="DualWield"&gt;决斗者充能&lt;/LSTag&gt;。每回合一次，当你击杀敌人或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，可恢复1点决斗者充能。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa12354" version="2">决斗者猛袭</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aasdf68" version="4">在双持武器时，可将你的全局&lt;LSTag Tooltip="AbilityModifier"&gt;力量调整值&lt;/LSTag&gt;加到武器伤害上，但代价是所有基于武器的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。此效果可随时切换开启或关闭。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">GREATER IMPACT</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00021" version="1">源力涌动</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000u" version="1">你施放的法术在对区域目标生效时不会伤害到你的盟友。此外，你的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;获得+1加值。你可以通过消耗&lt;LSTag Type="ActionResource" Tooltip="Dunesis"&gt;源力涌动充能&lt;/LSTag&gt;进一步提升该数值。每次施放法术时，你将额外获得1点源力涌动充能，最多累积3点。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aazzz21" version="1">源力涌动充能</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aazzz0u" version="1">你可以消耗的充能数量，用于提升你的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;。每次施放法术时，你将额外获得1点源力涌动充能，最多累积3点。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aakdk88" version="1">源力涌动</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aaffkd0" version="1">消耗&lt;LSTag Type="ActionResource" Tooltip="Dunesis"&gt;源力涌动充能&lt;/LSTag&gt;以提升你的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aass6d8" version="1">次级源力涌动充能</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa22d5f" version="1">消耗1点&lt;LSTag Type="ActionResource" Tooltip="Dunesis"&gt;源力涌动充能&lt;/LSTag&gt;，使你的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;获得+1加值。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa22d6d" version="1">次级源力涌动充能</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8assdf87" version="1">受影响生物的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;获得+1加值。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aaasd84" version="1">中级源力涌动充能</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8asd5f4s" version="1">消耗2点&lt;LSTag Type="ActionResource" Tooltip="Dunesis"&gt;源力涌动充能&lt;/LSTag&gt;，使你的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;获得+2加值。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aas5df4" version="1">中级源力涌动充能</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8asdf45s" version="1">受影响生物的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;获得+2加值。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aas65d4" version="1">高级源力涌动充能</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa89s7d" version="1">消耗3点&lt;LSTag Type="ActionResource" Tooltip="Dunesis"&gt;源力涌动充能&lt;/LSTag&gt;，使你的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;获得+3加值。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8as6df45" version="1">高级源力涌动充能</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8asd5f87" version="1">受影响生物的&lt;LSTag Tooltip="DifficultyClass"&gt;难度等级&lt;/LSTag&gt;获得+3加值。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">INTRINSIC BULWARK</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00022" version="1">历久弥坚</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000v" version="1">获得对物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，以及永久的&lt;LSTag Type="Status" Tooltip="LOCKDOWN_CONDITION_DESCRIPTION"&gt;压制免疫&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">LUCKY</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00023" version="1">元素导师</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000w" version="1">对敌人或物体造成伤害时，无视你所选两种元素伤害类型的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;与&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。当你以所选类型造成伤害时，额外造成+1d4点同类型伤害。</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f00001" version="2">元素导师: 强酸</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f0000a" version="4">对敌人或物体造成伤害时，你无视强酸伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你对敌人造成强酸伤害时，额外造成+1d4点伤害。</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f00002" version="2">元素导师: 寒冷</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f0000b" version="4">对敌人或物体造成伤害时，你无视寒冷伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你对敌人造成寒冷伤害时，额外造成+1d4点伤害。</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f00003" version="2">元素导师: 火焰</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f0000c" version="4">对敌人或物体造成伤害时，你无视火焰伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你对敌人造成火焰伤害时，额外造成+1d4点伤害。</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f00004" version="2">元素导师: 力场</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f0000d" version="4">对敌人或物体造成伤害时，你无视力场伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你对敌人造成力场伤害时，额外造成+1d4点伤害。</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f00005" version="2">元素导师: 闪电</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f0000e" version="4">对敌人或物体造成伤害时，你无视闪电伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你对敌人造成闪电伤害时，额外造成+1d4点伤害。</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f00006" version="2">元素导师: 黯蚀</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f0000f" version="4">对敌人或物体造成伤害时，你无视黯蚀伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你对敌人造成黯蚀伤害时，额外造成+1d4点伤害。</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f00007" version="2">元素导师: 毒素</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f0000g" version="4">对敌人或物体造成伤害时，你无视毒素伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你对敌人造成毒素伤害时，额外造成+1d4点伤害。</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f00008" version="2">元素导师: 心灵</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f0000h" version="4">对敌人或物体造成伤害时，你无视心灵伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你对敌人造成心灵伤害时，额外造成+1d4点伤害。</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f00009" version="2">元素导师: 光耀</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f0000i" version="4">对敌人或物体造成伤害时，你无视光耀伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你对敌人造成光耀伤害时，额外造成+1d4点伤害。</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f00010" version="2">元素导师: 雷鸣</content>
+<content contentuid="hf422d54egcb40g446eg92b8ga8ad74f0000j" version="4">对敌人或物体造成伤害时，你无视雷鸣伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。此外，当你对敌人造成雷鸣伤害时，额外造成+1d4点伤害。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">MAGE SLAYER</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00024" version="2">势大力沉</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000x" version="2">每回合一次，当你以基于武器的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;击杀目标时，可立即以免费动作再进行一次攻击。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00z24" version="2">势大力沉：额外攻击</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000zx" version="2">受影响的生物可立即以一个免费动作再进行一次攻击。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aazzz24" version="2">势大力沉: 额外攻击</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0zzzx" version="2">以一个免费动作再进行一次攻击。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8azzzz24" version="2">势大力沉：额外攻击（远程）</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aazzzzx" version="2">以一个免费动作再进行一次远程攻击。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">锚定专注</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00025" version="1">内在壁垒</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000y" version="5">获得对元素伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并免疫所有会对你造成持续伤害的状态。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">奥术回响</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00026" version="2">幸运</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0000z" version="3">当你在&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;或&lt;LSTag Tooltip="SkillCheck"&gt;技能检定&lt;/LSTag&gt;中掷出7或以下时，该次掷骰立即重掷。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">月之赐福</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00027" version="2">法师杀手</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000a0" version="3">你击中的敌人会立即失去正在维持的任何法术的&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;，并在一回合内变为&lt;LSTag Type="Status" Tooltip="SILENCED"&gt;沉默&lt;/LSTag&gt;状态。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">战地医护</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00028" version="2">战技专家</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000b0" version="3">当你进行&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、徒手攻击或&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;时，重击所需的点数降低2点。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">激电风暴之魂</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00029" version="1">混沌石工</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000c0" version="4">你在战斗遭遇开始和结束时、战斗中每回合开始时，以及在战斗中造成或受到伤害时，均有一定几率触发一次正面的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;涌动。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">多面手</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00030" version="2">近战专精</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000d0" version="3">你使用主手进行的近战&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;在计算伤害时，将加上两倍于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。此外，你无视所有物理&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;与&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">灵能超载</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00031" version="1">表演者</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000e0" version="5">获得&lt;LSTag Tooltip="MusicalInstrumentProficiency"&gt;乐器熟练&lt;/LSTag&gt;，并能进入一种“表演临在”状态，为你的队伍提供增益：使其&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;获得+1d4的加值。</content>
+<content contentuid="h4a26bb21g4da4g479cg90b3g8df76d1402ez" version="1">表演状态</content>
+<content contentuid="h63a28f17g8421g4a5ag9680gbb433c66d8a9" version="1">通过一场独特的表演，进入“表演临在”状态，为你的队伍提供增益。</content>
+<content contentuid="h63a28f17g8421g4a5ag9680gbb433c66d321" version="1">受此效果影响的生物因“表演临在”而在所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;、&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得+1d4加值。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">反应突袭</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00032" version="1">坚如磐石</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000f0" version="3">你在进行任何&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;时，加上你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;。当你获得治疗时，总是恢复可能的最大生命值。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">苦痛复苏</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00033" version="1">禁戒领域</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000g0" version="1">获得使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;对进入你武器范围的敌人进行一次近战&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;的能力。此外，成功命中一次&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;时，将造成所能造成的最大伤害。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00z33" version="1">禁戒领域</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00zg0" version="1">对进入你攻击范围的敌人进行一次近战&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">反射之面</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00034" version="3">狂暴攻势</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000h0" version="5">你投掷所有伤害骰时均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。每当对敌人或物体造成伤害时，对其施加一层&lt;LSTag Type="Status" Tooltip="WEAKENED_ARMOR"&gt;碎甲&lt;/LSTag&gt;效果。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00035" version="3">哨兵</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000i0" version="7">当一名敌人对你的盟友进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，你可以使用你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;对该敌人进行一次攻击检定。&lt;br&gt;&lt;br&gt;你在进行&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;；当你以近战借机攻击命中一个生物时，该生物在其当前回合剩余时间内无法再移动。此外，你获得一个额外的反应动作。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00z35" version="3">哨兵</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00zi0" version="7">当一名敌人对盟友进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，对该敌人进行一次攻击检定。</content>
+<content contentuid="h08cbf9f9gf641g4a53gb074g16cc0f469658" version="3">行动受限</content>
+<content contentuid="h2beeba0bg1e95g411fg9077g217d1f9a9a0a" version="7">受影响的生物无法移动。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00036" version="3">神射手</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000j0" version="3">你的&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;不受&lt;LSTag Tooltip="HighGroundRules"&gt;高地规则&lt;/LSTag&gt;带来的惩罚影响，并且在进行伤害掷骰时，你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;会叠加两次。此外，你在对敌人或物品造成伤害时，无视所有物理&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;与&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00037" version="3">持盾者</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000k0" version="3">持用盾牌时，你在基于敏捷的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，你获得三点&lt;LSTag Type="ActionResource" Tooltip="Shieldbearer"&gt;持盾者充能&lt;/LSTag&gt;，可用于在执行一次&lt;LSTag Type="Spell" Tooltip="Target_ShieldBlow_Riposte"&gt;盾击&lt;/LSTag&gt;后，抵消一次即将到来的伤害或反弹投射物。每回合一次，当你对敌人造成致命一击或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一点持盾者充能。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0zz37" version="3">持盾者充能</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa0zzk0" version="3">你可以使用盾牌抵消所有即将到来的伤害或反弹投射物的次数。&lt;br&gt;&lt;br&gt;每回合一次，当你对敌人造成致命一击或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一点持盾者充能。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aazzz37" version="3">钢铁堡垒</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aazzzk0" version="3">抵消所有即将到来的伤害。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c3reflect" version="3">反射堡垒</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8reflect" version="3">在执行一次&lt;LSTag Type="Spell" Tooltip="Target_ShieldBlow_Riposte"&gt;盾击&lt;/LSTag&gt;后，直至你下回合开始前，反弹所有即将到来的投射物。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8zzzzz37" version="3">持盾者</content>
+<content contentuid="h893450deg4af3g43f4gad83g7b3589zzzz41" version="6">受影响的生物将反弹所有对其发射的投射物。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00038" version="3">法术狙击</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000l0" version="5">施放法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;时，重击所需的点数降低2点。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00039" version="3">酒馆殴斗者</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000m0" version="1">进行徒手攻击或&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;时，你的所有伤害掷骰均会加上你的&lt;LSTag Tooltip="AbilityModifier"&gt;力量调整值&lt;/LSTag&gt;。此外，你所有的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;还会加上你的&lt;LSTag Tooltip="AbilityModifier"&gt;敏捷调整值&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;你主手装备的近战武器获得&lt;LSTag Tooltip="Thrown"&gt;投掷&lt;/LSTag&gt;特性。投掷出去后，它会自动回到你手中。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f55d2f5s677" version="3">酒馆殴斗者</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714fyujjh569f8" version="5">使你的主手近战武器获得&lt;LSTag Tooltip="Thrown"&gt;投掷&lt;/LSTag&gt;特性。投掷后，它会回到你手中。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6s4f5duu25" version="3">酒馆殴斗者</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f8888u5j844" version="5">受影响的武器已获得&lt;LSTag Tooltip="Thrown"&gt;投掷&lt;/LSTag&gt;特性。投掷后，它会回到投掷者手中。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00040" version="3">健壮</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000n0" version="4">你的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;每等级增加4点。此外，任何对你造成的总伤害为2点或更少的伤害将被完全抵消。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00041" version="3">战地施法者</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa000o0" version="5">你在基于&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，当敌人进入近战范围时，你可以免费使用&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;对其施放&lt;LSTag Type="Spell" Tooltip="Target_ShockingGrasp"&gt;电爪&lt;/LSTag&gt;，并可以&lt;LSTag Type="Spell" Tooltip="Shout_WarCaster"&gt;附魔&lt;/LSTag&gt;你的武器。&lt;br&gt;&lt;br&gt;此外，你可以将任何远程法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;当作近战法术施放。此效果可随时切换开启或关闭。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00z41" version="3">战地施法者</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f6c8aa00zo0" version="3">当目标进入近战范围时，作为免费反应对其施放&lt;LSTag Type="Spell" Tooltip="Target_ShockingGrasp"&gt;电爪&lt;/LSTag&gt;。</content>
+<content contentuid="ha9d1cf6eg9ea8g47b0g8941g3d48cb0cde93" version="1">战地施法者</content>
+<content contentuid="h69dfe84fgc66bg4c76g8f8ege05ab4b6c07e" version="1">受影响的生物可将任何远程法术或&lt;LSTag Tooltip="Cantrip"&gt;戏法&lt;/LSTag&gt;当作近战法术施放。</content>
+<content contentuid="h88189f48ga78cg4a13ga52fg9c789a325254" version="1">战地施法者：附魔武器</content>
+<content contentuid="hebb3bf5dg7eeeg44b7g9c75gd7ac6b46s858" version="6">你的近战或远程武器变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用你的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法属性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每回合一次，当你使用附魔武器击杀生物或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一个一级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h88189f48ga78cg4a13ga52fg9c789a323215" version="1">战地施法者：附魔武器（近战）</content>
+<content contentuid="hebb3bf5dg7eeeg44b7g9c75gd7ac6b468899" version="6">你的近战武器变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用你的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法属性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每回合一次，当你使用附魔武器击杀生物或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一个一级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h88189f48ga78cg4a13ga52fg9c789a321225" version="1">战地施法者：附魔武器（远程）</content>
+<content contentuid="hebb3bf5dg7eeeg44b7g9c75gd7ac6b465454" version="6">你的远程武器变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用你的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法属性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每回合一次，当你使用附魔武器击杀生物或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一个一级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h20a7843cg4e70g46d8g84e4g2b11a0e22585" version="2">战地施法者</content>
+<content contentuid="h1fa80c6ag5f28g46d2gaaafg57677cc22585" version="10">受影响的武器已变为魔法武器，&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害计算都改用其拥有者的&lt;LSTag Tooltip="SpellcastingAbilityModifier"&gt;施法属性&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;每回合一次，当你使用附魔武器击杀生物或造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一个一级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf68878d01" version="2">炼金师</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fd250a" version="3">你饮用的治疗药水总是恢复最大可能的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。此外，伤害型手雷会触发一次额外爆炸，对原目标周围所有生物造成伤害。另外，当你为武器涂抹涂层后，该效果将持续至你下一次&lt;LSTag Tooltip="LongRest"&gt;长休&lt;/LSTag&gt;为止。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf68878d02" version="2">锚定专注</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fd250b" version="3">你自动成功所有基于&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;的&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf68878d03" version="2">奥术回响</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fd250c" version="3">在战斗中，每回合一次，你获得1d6点&lt;LSTag Type="ActionResource" Tooltip="ArcaneEchoesPoint"&gt;奥术回响&lt;/LSTag&gt;充能。这些充能可由你自行消耗，以恢复对应等级的&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。
+&lt;br&gt;&lt;br&gt;这不能用来恢复&lt;LSTag Tooltip="WarlockSpellSlot"&gt;邪术师法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d38000z0" version="1">奥术回响</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d38000zz" version="1">通过&lt;LSTag Type="Spell" Tooltip="Shout_ArcaneEchoes"&gt;奥术回响&lt;/LSTag&gt;恢复&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d38000z1" version="6">奥术回响</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d38000za" version="8">调动战斗中激起的魔法余韵，将累积的&lt;LSTag Type="ActionResource" Tooltip="ArcaneEchoesPoint"&gt;奥术回响&lt;/LSTag&gt;充能转化为&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d3800001" version="6">次级奥术回响</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d380000a" version="8">消耗1点&lt;LSTag Type="ActionResource" Tooltip="ArcaneEchoesPoint"&gt;奥术回响&lt;/LSTag&gt;，恢复一个一级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d3800002" version="6">中级奥术回响</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d380000b" version="8">消耗2点&lt;LSTag Type="ActionResource" Tooltip="ArcaneEchoesPoint"&gt;奥术回响&lt;/LSTag&gt;，恢复一个二级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d3800003" version="6">高级奥术回响</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d380000c" version="8">消耗3点&lt;LSTag Type="ActionResource" Tooltip="ArcaneEchoesPoint"&gt;奥术回响&lt;/LSTag&gt;，恢复一个三级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d3800004" version="6">卓越奥术回响</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d380000d" version="8">消耗4点&lt;LSTag Type="ActionResource" Tooltip="ArcaneEchoesPoint"&gt;奥术回响&lt;/LSTag&gt;，恢复一个四级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d3800005" version="6">至臻奥术回响</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d380000e" version="8">消耗5点&lt;LSTag Type="ActionResource" Tooltip="ArcaneEchoesPoint"&gt;奥术回响&lt;/LSTag&gt;，恢复一个五级&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d3800006" version="6">至尊奥术回响</content>
+<content contentuid="212a895d77db42d6f3d5f8rbc4431d380000f" version="8">消耗6点&lt;LSTag Type="ActionResource" Tooltip="ArcaneEchoesPoint"&gt;奥术回响&lt;/LSTag&gt;，以恢复一个六环&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf68878d04" version="2">月之赐福</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fd250d" version="3">获得&lt;LSTag Type="Spell" Tooltip="CShout_MOO_Nightsong_RadiantConsumption"&gt;月火赐福&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Projectile_MOO_Nightsong_GuidingBolt"&gt;月耀闪光&lt;/LSTag&gt;和&lt;LSTag Type="Spell" Tooltip="Target_MOO_Nightsong_SearingSmite"&gt;月刃打击&lt;/LSTag&gt;。此外，对敌人造成伤害时，会为周围所有盟友恢复1d4点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf68878d05" version="2">战地医护</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fd250e" version="3">当你对另一名生物使用&lt;LSTag Type="Spell" Tooltip="Target_Help"&gt;协助&lt;/LSTag&gt;动作时，其额外恢复等同于你当前所拥有的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;数量的生命值。此外，你可以消耗一个&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;来协助其他生物。此功能可随时切换开启或关闭。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf68878d06" version="2">激电风暴之魂</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fd250f" version="3">获得对闪电与雷鸣伤害的&lt;LSTag Tooltip="Resistance"&gt;抗性&lt;/LSTag&gt;。每当造成或受到伤害时，你获得一层&lt;LSTag Type="Status" Tooltip="MAG_CHARGED_LIGHTNING"&gt;闪电充能&lt;/LSTag&gt;。此外，你获得法术&lt;LSTag Type="Spell" Tooltip="Target_GalvanizedStrike"&gt;激电风暴打击&lt;/LSTag&gt;。</content>
+<content contentuid="hcbb02b50g75d3g468fgacb6gs6e54fe65f25" version="2">激电风暴打击</content>
+<content contentuid="h53277800gd3a4g4984gbff6g0s5e6fs84ef4" version="3">攻击一名敌人，并向你周围[1]范围内的所有敌人发射&lt;LSTag Type="Spell" Tooltip="Projectile_WitchBolt"&gt;巫术箭&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf68878d07" version="2">多面手</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fd250g" version="3">选择一项职业典范、一种角色特质，以及四项额外的&lt;LSTag Tooltip="SkillCheck"&gt;技能&lt;/LSTag&gt;，使其变为&lt;LSTag Tooltip="ArmourProficiency"&gt;熟练&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf68878d08" version="2">灵能超载</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fd250h" version="3">对敌人或物体造成伤害时，额外造成 1d4 点心灵伤害，并施加一层&lt;LSTag Type="Status" Tooltip="MAG_PSYCHIC_MENTAL_FATIGUE"&gt;精神疲劳&lt;/LSTag&gt;。此外，灵吸怪能力不再降低你的最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf68878d09" version="2">反应突袭</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fd250i" version="3">当你造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，可消耗你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;进行一次基础的武器&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf6887zz09" version="2">反应突袭</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fdzz0i" version="3">受影响的生物可使用其&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;进行一次基础的武器&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf6887xx09" version="2">反应突袭：额外攻击</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fdxx0i" version="2">使用你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;进行另一次攻击。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf6887yy09" version="2">反应突袭：额外攻击（远程）</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fdyy0i" version="2">使用你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;进行另一次远程攻击。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf68878d10" version="2">苦痛复苏</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fd250j" version="3">对敌人或物体造成伤害时，你恢复等同于所造成伤害值四分之一的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。对反弹的伤害无效。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;此被动也对你的召唤物生效。</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714sdf68878d11" version="2">反射之面</content>
+<content contentuid="8a87461fd8dd4f5b9098ded714f60d1fd250k" version="3">当你受到物理伤害时，攻击者将承受你所受伤害等值的力场伤害。</content>
+<content contentuid="hd8f1acdbg0813g4950gab51g4e2ec13d9c0b" version="1">需至少拥有基础职业1级</content>
+<content contentuid="51f62a65-694d-424a-8437-b90074fe975f" version="1">选择你已拥有等级的子职业通常不会带来任何收益。&lt;br&gt;&lt;br&gt;通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="be31014b-2a27-4970-b6d6-c95bde200001" version="1">破轭者：奥术师</content>
+<content contentuid="be31014b-2a27-4970-b6d6-c95bde20000a" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Arcanist"&gt;奇械师奥术师&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="be31014b-2a27-4970-b6d6-c95bde200002" version="1">破轭者：魔炮师</content>
+<content contentuid="be31014b-2a27-4970-b6d6-c95bde20000b" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Artillerist"&gt;奇械师魔炮师&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="be31014b-2a27-4970-b6d6-c95bde200003" version="1">破轭者：战地匠师</content>
+<content contentuid="be31014b-2a27-4970-b6d6-c95bde20000c" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_BattleSynthetic"&gt;战地匠师奇械师&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="7bd6ea09-9e0b-44bc-8d11-8b5dddf94853" version="1">破轭者：掷弹兵</content>
+<content contentuid="b7a4daca-66d3-41e3-b29b-8d5b6090a751" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Grenadier"&gt;掷弹兵奇械师&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="be31014b-2a27-4970-b6d6-c95bde200004" version="1">破轭者：附魔铁匠</content>
+<content contentuid="be31014b-2a27-4970-b6d6-c95bde20000d" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_InfusedArcsmith"&gt;附魔铁匠奇械师&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="1a9d3485-d1ed-4672-86e1-427bff9b0658" version="1">破轭者：突击手</content>
+<content contentuid="ad7d0046-12ae-4cb0-90c7-85df2ee3bc46" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Striker"&gt;突击手奇械师&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="47709b48-6124-44dc-8792-1ba94cb81915" version="1">破轭者：野兽之心</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df01" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Beastheart"&gt;野兽之心&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="4a3405a5-4735-47b1-ba4f-4b847fe16f52" version="1">破轭者：狂战士</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df02" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Berserker"&gt;狂战士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="4a3405a5-4735-47b1-ba4f-4b847fe0d2f4" version="1">破轭者：霜破者</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f546s5d8" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Frostbreaker"&gt;霜破者狂战士&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="6db46327-0802-4cdd-9936-6277cba143d7" version="1">破轭者：巨人之血</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df03" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_GiantsBlood"&gt;巨人之血狂战士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="994daae4-a665-4cce-8665-82206ff8cc3c" version="1">破轭者：玫棘哀魂</content>
+<content contentuid="1afcee40-36c8-4958-9954-9246647bb58d" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Rosemourn"&gt;玫棘哀魂野蛮人&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="dec3cc55-896b-4bde-9f1a-7981f452ce9b" version="1">破轭者：荒野之魂</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df04" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_WildSoul"&gt;荒野之魂狂战士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="5f53f9c9-b42a-4e56-9fba-d45cba561f06" version="1">破轭者：魅惑学院</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df05" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Captivation"&gt;魅惑学院诗人&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="fde3ac3a-eedd-4b43-8f27-e60d0860e923" version="1">破轭者：逸闻学院</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df06" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Lore"&gt;逸闻学院诗人&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="94c029af-fb65-4fbe-b723-613f9b0d233e" version="1">破轭者：死亡学院</content>
+<content contentuid="d5c9fabe-0777-4b6e-8ddf-d3670d678ccb" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Lore"&gt;死亡学院诗人&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="17b4e26e-6836-48c3-86f6-184a2b348426" version="1">破轭者：怀旧学院</content>
+<content contentuid="b340d652-5879-4a35-984e-50b92122f161" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Nostalgia"&gt;怀旧学院吟游诗人&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="3703a8f9-0db1-44ab-8766-4c5027e0a3ef" version="1">破轭者：剑刃学院</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df07" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Steel"&gt;剑刃学院诗人&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="3ce50dbe-92b5-43e5-8d90-1102c4056cf9" version="1">破轭者：英勇学院</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df08" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Valour"&gt;英勇学院诗人&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="09829dfe-f2df-4dec-aa42-4f5eef04a9d4" version="1">破轭者：死亡领域</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df09" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Death"&gt;死亡领域牧师&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="d0c1e4ac-08cf-468b-ae1b-56e06840a278" version="1">破轭者：锻造领域</content>
+<content contentuid="70c5110d-fb4d-4639-95ab-df472ba50a1e" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Forge"&gt;锻造领域牧师&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="30029def-0935-44c3-8f65-75663c750a16" version="1">破轭者：幻象领域</content>
+<content contentuid="06a478c5-848e-442f-94a1-0f0eaafd59f6" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Illusory"&gt;幻象领域牧师&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="462a81da-b40b-47a3-88da-303b2b548119" version="1">破轭者：生命领域</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df10" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Life"&gt;生命领域牧师&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="cb163eef-6fd9-49c3-95ea-6cc3582f1423" version="1">破轭者：风暴领域</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df11" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Tempest"&gt;风暴领域牧师&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="a479076a-adcc-4ee3-b608-6ad09ade3061" version="1">破轭者：战争领域</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df12" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_War"&gt;战争领域牧师&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="3edf898e-4341-4681-8ba1-2we5fe65f545" version="1">破轭者：元素结社</content>
+<content contentuid="47709b48-6124-44dc-8792-6we8e6se8f98" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Elements"&gt;元素结社德鲁伊&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="3edf898e-4341-4681-8ba1-a29540337ebb" version="1">破轭者：大地结社</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df13" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Land"&gt;大地结社德鲁伊&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="9da16729-7582-4650-8eb2-d88abf644be2" version="1">破轭者：月亮结社</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df14" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Moon"&gt;月亮结社德鲁伊&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="2a397244-bb9b-4f9d-889c-8f3e9a348229" version="1">破轭者：暗影结社</content>
+<content contentuid="5754c5ba-d771-44e4-b2e6-3353740defc8" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_CircleoftheShadows"&gt;暗影结社德鲁伊&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="04be25f8-996d-4928-85c1-02dfa3ff73d9" version="1">破轭者：袍子结社</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df15" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Spores"&gt;袍子结社德鲁伊&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="c5e31ade-84b3-4b74-856b-af58833764fa" version="1">破轭者：星辰结社</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df16" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Stars"&gt;星辰结社德鲁伊&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="f1fb71a7-7f9a-4afd-8fcc-71dda4bd71d1" version="1">破轭者：魔射手</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df17" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_ArcaneArcher"&gt;魔射手战士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="d26f0798-0c95-4208-b5b2-ec4c595cd156" version="1">破轭者：冠军勇士</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df18" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Champion"&gt;冠军勇士战士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="d26f0798-0c95-4208-b5b2-894kjd8943ff" version="1">破轭者：龙裔守卫</content>
+<content contentuid="47709b48-6124-44dc-8792-5d8e2f5e45f4" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_DraconicSentinel"&gt;龙裔守卫战士&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="f64893a4-9722-48d5-aa76-90bd1c2ad3ab" version="1">破轭者：奥法骑士</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df19" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_EldritchKnight"&gt;奥法骑士战士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="60a729fb-da09-413d-b69b-4cce00cf9c08" version="1">破轭者：边境骑士</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df20" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_FrontierKnight"&gt;边境骑士战士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="806aa51a-dff0-41f5-be15-4b5121c75ebe" version="1">破轭者：盾垒</content>
+<content contentuid="be9fd4ad-1393-45b6-9a2f-d64ca488894e" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Palisade"&gt;盾垒战士&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="9280d9ee-964f-4d64-bed7-4f12394c4546" version="1">破轭者：四象宗</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df21" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_WayoftheArcane"&gt;四象宗武僧&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="a8334ef2-a1f9-48be-95aa-603dcf047827" version="1">破轭者：醉拳宗</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df22" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_WayoftheDrunkenFist"&gt;醉拳宗武僧&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="fb171ab4-8b71-4736-ac30-0214883122a5" version="1">破轭者：柔拳宗</content>
+<content contentuid="fba6226b-fdab-4189-888f-ab0cacf97a15" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_WayoftheGentleFist"&gt;柔拳宗武僧&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="5af5fd0f-ef26-42ce-aeed-3c1c25507529" version="1">破轭者：散打宗</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df23" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_WayoftheOpenHand"&gt;散打宗武僧&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="4498ba54-55e6-452d-a2db-b3d34420699f" version="1">破轭者：暗影宗</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df24" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_WayoftheShadowArts"&gt;暗影宗武僧&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="0e03571b-171b-438f-8925-1865e9159fe2" version="1">破轭者：淬钢宗</content>
+<content contentuid="b242a680-3c86-4741-962b-66678b5c5c11" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_WayoftheTemperedSteel"&gt;淬钢宗武僧&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="b63eed90-3cc9-4f2c-ac67-de5383244749" version="1">破轭者：古贤之誓</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df25" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_OathofAncients"&gt;古贤之誓圣武士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="2c6ccaad-4531-4810-ac93-1f785aca9e6a" version="1">破轭者：王冠之誓</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df26" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_OathoftheCrown"&gt;王冠之誓圣武士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="f0a857c0-fd0d-422f-b11a-9a66b897e3db" version="1">破轭者：奉献之誓</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df27" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_OathofDevotion"&gt;奉献之誓圣武士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="c09b13fa-d82c-4b47-ad5a-00a8d05a8fd6" version="1">破轭者：复仇之誓</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df28" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_OathofVengeance"&gt;复仇之誓圣武士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="c09b13fa-d82c-4b47-ad5a-6a5sd4fe2f41" version="1">破轭者：弃誓者</content>
+<content contentuid="47709b48-6124-44dc-8792-6a5sd42e6f8e" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Oathbreaker"&gt;弃誓圣武士&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环施放。</content>
+<content contentuid="eb3922d2-0eec-43fb-99d5-884203c0af97" version="1">破轭者：暴君</content>
+<content contentuid="2e28011e-1a75-4ca2-b7eb-e9a5619e5c70" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Tyrant"&gt;暴君圣武士&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="e63cefa5-efd4-40d4-8dad-2430d3ba04ed" version="1">破轭者：驯兽师</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df29" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Beastmaster"&gt;驯兽师游侠&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="b39c06f9-6b73-4115-99ea-67307a8def8b" version="1">破轭者：阴影追猎者</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df30" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Gloomstalker"&gt;阴影追猎者游侠&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="06fa774e-2936-4727-b36f-c170d4ca897f" version="1">破轭者：猎人</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df31" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Hunter"&gt;猎人游侠&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="5e8347bc-3658-427b-8ff4-38f44bfec08f" version="1">破轭者：泥沼迷雾</content>
+<content contentuid="3f1497d9-00f1-4c1d-83e6-c28de3f98d02" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_MireMist"&gt;泥沼迷雾游侠&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="1b0b93e3-5a59-435e-a438-f33c487c85a8" version="1">破轭者：集群牧者</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df32" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Swarmkeeper"&gt;集群牧者游侠&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="d2b32777-c2ee-46bf-8530-097243ac2ea6" version="1">破轭者：獠牙双子</content>
+<content contentuid="fcb64d7b-2826-4277-91a2-dd74a9ffda4d" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Twinfang"&gt;獠牙双子游侠&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="0bfdc937-3a62-449d-8b3f-29812adf32a1" version="1">破轭者：诡术师</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df33" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_ArcaneTrickster"&gt;诡术师游荡者&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="b8521733-fde0-4025-bd90-9d73358819f9" version="1">破轭者：刺客</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df34" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Assassin"&gt;刺客游荡者&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="b8521733-fde0-4025-bd90-2d5ef1f5e4f5" version="1">破轭者：隐毒</content>
+<content contentuid="47709b48-6124-44dc-8792-a6e8f6e8f598" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_HiddenToxicant"&gt;隐毒游荡者&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="a05f596f-a10f-4c5e-b8f6-405ad37a146c" version="1">破轭者：风流剑客</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df35" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Swashbuckler"&gt;风流剑客游荡者&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="dca9c5f8-868a-4cd0-bdca-fc6443a9117f" version="1">破轭者：盗贼</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df36" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Thief"&gt;盗贼游荡者&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="d6521329-2633-4ef7-9198-222173557313" version="1">破轭者：毒烈士</content>
+<content contentuid="0c3e7fc1-1536-4540-88f6-370b34addd2e" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Virulence"&gt;毒烈士游荡者&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="e4c32443-a174-4fd1-93d8-9f91148ffe30" version="1">破轭者：龙血</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df37" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_DraconicBloodline"&gt;龙血术士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="e032fd36-033e-4e44-b45b-e8cd5676ab0d" version="1">破轭者：辉绽</content>
+<content contentuid="f8eb5743-ea2a-4249-8f16-846545c86cb4" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_RadiantBloom"&gt;辉绽术士&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="bdb436c7-daf0-43d9-944f-4ddbf08befe0" version="1">破轭者：暗影行者</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df38" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_ShadeWalker"&gt;暗影行者术士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="502ca0fa-586c-4b22-a50e-3af8b8a24e34" version="1">破轭者：狂乱冻原之魂</content>
+<content contentuid="241d2854-851a-43d8-98f7-c3aa0a125c57" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_FrenziedTundra"&gt;狂乱冻原之魂术士&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="ba6dd9aa-f5c4-4d65-ba06-b415e0f424d4" version="1">破轭者：火山学者</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df39" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Volcanist"&gt;火山学者术士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="9e28af48-f32a-49f4-923e-68f95eb653cd" version="1">破轭者：狂野魔法</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df40" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_WildMagic"&gt;狂野魔法术士&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="ca949a0b-505e-4553-8ee3-0876f7c5c3e0" version="1">破轭者：刃之魔契</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df41" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_PactoftheBlade"&gt;刃之魔契&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="05478564-5c49-4750-b86e-46f0fcd8fd03" version="1">破轭者：链之魔契</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df42" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_PactoftheChain"&gt;链之魔契&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="0df1b7d5-e045-4944-b1d7-54ab25513520" version="1">破轭者：半影魔契</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df43" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_PactofPenumbra"&gt;半影魔契&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="0df1b7d5-e045-4944-b1d7-2wse68se7ef5" version="1">破轭者：原初魔契</content>
+<content contentuid="47709b48-6124-44dc-8792-388we984ifif" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_PactofthePrimordialDemon"&gt;原初魔契邪术师&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="b6546edd-2929-405e-90c0-a1a44494080b" version="1">破轭者：断离契约</content>
+<content contentuid="24264a88-56f4-447c-acd2-d62ac0f148c9" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_PactofSeverance"&gt;断离契约邪术师&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="47526eef-46d6-4976-948e-753f4790b427" version="1">破轭者：书之魔契</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df44" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_PactoftheTome"&gt;书之魔契&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="f313b0ab-01ec-40a2-93ec-e053f9a23652" version="1">破轭者：奥术之刃</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df45" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Arcblade"&gt;奥术之刃法师&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="e32bb8fb-b52f-4e75-a2d5-f753713b32e6" version="1">破轭者：防护学派</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df46" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_ArcaneWarden"&gt;防护学派法师&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="303a48f2-f718-4893-b1da-7ce8b7e4b5d3" version="1">破轭者：元素使</content>
+<content contentuid="1d60447c-fbff-4a33-bfb3-9d661bfdab79" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Elementalist"&gt;元素使法师&lt;/LSTag&gt;1至3级相关解锁。&lt;Br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择一个你已经拥有等级的子职业通常不会提供收益。通过破轭者获得的法术无法升环。</content>
+<content contentuid="ae030679-dbd0-414d-ab31-36c9e39ca5c7" version="1">破轭者：塑能学派</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df47" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Evoker"&gt;塑能学派法师&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="f022fa94-4036-4c94-ac2c-1bee32f4d1a4" version="1">破轭者：辉流交汇</content>
+<content contentuid="25028371-4299-410e-b781-162323fca473" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_LuminalConfluence"&gt;辉流交汇法师&lt;/LSTag&gt;1至3级所对应的解锁内容。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来任何收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+<content contentuid="b982ecd5-a889-4fe9-b81f-b8c8a3580397" version="1">破轭者：死灵学派</content>
+<content contentuid="47709b48-6124-44dc-8792-5sd6f545df48" version="1">获得&lt;LSTag Type="Status" Tooltip="StatusClassProgression_Necromancy"&gt;死灵学派法师&lt;/LSTag&gt;1至3级所对应的全部能力解锁。&lt;br&gt;&lt;br&gt;&lt;LSTag Type="Image" Info="SoftWarning"/&gt;选择你已拥有等级的子职业通常不会带来额外收益。通过“破轭者”获得的法术无法进行升环施放。</content>
+
+</contentList>

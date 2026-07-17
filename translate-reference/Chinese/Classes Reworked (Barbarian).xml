@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">BARBARIAN</content>
+<content contentuid="h4c613264gb411g4c6egb997g838c863cb977" version="4">狂暴充能：3</content>
+<content contentuid="h50416111g8a61g4659g823fg88107fbfb336" version="2">你每次&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;获得三格狂暴充能，可用于进入狂暴状态。你的子职业决定狂暴的具体类型。</content>
+<content contentuid="hd0473bcfg9145g41d2gad13g8bc78ce6d718" version="1">狂暴</content>
+<content contentuid="h0758d09cgc5abg4ea7g8e0bg3ecc90844352" version="2">使用&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。此外，你的徒手伤害提升。</content>
+<content contentuid="h9c492aaag4d3cg4dc8g8bd5g12c7dd5dbdef" version="3">获得对所有物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，以及在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h16ea2d0ag2091g41b6g9091gdcf58b901af6" version="1">&lt;LSTag Type="Image" Info="SoftWarning"/&gt;重击伤害和击杀敌人将重置你狂暴状态的持续时间。狂暴生效期间，你将被视为优先攻击目标。</content>
+<content contentuid="h38b9d877g03f5g4724g99b0g5f004bd7b30f" version="1">&lt;LSTag Type="Image" Info="SoftWarning"/&gt;狂暴状态下无法施法或维持法术&lt;LSTag Tooltip="Concentration"&gt;专注&lt;/LSTag&gt;。</content>
+<content contentuid="hb5a027a4g2934g40bfga5e1g7cb821264ea9" version="1">狂暴</content>
+<content contentuid="h87a4cfdbg2ba1g4a61gbbe7g540a2571f03b" version="2">受影响的生物在进行&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、使用&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。&lt;br&gt;&lt;br&gt;此外，该生物徒手伤害提升，对物理伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并且在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h29b9a0cfgfd5fg4b12g8841g46699268f191" version="2">结束狂暴</content>
+<content contentuid="hf316da37g19bdg4e20gb23cgb3e985d13765" version="3">手动结束你的&lt;LSTag Type="Status" Tooltip="RAGE"&gt;狂暴&lt;/LSTag&gt;状态。</content>
+<content contentuid="h86a825dagb852g4f68g847cg41fcba245fa6" version="1">鲁莽攻击</content>
+<content contentuid="hf12dfcdfg3774g4f31g849cg8c09c219a454" version="9">你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。但敌人攻击你时也具有优势，且你被视为优先目标。此效果可随时切换。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827151a00373" version="2">鲁莽攻击</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde3f2c154" version="7">受影响的生物&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，但敌人攻击它时也具有优势。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827151a3a699" version="1">鲁莽突袭</content>
+<content contentuid="hf12dfcdfg3774g4f31g849cg8c09c21878a4" version="9">你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的点数降低1点。但敌人攻击你时也具有优势，且你被视为优先目标。此效果可随时切换。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827151a3a521" version="1">鲁莽突袭</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde3f6a975" version="2">受影响的生物&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，但敌人攻击它时也具有优势。该生物触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的点数降低1点。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827151a6a922" version="1">鲁莽狂暴</content>
+<content contentuid="hf12dfcdfg3774g4f31g849cg8c09c219799d" version="9">你的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的点数降低1点，并且在造成重击时，额外投掷一个伤害骰。但敌人攻击你时也具有优势，且你被视为优先目标。此效果可随时切换。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827151a6a475" version="1">鲁莽狂暴</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde3f34594" version="2">受影响的生物的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;，但敌人攻击它时也具有优势。该生物触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的点数降低1点。造成重击时，该生物额外投掷一个伤害骰。</content>
+<content contentuid="h2be0aa74g7a36g45bcg911ag21457d6c3d3a" version="3">被威慑</content>
+<content contentuid="hd5d6c51ag8297g4360gb3e1g0bd009891ad3" version="1">受影响的生物在进行&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。它必须逃离威慑来源，且无法采取任何其他行动。</content>
+<content contentuid="h2be0aa74g7a36g45bcg91as9df8s9d6c3d3a" version="1">威慑免疫</content>
+<content contentuid="hd5d6c51ag8297g4360gb3e1a92w3sdf91ad3" version="3">受影响的生物不会被&lt;LSTag Type="Status" Tooltip="INTIMIDATING_PRESENCE"&gt;威慑&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">BEASTHEART</content>
+<content contentuid="h71cf10b1gadf1g4be5gbe40g466322d942f4" version="2">野兽之心</content>
+<content contentuid="he6b4dabdg3471g4f6fg982cgd435a6f35612" version="14">狂暴：野兽之心</content>
+<content contentuid="h4412581eg59ccg45cega74cg82e5995a6d84" version="2">原始的愤怒在你心中萦绕，野性的本能随时可能占据主导。你将获得五个野兽之心，每个都提供独特的被动增益。</content>
+<content contentuid="h649e826cgdffag4a5fgaa39g0299ebd2a164" version="5">狂暴：野兽之心</content>
+<content contentuid="h0a7cb1b4gc021g4a9dg8048ga4415df6a933" version="1">进入一种盲目的狂暴，激发出五个野兽之心的凶猛之力。</content>
+<content contentuid="h7056f3edg3197g40b0g9a17g6f3dd5109a13" version="3">狂暴：蛮熊之心</content>
+<content contentuid="hed70a984gb439g4400g8d1fg17604a5389dc" version="16">进入&lt;LSTag Type="Status" Tooltip="RAGE_TOTEM_BEAR"&gt;狂暴&lt;/LSTag&gt;状态，汲取自然的坚韧之力。使用&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。此外，你的徒手伤害提升。</content>
+<content contentuid="h9c492aaag4d3cg4dc8g8bd5g12c7dd56a921" version="3">获得对所有类型伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，以及在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h8f232c87g1686g41a8g86bagae5e02bd5a49" version="3">狂暴：蛮熊之心</content>
+<content contentuid="h500090e3gc513g496cg88d4gc3ea56f7ee7f" version="14">受影响的生物在进行&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、使用&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。&lt;br&gt;&lt;br&gt;此外，该生物徒手伤害提升，对所有类型的伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并且在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h01d138feg40abg44b9gad59ga6b51de42e07" version="3">自然之盾</content>
+<content contentuid="h79785427gff5ag40b9g9ecfg562e364b1d55" version="6">将自己呈现为附近所有敌人的易攻击目标，可能会在此过程中&lt;LSTag Type="Status" Tooltip="TAUNTED"&gt;挑衅&lt;/LSTag&gt;他们。</content>
+<content contentuid="hf9ae3bc2g48fcg48cbgae04g610a15431ab1" version="1">被挑衅</content>
+<content contentuid="h764d4054g0ac7g4b8cg9930g0c0d000afe82" version="1">受影响生物在未攻击对其发出挑衅的生物时，其&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;承受-5减值。</content>
+<content contentuid="hf9ae3bc2g48fcg48cbgae04g610a1546a255" version="1">挑衅免疫</content>
+<content contentuid="h764d4054g0ac7g4b8cg9930g0c0d00066a38" version="1">受影响的生物不会被&lt;LSTag Type="Status" Tooltip="TAUNTED"&gt;挑衅&lt;/LSTag&gt;。</content>
+<content contentuid="hfdbcceb4g9eb7g4a79g9bf3g0b2fda24b93e" version="3">狂暴：飞鹰之心</content>
+<content contentuid="h5b81a1a8g5789g49adga767g7e26eed7031c" version="15">进入&lt;LSTag Type="Status" Tooltip="RAGE_TOTEM_EAGLE"&gt;狂暴&lt;/LSTag&gt;状态，汲取风之自由的力量。使用&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。此外，你的徒手伤害提升。</content>
+<content contentuid="h9c492aaag4d3cg4dc8g8bd5g12c7dd56a923" version="3">获得对所有物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，以及在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，获得&lt;LSTag Type="Spell" Tooltip="Projectile_Fly_Spell"&gt;飞行&lt;/LSTag&gt;能力。</content>
+<content contentuid="he2e3bff5g7966g47b1ga7eegd732d2a0bde9" version="3">狂暴：飞鹰之心</content>
+<content contentuid="h7d4af9c7g70aag4b42g8e2dg87b4ae199b00" version="15">受影响的生物在进行&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、使用&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。&lt;br&gt;&lt;br&gt;此外，该生物徒手伤害提升，对物理伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并且在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;由于其狂暴状态的特性，该生物拥有&lt;LSTag Type="Spell" Tooltip="Projectile_Fly_Spell"&gt;飞行&lt;/LSTag&gt;能力。</content>
+<content contentuid="hed204421g426ag4f4cg8e46ga8ac87f787d5" version="2">俯冲突袭</content>
+<content contentuid="h29299bc7gac9fg48c0g8ef5gf7b2b0723358" version="12">从高处猛扑向敌人，将其撞成&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒地&lt;/LSTag&gt;状态。使用此动作时，你不会因坠落而受到伤害。</content>
+<content contentuid="h374b9a42g0806g40edg8c5dg672f002728c0" version="3">狂暴：麋鹿之心</content>
+<content contentuid="h97411cd8ged99g4440gae67gcbdc3462edf6" version="14">进入&lt;LSTag Type="Status" Tooltip="RAGE_TOTEM_ELK"&gt;狂暴&lt;/LSTag&gt;状态，汲取荒野的速度之力。使用&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。此外，你的徒手伤害提升，</content>
+<content contentuid="h9c492aaag4d3cg4dc8g8bd5g12c7dd56a9e4" version="3">获得对所有物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，以及在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，获得将&lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;疾冲&lt;/LSTag&gt;作为&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;使用的能力。</content>
+<content contentuid="h3961d60cg6f7ag4035g83a4g508b322b9fa1" version="3">狂暴：麋鹿之心</content>
+<content contentuid="h7fac563cg4f0bg412dga5a5g0a659df75850" version="14">受影响的生物在进行&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、使用&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。&lt;br&gt;&lt;br&gt;此外，该生物徒手伤害提升，对物理伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并且在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;由于其狂暴状态的特性，该生物可以将&lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;疾走&lt;/LSTag&gt;作为&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;使用。</content>
+<content contentuid="had50331fgd685g4ba4gb312gd8295875c3f1" version="2">原始践踏</content>
+<content contentuid="haa7a3481g8fdcg4ba6gad69gbce2e991389a" version="4">向前冲锋，穿过路径上的所有敌人，并有可能将其撞成&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒地&lt;/LSTag&gt;状态。</content>
+<content contentuid="h3c7be02eg8a51g4495gbff4g1acb39894bbc" version="3">狂暴：猛虎之心</content>
+<content contentuid="haeaf203eg09ecg4019g9de8g6ba103bccaa8" version="13">进入&lt;LSTag Type="Status" Tooltip="RAGE_TOTEM_TIGER"&gt;狂暴&lt;/LSTag&gt;状态，汲取生存的残酷之力。使用&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。此外，你的徒手伤害提升</content>
+<content contentuid="h9c492aaag4d3cg4dc8g8bd5g12c7dd52e154" version="3">获得对所有物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，以及在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，当对生物造成伤害时，你有可能使其&lt;LSTag Type="Status" Tooltip="BLEEDING"&gt;流血&lt;/LSTag&gt;。</content>
+<content contentuid="h1064dcf2g1e22g47acg9f9eg178dcd96a978" version="2">猛虎嗜血</content>
+<content contentuid="h15ab8bffgfdd8g4845gbf8bgc9986a16a987" version="7">当对生物造成伤害时，你有可能使其&lt;LSTag Type="Status" Tooltip="BLEEDING"&gt;流血&lt;/LSTag&gt;。</content>
+<content contentuid="hc217b804g890eg431dg9a3dg6bd909f86c56" version="3">狂暴：猛虎之心</content>
+<content contentuid="h51209bfdg45a1g403agac60g1c271125f92a" version="15">受影响的生物在进行&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、使用&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。&lt;br&gt;&lt;br&gt;此外，该生物徒手伤害提升，对物理伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并且在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;由于其狂暴状态的特性，当该生物造成伤害时，其目标有可能开始&lt;LSTag Type="Status" Tooltip="BLEEDING"&gt;流血&lt;/LSTag&gt;。</content>
+<content contentuid="h1064dcf2g1e22g47acg9f9eg178dcd945f57" version="2">猛虎撕咬</content>
+<content contentuid="h15ab8bffgfdd8g4845gbf8bgc9986a15d369" version="7">向周围的敌人发起猛烈攻击。</content>
+<content contentuid="h1ba96df1gc4bag48e5gb23bgb11b92cdd48a" version="3">狂暴：狂狼之心</content>
+<content contentuid="hbd5ad701gb6f2g4bfdga531gc5521e1a8088" version="15">进入&lt;LSTag Type="Status" Tooltip="RAGE_TOTEM_WOLF"&gt;狂暴&lt;/LSTag&gt;状态，汲取狩猎的协作之力。使用&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。此外，你的徒手伤害提升。</content>
+<content contentuid="h9c492aaag4d3cg4dc8g8bd5g12c7dd52e461" version="3">获得对所有物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，以及在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，在[1]范围内的所有盟友的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h7441fc50g71cag4523ga624geadf09e01252" version="3">狂暴：狂狼之心</content>
+<content contentuid="hb324081cg36c5g4aa6ga17eg208c444083d0" version="12">受影响的生物在进行&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、使用&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。&lt;br&gt;&lt;br&gt;此外，该生物对物理伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并且在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;由于其狂暴状态的特性，该生物使其[2]范围内的所有盟友的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h3b56859cg73b5g4cf3gad0bg375abc06ef25" version="3">狂暴：狂狼之心的猎物</content>
+<content contentuid="h55b1a394g14ebg4e3eg9ba6g1612a3988679" version="4">受影响的生物正站在一名处于狂暴状态的狂狼之心野蛮人附近。&lt;br&gt;&lt;br&gt;该野蛮人的盟友在对该生物进行&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;时，攻击检定具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="hcb2b874eg1a16g43e5g943dg7f3ff7a61129" version="1">激励咆哮</content>
+<content contentuid="hdc0ca278g7840g4ae7gb8fag9b792f46cc43" version="2">所有能听到咆哮的盟友在他们的下一个回合中，&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;翻倍。</content>
+<content contentuid="h2bc70a04g9bb0g4ac3g9df7gf00a26cdd35d" version="2">激励咆哮</content>
+<content contentuid="h56cdffe6g9623g4647g839ag8cd406319fc5" version="3">受影响的生物的&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;翻倍。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827156a00003" version="5">荒野之召</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde2a0000c" version="1">你的五种&lt;LSTag Type="Spell" Tooltip="Shout_Rage_Totem_Container"&gt;荒蛮之心&lt;/LSTag&gt;在狂暴状态下，现在各自赋予一个独特的动作。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827156a00002" version="5">兽性支配</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde2a0000b" version="1">当你在你的&lt;LSTag Type="Spell" Tooltip="Shout_Rage_Totem_Container"&gt;荒蛮之心&lt;/LSTag&gt;之一的作用下陷入狂暴时，你将&lt;LSTag Type="Status" Tooltip="DOMINATE_PERSON"&gt;支配&lt;/LSTag&gt;你周围[1]范围内的所有野兽和怪兽。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827156a00005" version="5">荒野之嚎</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde2a0000e" version="1">狂暴状态所赋予的每个独特动作，现在可以与任意一种&lt;LSTag Type="Spell" Tooltip="Shout_Rage_Totem_Container"&gt;荒蛮之心&lt;/LSTag&gt;配合使用。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827156a00004" version="5">兽性成长</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde2a0000d" version="1">当你在&lt;LSTag Type="Spell" Tooltip="Shout_Rage_Totem_Container"&gt;荒蛮之心&lt;/LSTag&gt;的狂暴状态下造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，你的&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;提升2点。该效果持续至你狂暴状态结束。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827156a00006" version="5">图腾之怒</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde2a0000f" version="1">处于狂暴状态时，你周围[1]范围内的盟友将受益于你的&lt;LSTag Type="Spell" Tooltip="Shout_Rage_Totem_Container"&gt;荒蛮之心&lt;/LSTag&gt;的被动效果。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827156a00016" version="5">图腾之怒：熊</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde2a0001f" version="1">受影响的生物正受益于一名盟友野蛮人的&lt;LSTag Type="Status" Tooltip="RAGE_TOTEM_WOLF"&gt;熊心&lt;/LSTag&gt;效果。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827156a00026" version="5">图腾之怒：鹰</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde2a0002f" version="1">受影响的生物正受益于一名盟友野蛮人的&lt;LSTag Type="Status" Tooltip="RAGE_TOTEM_WOLF"&gt;鹰心&lt;/LSTag&gt;效果。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827156a00036" version="5">图腾之怒：麋鹿</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde2a0003f" version="1">受影响的生物正受益于一名盟友野蛮人的&lt;LSTag Type="Status" Tooltip="RAGE_TOTEM_WOLF"&gt;麋鹿心&lt;/LSTag&gt;效果。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827156a00046" version="5">图腾之怒：虎</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde2a0004f" version="1">受影响的生物正受益于一名盟友野蛮人的&lt;LSTag Type="Status" Tooltip="RAGE_TOTEM_WOLF"&gt;虎心&lt;/LSTag&gt;效果。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827156a00056" version="5">图腾之怒：狼</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde2a0005f" version="1">受影响的生物正受益于一名盟友野蛮人的&lt;LSTag Type="Status" Tooltip="RAGE_TOTEM_WOLF"&gt;狼心&lt;/LSTag&gt;效果。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g827156a6a978" version="5">荒蛮之心</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde2a6a545" version="1">受影响的生物可以将切换其&lt;LSTag Type="Spell" Tooltip="Shout_Rage_Totem_Container"&gt;荒蛮之心&lt;/LSTag&gt;作为免费动作执行。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">BERSERKER</content>
+<content contentuid="he6b4dabdg3471g4f6fg982cgd435a6f21a62" version="14">狂暴: 狂乱</content>
+<content contentuid="h4412581eg59ccg45cega74cg82e5995w9d85" version="2">一种无法控制的凶残即将吞噬你，沸腾着纯粹的恶意。你将进入一种狂乱状态，以彻底释放你纯粹的破坏性怒火。</content>
+<content contentuid="hb3a638fagbfdcg466dg93dcg3003db2a946a" version="1">狂暴: 狂乱</content>
+<content contentuid="h59751bb9g943dg4a84gb7d0g87071d1a2932" version="2">让自己迷失于愤怒之中，彻底进入&lt;LSTag Type="Status" Tooltip="RAGE_FRENZY"&gt;狂乱&lt;/LSTag&gt;状态！使用&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。此外，你的徒手伤害提升。</content>
+<content contentuid="h9e5a3266g88ecg4f3ag973fgba803220b7de" version="1">狂暴: 狂乱</content>
+<content contentuid="h705ff96dgd1d9g46d7ga025g8394fb4e7de5" version="2">受影响的生物在进行&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、使用&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，以及&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]。&lt;br&gt;&lt;br&gt;此外，该生物徒手伤害提升，对物理伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并且在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="ha09dcb86gbe9eg4e61gb095g35147a8f75e1" version="4">狂乱投掷</content>
+<content contentuid="h909ab163ga33eg440cgaeb3g6b60550614f3" version="7">以&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;，将一名角色或一件物品从世界中或你的物品栏中投掷出去。</content>
+<content contentuid="he130a838gd830g48d6g9e00ga0e23c165c9f" version="1">你的&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;会影响你能投掷的重量。较重的物品会造成更多伤害。&lt;LSTag Tooltip="Thrown"&gt;投掷武器&lt;/LSTag&gt;的伤害与其近战伤害相同。</content>
+<content contentuid="h2af1e878g23b2g47cfg92c4geb61d1d7c695" version="1">狂乱负荷</content>
+<content contentuid="h527ae458g84e2g433dga0c4g378928f83126" version="2">使用狂乱动作会为你叠加一层-1的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;减值。发动致命一击将重置你的狂乱负荷。</content>
+<content contentuid="hdb57a06dg2feag4f96g9a53g029621bdc59c" version="2">狂乱打击</content>
+<content contentuid="h7cff444dga20bg4ecbg8807g7fe34851fbe3" version="4">以&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;使用你装备的近战武器进行一次具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;的攻击。</content>
+<content contentuid="he6b4dabdg3471g4f6fg982cgd435a6f3a655" version="2">碎钢者</content>
+<content contentuid="h4412581eg59ccg45cega74cg82e5995sad88" version="5">对敌人或物体造成伤害时，你无视目标对钝击、穿刺和挥砍伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;与&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="he6b4dabdg3471g4f6fg982cgd435a6fd6fb3" version="2">野性直觉</content>
+<content contentuid="h4412581eg59ccg45cega74cg82e59953d71b" version="5">处于&lt;LSTag Type="Status" Tooltip="RAGE_FRENZY"&gt;狂乱&lt;/LSTag&gt;状态时，你的&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;翻倍。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800018" version="1">杀戮快感</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000r" version="2">在&lt;LSTag Type="Status" Tooltip="RAGE_FRENZY"&gt;狂乱&lt;/LSTag&gt;状态下成功击杀目标时，立即恢复你的&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf83a335" version="1">尽情撕裂</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf8asdf8" version="2">每回合一次，你的&lt;LSTag Type="Spell" Tooltip="Target_FrenziedStrike"&gt;狂乱打击&lt;/LSTag&gt;将造成最大可能的伤害。此效果在触发&lt;LSTag Type="Passive" Tooltip="ThrilloftheKill"&gt;杀戮快感&lt;/LSTag&gt;时重置。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">Frostbreaker</content>
+<content contentuid="h40aa7e41g978dg4da6as54df84sd5f4ef803" version="1">霜击者</content>
+<content contentuid="hc526s54df84ef6s84d68f4s2e4f8d5f4880c" version="2">在严寒的山巅与冰川之巅，你磨砺了自己的怒火，使其如今变得可控而持久。</content>
+<content contentuid="h40aa7e41g978dg4da6as54df84sd55f45001" version="1">狂暴：霜击者</content>
+<content contentuid="hc526s54df84ef6s84d68f4s2e4f6s6d8f00a" version="2">进入狂暴状态，以曾锤炼你怒意的凛冽寒风环绕自身。</content>
+<content contentuid="h9c492aaag4d3cg4dc8g8bd5g12c7dd56d998" version="3">获得对所有物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;、对寒冷伤害的&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;，以及在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h40aa7e41g978dg4da6as54df84sd55f450z1" version="1">狂暴：霜击者</content>
+<content contentuid="hc526s54df84ef6s84d68f4s2e4f6s6d8f0za" version="2">受影响的生物使用&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，或在&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体或生物时，额外造成[1]寒冷伤害。&lt;br&gt;&lt;br&gt;此外，该生物徒手伤害提升，还拥有对物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;、对寒冷伤害的&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;，以及在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h40aa7e41g978dg4da6as54df84sd55f45a01" version="1">虹桥行者</content>
+<content contentuid="hc526s54df84ef6s84d68f4s2e4f6s6d8fa0a" version="2">&lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;困难地形&lt;/LSTag&gt;不再减缓你的移动，且你不会在冰面上滑倒。此外，在狂暴状态下对敌人造成伤害时，会使其陷入一回合的&lt;LSTag Type="Status" Tooltip="FROSTBITE"&gt;寒冻&lt;/LSTag&gt;状态。</content>
+<content contentuid="h40aa7e41g978dg4da6as54df84sd55f45a02" version="1">寒兆</content>
+<content contentuid="hc526s54df84ef6s84d68f4s2e4f6s6d8fa0b" version="2">在狂暴状态下，当你以近战&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;对敌人造成伤害时，会向目标周围[1]范围内的另一名敌人发射一道&lt;LSTag Type="Spell" Tooltip="Projectile_RayOfFrost"&gt;冷冻射线&lt;/LSTag&gt;。</content>
+<content contentuid="h40aa7e41g978dg4da6as54df84sd55f45a03" version="1">霜域</content>
+<content contentuid="hc526s54df84ef6s84d68f4s2e4f6s6d8fa0c" version="2">在狂暴状态下对敌人造成伤害时，为其叠加一层&lt;LSTag Type="Status" Tooltip="MAG_FROST"&gt;覆霜&lt;/LSTag&gt;效果。</content>
+<content contentuid="h40aa7e41g978dg4da6as54df84sd55f45a04" version="1">冰霜咆哮</content>
+<content contentuid="hc526s54df84ef6s84d68f4s2e4f6s6d8fa0d" version="2">战斗中，你周身散发出一片寒冰区域，对距离你[1]范围内的敌人造成等于你&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;的寒冷伤害。</content>
+<content contentuid="h40aa7e41g978dg4da6as54df84sd55f45az4" version="1">冰霜咆哮</content>
+<content contentuid="hc526s54df84ef6s84d68f4s2e4f6s6d8fazd" version="2">受影响的生物周围形成一片寒冰区域，对其周围[1]范围内的敌人造成等于其&lt;LSTag Tooltip="AbilityModifier"&gt;魅力调整值&lt;/LSTag&gt;的寒冷伤害。只要其仍处于狂暴状态，该区域就会持续存在。</content>
+<content contentuid="h40aa7e41g978dg4da6as54df84sd55f45a05" version="1">冻土突袭</content>
+<content contentuid="hc526s54df84ef6s84d68f4s2e4f6s6d8fa0e" version="2">当被敌人造成伤害时，你可以消耗&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;发动&lt;LSTag Type="Spell" Tooltip="Rush_TundralStrike"&gt;冻土突袭&lt;/LSTag&gt;，对朝向该敌人的直线范围内所有敌人造成伤害，并使其陷入一回合的&lt;LSTag Type="Status" Tooltip="CHILLED"&gt;冻僵&lt;/LSTag&gt;状态。</content>
+<content contentuid="h40aa7e41g978dg4da6as54df84sd55f45az5" version="1">冻土突袭</content>
+<content contentuid="hc526s54df84ef6s84d68f4s2e4f6s6d8faze" version="2">当被敌人造成伤害时，发动&lt;LSTag Type="Spell" Tooltip="Rush_TundralStrike"&gt;冻土突袭&lt;/LSTag&gt;，对朝向该敌人的直线范围内所有敌人造成伤害，并使其陷入一回合的&lt;LSTag Type="Status" Tooltip="CHILLED"&gt;冻僵&lt;/LSTag&gt;状态。</content>
+<content contentuid="h40aa7e41g978dg4da6as54df84sd55f45a06" version="1">冰封炼狱</content>
+<content contentuid="hc526s54df84ef6s84d68f4s2e4f6s6d8fa0f" version="2">当你掷出&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，目标将立即陷入&lt;LSTag Type="Status" Tooltip="FROZEN"&gt;冰冻&lt;/LSTag&gt;状态。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">GIANTS BLOOD</content>
+<content contentuid="h2e3d93fegae50g46bbga358g6a2471b4c7a2" version="2">巨人血脉</content>
+<content contentuid="hca7c2a37g9a04g44f9gba90gb49b269041a6" version="1">你流淌着巨人的血液，通过汲取滋养他们的原始力量，唤起他们强大的力量与惊人的体型。</content>
+<content contentuid="hf0908836g8eb4g4de8gaa00g91f1813a9a4e" version="1">狂暴: 巨人血脉</content>
+<content contentuid="hba6e0170g05cag4395ga5c4g516c15eb4413" version="3">进入狂暴状态，体型与肌肉急剧增大。</content>
+<content contentuid="h9d19297dg4dfeg48d9g84b6g8bfeac9fb332" version="1">狂暴: 巨人血脉</content>
+<content contentuid="hac1e48c9g9c61g426cg8d3bgf1efd11b08ba" version="3">受影响的生物体型与肌肉急剧增大，所有物理能力得到提升，并在所有&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;以及徒手攻击时额外造成[1]。&lt;br&gt;&lt;br&gt;此外，该生物徒手伤害提升，对物理伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并且在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h416cac70g5ef0g4496g9d89g598ec0c00001" version="1">头重脚轻</content>
+<content contentuid="h108ff3ccga8e3g43f1gbeb5g194e4990000a" version="2">狂暴状态下，你获得使用&lt;LSTag Type="Spell" Tooltip="Target_BootOfTheGiants"&gt;风暴践踏&lt;/LSTag&gt;的能力。</content>
+<content contentuid="he1ac2e58g4beeg4263g949ag4ed91b4d2f17" version="1">风暴践踏</content>
+<content contentuid="hb5750938g3692g480cga219g669d9062943b" version="2">猛烈地将一名生物踢至离你[1]远的位置。你巨大的体型使你能够移动远超常人所能承受重量的生物。</content>
+<content contentuid="h416cac70g5ef0g4496g9d89g598ec0c00002" version="1">云端之触</content>
+<content contentuid="h108ff3ccga8e3g43f1gbeb5g194e4990000b" version="2">狂暴状态下，你获得使用&lt;LSTag Type="Spell" Tooltip="Throw_MightyImpel"&gt;强力驱赶&lt;/LSTag&gt;的能力。</content>
+<content contentuid="h022a69beg6f44g412eg985fg73f398953a61" version="1">强力驱赶</content>
+<content contentuid="he647d545g4b1cg48bfg81dag9496560d6bd7" version="2">抓起并投掷一名生物或物体。你巨大的体型使你能够移动远超常人所能承受重量的生物。</content>
+<content contentuid="he3cc38b0g238bg416dg86s45d6f4s64d485d" version="1">&lt;LSTag Type="Image" Info="SoftWarning"/&gt;目标若是巨大体型，则无法被投掷。</content>
+<content contentuid="h416cac70g5ef0g4496g9d89g598ec0c00003" version="1">破势者</content>
+<content contentuid="h108ff3ccga8e3g43f1gbeb5g194e4990000c" version="2">狂暴状态下进行近战攻击时，会对周围[1]范围内的目标造成等同于你野蛮人等级的伤害。此效果可随时开关。</content>
+<content contentuid="h416cac70g5ef0g4496g9d89g598ec0c00004" version="1">前排粉碎者</content>
+<content contentuid="h108ff3ccga8e3g43f1gbeb5g194e4990000d" version="2">使用&lt;LSTag Type="Spell" Tooltip="Target_BootOfTheGiants"&gt;风暴践踏&lt;/LSTag&gt;或&lt;LSTag Type="Spell" Tooltip="Throw_MightyImpel"&gt;强力驱赶&lt;/LSTag&gt;使敌人位移后，该敌人将进入&lt;LSTag Type="Status" Tooltip="GIANT_STAGGERED"&gt;蹒跚&lt;/LSTag&gt;状态。在使另一生物蹒跚后，你可以立即冲向其位置，并用武器猛击他们。</content>
+<content contentuid="h416cac70g5ef0g4496g9d89g598ec0c000a4" version="1">蹒跚</content>
+<content contentuid="h108ff3ccga8e3g43f1gbeb5g194e499000ad" version="2">受影响的生物将容易受到施加此状态的野蛮人发动的必然命中后续攻击。</content>
+<content contentuid="h416cac70g5ef0g4496g9d89g598ec0c00aa4" version="1">前排粉碎者</content>
+<content contentuid="h108ff3ccga8e3g43f1gbeb5g194e49900aad" version="2">冲向一名&lt;LSTag Type="Status" Tooltip="GIANT_STAGGERED"&gt;蹒跚&lt;/LSTag&gt;的生物，用武器猛击他们。</content>
+<content contentuid="h416cac70g5ef0g4496g9d89g598ec0c00005" version="1">重击之威</content>
+<content contentuid="h108ff3ccga8e3g43f1gbeb5g194e4990000e" version="2">狂暴状态下，对大型及更小体型的生物造成的伤害掷骰将获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h108ff3ccga8e3g43f1gbeb5g194e49900006" version="1">泰坦之力</content>
+<content contentuid="h108ff3ccga8e3g43f1gbeb5g194e4990000f" version="2">在狂暴状态下，对其他生物造成伤害时总会使其陷入&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;状态。此外，你的&lt;LSTag Tooltip="TwoHanded"&gt;非两用武器&lt;/LSTag&gt;现在被视为&lt;LSTag Tooltip="Versatile"&gt;两用武器&lt;/LSTag&gt;，使你可以双持它们。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">HELLSLAYER</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f00000" version="2">玫棘哀魂</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f0000z" version="1">你的怒火深植于过去的伤痕，阴燃不息。往昔的荆棘淬炼出你的力量与坚韧。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f00001" version="2">荆棘血脉</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f0000a" version="1">获得&lt;LSTag Type="Spell" Tooltip="Shout_Rage_Rosemourn"&gt;狂暴：荆棘血脉&lt;/LSTag&gt;。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f000z1" version="2">狂暴：荆棘血脉</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f000za" version="1">陷入狂暴，使自身覆满荆棘。以近战&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;对你造成伤害的敌人将受到[1]并叠加一层&lt;LSTag Type="Status" Tooltip="BLEEDING"&gt;流血&lt;/LSTag&gt;。此外，移动时你会在身后留下&lt;LSTag Type="Spell" Tooltip="Target_SpikeGrowth"&gt;荆棘丛生&lt;/LSTag&gt;的轨迹。&lt;br&gt;&lt;br&gt;狂暴期间，你和周围[2]范围内的盟友免疫荆棘丛生与&lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;困难地形&lt;/LSTag&gt;的效果。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f00zz1" version="2">狂暴：荆棘血脉</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f00zza" version="1">受影响生物覆满荆棘，其所有&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;和徒手攻击额外造成[1]伤害。&lt;br&gt;&lt;br&gt;此外，该生物徒手伤害提升，获得对物理伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并且在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;另外，以近战&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;对其造成伤害的敌人将受到[2]并叠加一层&lt;LSTag Type="Status" Tooltip="BLEEDING"&gt;流血&lt;/LSTag&gt;。该生物移动时会在身后留下&lt;LSTag Type="Spell" Tooltip="Target_SpikeGrowth"&gt;荆棘丛生&lt;/LSTag&gt;的轨迹，且该生物和其周围[3]范围内的盟友免疫荆棘丛生与&lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;困难地形&lt;/LSTag&gt;的效果。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f0zzz1" version="2">荆棘庇护</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f0zzza" version="1">受影响生物免疫荆棘丛生与&lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;困难地形&lt;/LSTag&gt;的效果。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f00002" version="2">血藤攫握</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f0000b" version="1">获得&lt;LSTag Type="Spell" Tooltip="Target_BloodvineGrasp"&gt;血藤攫握&lt;/LSTag&gt;。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f000z2" version="2">血藤攫握</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f000zb" version="1">将一个目标向你拉近至多[1]，并使其陷入&lt;LSTag Type="Status" Tooltip="BLEEDING"&gt;流血&lt;/LSTag&gt;。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f00003" version="2">倒刺保护</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f0000c" version="1">当你周围[1]范围内的一名盟友遭到攻击时，你可以消耗&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;，对其攻击者使用&lt;LSTag Type="Spell" Tooltip="Target_BloodvineGrasp"&gt;血藤攫握&lt;/LSTag&gt;。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f000z3" version="2">倒刺保护</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f000zc" version="1">当你周围[1]范围内的一名盟友遭到攻击时，作为&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;对其攻击者使用&lt;LSTag Type="Spell" Tooltip="Target_BloodvineGrasp"&gt;血藤攫握&lt;/LSTag&gt;。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f00004" version="2">坠棘</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f0000d" version="1">使一名敌人因坠落受到伤害时，将对其以及其周围[2]范围内的所有敌人额外造成[1]。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f000z4" version="2">荆棘迸发</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f000zd" version="1">爆发荆棘，对附近所有敌人造成伤害。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f00005" version="2">血藤密丛</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f0000e" version="1">进入狂暴时，在你脚下创造一片[1]范围的&lt;LSTag Type="Spell" Tooltip="Target_SpikeGrowth"&gt;荆棘丛生&lt;/LSTag&gt;区域。此外，你习得&lt;LSTag Type="Spell" Tooltip="Shout_BloodvineEruption"&gt;血藤爆发&lt;/LSTag&gt;</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f00006" version="2">荆棘之心</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f0000f" version="1">回合结束时，你对周围[2]范围内的所有敌人造成[1]。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">PATH OF FEROCITY</content>
+<content contentuid="h40aa7e41g978dg4da0g8da0gc654530f34d7" version="1">狂野之魂</content>
+<content contentuid="h98bdd3bag3777g4870ga094g8362c31c855s" version="14">狂暴: 狂野之魂</content>
+<content contentuid="hc52dfbcfgb62ag4e72g9ea9gc1234b3518eb" version="2">一股魔法能量在你体内翻涌，随时可能爆发。即使处于狂暴状态，你依然能够施放法术。此外，当你施放1环或更高环阶的法术时，有可能触发一次正面的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;激涌。</content>
+<content contentuid="h98bdd3bag3777g4870ga094g8362c31c855b" version="14">狂暴: 狂野之魂</content>
+<content contentuid="h995ccd55gf9b2g4325gb9a8g6d80d7b8830e" version="2">陷入&lt;LSTag Type="Status" Tooltip="RAGE_MAGIC"&gt;狂暴&lt;/LSTag&gt;，释放你体内翻涌的魔法能量。你施放法术、进行&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、使用&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，或&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体与生物时，额外造成[1]。此外，你的徒手伤害提升。此种狂暴允许你继续施放法术。</content>
+<content contentuid="hb5a027a4g2934g40bfga5e1g7cb82126a921" version="14">狂暴：狂野之魂</content>
+<content contentuid="h87a4cfdbg2ba1g4a61gbbe7g540a256a9216" version="2">受影响的生物在施放法术、进行&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;、使用&lt;LSTag Type="Spell" Tooltip="Throw_ImprovisedWeapon"&gt;临时武器&lt;/LSTag&gt;，或&lt;LSTag Type="Spell" Tooltip="Throw_Throw"&gt;投掷&lt;/LSTag&gt;物体与生物时，额外造成[1]。&lt;br&gt;&lt;br&gt;此外，该生物徒手伤害提升，对元素伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并且在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;在此类狂暴状态下仍可继续施放法术，且当施放1环或更高环阶的法术时，有可能触发一次正面的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;激涌。</content>
+<content contentuid="h98bdd3bag3777g4870ga094g8362c31ieiid" version="14">混乱咆哮</content>
+<content contentuid="hc52dfbcfgb62ag4e72g9ea9gc1234b3939dd" version="2">当你进入&lt;LSTag Type="Status" Tooltip="RAGE_MAGIC"&gt;狂暴&lt;/LSTag&gt;状态时，立即经历一次野蛮的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌。你的怒火扭曲了内在的魔网，导致浪涌发生变异，产生新的、独特的效果。受到伤害时，攻击者可能经历一次负面的狂野魔法浪涌。</content>
+<content contentuid="h851e49beg9dd7g4b09g88c2g3149c6d03a66" version="2">动荡回复</content>
+<content contentuid="h851e49beg9dd7g4b09g88c2g3149c6d0b826" version="2">造成击杀时，你回复一枚野蛮人职业给予的最高环阶&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="h98bdd3bag3777g4870ga094g8362c31ndkii" version="14">机遇浪涌</content>
+<content contentuid="hc52dfbcfgb62ag4e72g9ea9gc1234b36a99a" version="2">造成击杀时，你立即经历一次积极的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌。此外，掷出&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，你的目标立即会经历一次负面的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌。这些效果每回合各只能触发一次。</content>
+<content contentuid="h98bdd3bag3777g4870ga094g8362c319399d" version="14">狂野嗜血</content>
+<content contentuid="hc52dfbcfgb62ag4e72g9ea9gc1234b32iuye" version="2">当你造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，可以自由动作施放一次法术。此效果每回合只能触发一次。</content>
+<content contentuid="h98bdd3bag3777g4870ga094g8362c31c8a47" version="14">顽强混沌</content>
+<content contentuid="hc52dfbcfgb62ag4e72g9ea9gc1234b356a95" version="2">当你进入&lt;LSTag Type="Status" Tooltip="RAGE_MAGIC"&gt;狂暴&lt;/LSTag&gt;状态时，你周围[1]范围内的所有盟友立即经历一次积极的&lt;LSTag Tooltip="WildMagic"&gt;狂野魔法&lt;/LSTag&gt;浪涌。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">STONEBREAKER</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e00001" version="1">淬炼之怒</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e0000a" version="2">你在战场上的凶猛散发出一种浓烈的死亡气息。&lt;br&gt;对于所有目睹你的人来说，都是一种彻底的恐惧。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800009" version="1">凶蛮强袭</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000i" version="2">狂暴状态下，所有伤害掷骰获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800001" version="1">凶蛮重击</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000a" version="2">你掷出&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，则额外投掷一个伤害骰。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800002" version="1">危机感知</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000b" version="2">你可以消耗一个&lt;LSTag Type="ActionResource" Tooltip="Rage"&gt;狂暴次数&lt;/LSTag&gt;，强制使任意一次&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;成功。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf8000z2" version="1">危机感知</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf8000zb" version="2">强制使任意一次&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;成功。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf86a921" version="1">死亡凝视</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf821a64" version="2">消耗你的&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;，尝试对目标造成&lt;LSTag Type="Status" Tooltip="INTIMIDATING_PRESENCE"&gt;威慑&lt;/LSTag&gt;效果。</content>
+<content contentuid="h690cd7b3g9732g415fga495g6918146ad266" version="2">怒目之威</content>
+<content contentuid="heb6e4d12g04eag4dbcgba42gc1bc6b5e3ca0" version="4">恐吓一名敌人，试图在其心中灌注强烈的&lt;LSTag Type="Status" Tooltip="INTIMIDATING_PRESENCE"&gt;威慑感&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800003" version="1">对峙</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000c" version="2">若敌人对你造成伤害，你可以使用&lt;LSTag Type="ActionResource" Tooltip="Rage"&gt;狂暴充能&lt;/LSTag&gt;，尝试对其造成&lt;LSTag Type="Status" Tooltip="INTIMIDATING_PRESENCE"&gt;威慑&lt;/LSTag&gt;效果。</content>
+<content contentuid="heb6e4d12g04eag4dbcgba42gc1bc6b56a945" version="4">若敌人对你造成伤害，尝试在其心中灌注强烈的&lt;LSTag Type="Status" Tooltip="INTIMIDATING_PRESENCE"&gt;威慑感&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800005" version="1">狂暴重击</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000e" version="2">狂暴状态下，触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需的数值降低1点。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800006" version="1">大地奔行</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000f" version="2">&lt;LSTag Type="Status" Tooltip="DIFFICULT_TERRAIN"&gt;困难地形&lt;/LSTag&gt;不再使你减速。狂暴状态下，你获得&lt;LSTag Type="Status" Tooltip="WATER_WALK_BARBARIAN"&gt;水上行走&lt;/LSTag&gt;的效果。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800007" version="1">难挡巨力</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000g" version="2">当你在狂暴状态下对敌人或物体造成伤害时，无视所有物理&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800008" version="1">巅峰体魄</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000h" version="2">在所有基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上获得&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，你的力量属性提升[1]点。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800010" version="1">山岳之怒</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000j" version="2">狂暴状态下，你同时获得&lt;LSTag Type="Status" Tooltip="ENLARGE_BARBARIAN"&gt;巨化&lt;/LSTag&gt;效果。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800011" version="1">不败之怒</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000k" version="2">当你生命值低于总生命值的25%时，可以使用你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;进行一次额外的&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800111" version="1">不败之怒</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80001k" version="2">受影响的生物可使用其&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;额外进行一次&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;。此状态在其生命值低于其最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;的25%时持续生效。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800211" version="1">不败之怒</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80002k" version="2">使用你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;额外进行一次&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800012" version="1">狂暴生机</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000l" version="2">狂暴状态下，每回合自动恢复+1d6点&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800013" version="1">不屈耐力</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000m" version="2">当你在总&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;低于一半时开始你的回合，你将获得对所有伤害的&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;，持续至你下个回合开始。此效果每场战斗只能触发一次。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800z13" version="1">不屈耐力</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf8000zm" version="2">受影响的生物对所有形式的伤害具有&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800014" version="1">扯烂撕碎</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000n" version="2">每回合一次，当你造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，目标周围[1]范围内的敌人可能会陷入&lt;LSTag Type="Status" Tooltip="INTIMIDATING_PRESENCE"&gt;威慑&lt;/LSTag&gt;状态。此效果每回合只能触发一次。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800015" version="1">怒意扎根</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000o" version="2">在任何战斗遭遇开始时，你以一个免费动作进入狂暴状态。在任何战斗遭遇结束时，若你仍处于狂暴状态，则恢复一点&lt;LSTag Type="ActionResource" Tooltip="Rage"&gt;狂暴充能&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800016" version="1">淬炼反击</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000p" version="2">处于狂暴状态时，获得在受到伤害后立即反击的能力：消耗你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;，对攻击者进行一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800116" version="1">淬炼反击</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80011p" version="2">狂暴状态下，受到伤害时立即反击，对攻击者进行一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800017" version="1">恐怖咆哮</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000q" version="2">当你进入狂暴状态时，有几率使周围[1]范围内的所有敌人陷入&lt;LSTag Type="Status" Tooltip="INTIMIDATING_PRESENCE"&gt;威慑&lt;/LSTag&gt;状态。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800020" version="1">无阻野兽</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000t" version="2">你的最大&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;因你所获得的每个等级而增加2点。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800019" version="1">不息狂暴</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000s" version="2">每回合首次对敌人造成伤害时，你将恢复相当于所造成伤害一半的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;。</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf800004" version="1">势不可挡</content>
+<content contentuid="66706bd4b60a4ca88b703f3fc04bfaf80000d" version="2">狂暴状态下，所有成功的近战攻击和投掷类&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;都有几率使目标陷入&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒地&lt;/LSTag&gt;状态。</content>
+
+<content contentuid="79884b545bb749039066e9e1d3651a640000a" version="1">狂暴中，受到的所有伤害-2。</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f000z5" version="2">血藤爆发</content>
+<content contentuid="e45b631605924e679e7ea6024bc4911f000ze" version="1">将附近所有敌人向你拉动至多[1]，并使它们&lt;LSTag Type="Status" Tooltip="BLEEDING"&gt;流血&lt;/LSTag&gt;。</content>
+<content contentuid="h9c492aaag4d3cg4dc8g8bd5g12c7dd5magic" version="3">对元素伤害具有&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;，并且在基于&lt;LSTag Tooltip="Strength"&gt;力量&lt;/LSTag&gt;的&lt;LSTag Tooltip="AbilityCheck"&gt;属性检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;上具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="h98bdd3bag3777g4870ga094g8362c31939zd" version="14">狂野嗜血</content>
+<content contentuid="hc52dfbcfgb62ag4e72g9ea9gc1234b32iuze" version="2">受影响的生物可以自由动作施放一次法术。</content>
+</contentList>

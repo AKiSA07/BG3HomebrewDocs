@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+
+<content contentuid="0000000000000000000000000000000000000" version="1">RANGER</content>
+<content contentuid="h4c613264gb41123r6ega54wef6584s6e4f65" version="4">自然专注充能：3</content>
+<content contentuid="h50416111g8a61g4293r87ys9df87983rofef" version="2">你每次&lt;LSTag Tooltip="ShortRest"&gt;短休&lt;/LSTag&gt;获得3点自然专注充能，可用于召唤你的游侠伙伴或发射多种类型的箭矢。</content>
+<content contentuid="hffaccf0ag0569g4b24gb7bfg483838dkhdic" version="1">RANGERCOMPANION</content>
+<content contentuid="hffaccf0ag0569g4b24gb7bfg483838d38ddd" version="1">RANGERCOMPANIONTAGFORRANGEROVERHAUL</content>
+<content contentuid="hbb03d064gbcccg4dc6ga018g917fc5616bc1" version="3">你与你的游侠伙伴之间的羁绊牢不可破。随着你游侠等级的提升，其属性也会随之增强。&lt;br&gt;&lt;br&gt;此外，你的游侠伙伴会根据你升级时获得的不同被动效果，获得相应的被动能力。</content>
+<content contentuid="hdea6e468g7f71g48f6gaf6fg36fce0dfa091" version="3">游侠伙伴</content>
+<content contentuid="f3e644b1265f469bbb959e1a73bc2d6f00001" version="1">召唤游侠伙伴</content>
+<content contentuid="779eb310c0a341c8b24b0441abdecb0f0000a" version="2">召唤一只你选择的野兽伙伴。随着你的等级提升，你的伙伴也会变得越来越强大。</content>
+<content contentuid="hf2d30149g1349g4008g9807g532569db7932" version="2">受影响的生物，其属性会随着召唤它的游侠的每一等级而提升。&lt;br&gt;&lt;br&gt;此外，它还会根据其游侠所拥有的被动效果，获得各种被动能力。</content>
+<content contentuid="hffaccf0ag0569g4b24gb7bfg470a9169ad4c" version="1">自然专注</content>
+<content contentuid="h2ee6856age76eg452dga908g11fe6f0034f3" version="1">作为游侠，你可以使用独特技能的次数。</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412a2d2d5" version="1">自然移动</content>
+<content contentuid="d3e15e63749c4b62b8e7760cc707412ssd6d8" version="3">使用你的&lt;LSTag Type="ActionResource" Tooltip="NaturalRecoveryPoint"&gt;自然专注&lt;/LSTag&gt;来施展&lt;LSTag Type="Spell" Tooltip="Shout_Dash"&gt;疾走&lt;/LSTag&gt;、&lt;LSTag Type="Spell" Tooltip="Shout_Disengage"&gt;撤离&lt;/LSTag&gt;和&lt;LSTag Type="Spell" Tooltip="Shout_Hide"&gt;躲藏&lt;/LSTag&gt;。此效果可随时切换开启或关闭。</content>
+<content contentuid="hf81c1131g8ee2g49b1g92bcg1f1492516194" version="1">熊伙伴</content>
+<content contentuid="hc6e5b429g521cg4b5ag809fg4a808e557f7a" version="3">召唤一只熊，它能承受猛烈的攻击，并用它的&lt;LSTag Type="Spell" Tooltip="Shout_GoadingRoar_Bear_Summon"&gt;挑衅怒吼&lt;/LSTag&gt;吸引敌人的注意力。</content>
+<content contentuid="h909e2040g6908g4b92ga1c2gbd1983211c45" version="2">凶猛利爪</content>
+<content contentuid="he2a817c0g03abg4b3cgbdb7gc58bab6f2065" version="3">用凶猛的爪子猛击，有可能使目标&lt;LSTag Type="Status" Tooltip="DISARMED"&gt;缴械&lt;/LSTag&gt;。如果目标没有持握武器，则改为使其&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;。</content>
+<content contentuid="hdea6e468g7f71g48f6gaf6fg36fce0dz6e5e" version="3">熊之毁灭</content>
+<content contentuid="hdea6e468g7f71g48f6gaf6fg36fce0d72hd5" version="3">扑向你的目标，可能将被你体重压住的敌人击成&lt;LSTag Type="Status" Tooltip="PRONE"&gt;倒伏&lt;/LSTag&gt;状态。</content>
+<content contentuid="hf81c1131g8ee2g49b1g92bcg1f149256a978" version="1">双脊龙伙伴</content>
+<content contentuid="hc6e5b429g521cg4b5ag809fg4a808e5sdf45" version="3">召唤一只双脊龙，它能向敌人&lt;LSTag Type="Spell" Tooltip="Projectile_CorrosiveSpit_Dilophosaurus"&gt;喷射酸液&lt;/LSTag&gt;。</content>
+<content contentuid="h77e5b733ge51ag4087gae8eg143de1945411" version="1">猛扑</content>
+<content contentuid="h219f44f4ga9dag4f80gbb76g22019896a998" version="3">扑向敌人，用你的爪子对其进行攻击。</content>
+<content contentuid="h77e5b733ge51ag4087gae8eg143de198a454" version="1">缴械撕咬</content>
+<content contentuid="h219f44f4ga9dag4f80gbb76g220198912645" version="3">用你的利齿紧紧咬住生物的手臂，可能将其&lt;LSTag Type="Status" Tooltip="DISARMED"&gt;缴械&lt;/LSTag&gt;。</content>
+<content contentuid="h14c28f09g08b8g4a49ga4a6gabd1672aa986" version="1">恐鸦伙伴</content>
+<content contentuid="hd1bff254gfc3dg401cgb590gc8b36e96c2cf" version="3">召唤一只恐鸦，它能飞行，并用&lt;LSTag Type="Spell" Tooltip="Target_RendVision_Raven_Summon"&gt;致盲&lt;/LSTag&gt;技能攻击敌人。</content>
+<content contentuid="h13e52023g1bb7g42a2g8629gef70c1fff41d" version="1">恐狼伙伴</content>
+<content contentuid="h8a1354dbg92dcg462dga430g562e881b59d3" version="2">召唤一只狼，它能造成毁灭性的伤口，并用它的&lt;LSTag Type="Spell" Tooltip="Shout_PackHowl_Wolf_Dire"&gt;嚎叫&lt;/LSTag&gt;激励队伍继续前进。</content>
+<content contentuid="hdea6e468g7f71g48f6gaf6fg36fce0du47dj" version="3">狼群之嚎</content>
+<content contentuid="hdea6e468g7f71g48f6gaf6fg36fce0d8fh3k" version="3">额外召唤一只狼来协助你进行战斗。此动作同一时间仅可召唤一只狼。</content>
+<content contentuid="h79a9c734g4489g4ceag905fg6a15ebcf0238" version="1">巨型蜘蛛伙伴</content>
+<content contentuid="h004521f9gf207g4263ga129g05fce1ef59fe" version="3">召唤一只巨型蜘蛛，它能发射&lt;LSTag Type="Spell" Tooltip="Target_Web_Spider_Summon"&gt;蛛网&lt;/LSTag&gt;，并用它的&lt;LSTag Type="Spell" Tooltip="Target_Bite_GiantSpider_Wildshape"&gt;撕咬&lt;/LSTag&gt;对敌人造成&lt;LSTag Type="Status" Tooltip="POISONED"&gt;中毒&lt;/LSTag&gt;效果。</content>
+<content contentuid="h116ba0c1g51dfg46dbg9f47g8558d9af5422" version="1">灭族者</content>
+<content contentuid="h2ad75116g5840g449cg83d6geac4697f474d" version="2">获得同时攻击两名彼此距离在[1]以内的生物的能力。</content>
+<content contentuid="h22e88128g36c8g4cedgbad1g942fe6401a75" version="1">灭族者（近战）</content>
+<content contentuid="h4a5c145dgd1adg4034ga26bg8781dcb9fbd4" version="3">选择两名彼此靠近的生物。先攻击第一个目标，随后可立即以一个自由动作对第二个目标进行一次额外的&lt;LSTag Tooltip="AttackRoll"&gt;攻击&lt;/LSTag&gt;。</content>
+<content contentuid="h75a771c9g1465g4ad8gb033gb5152ef8b463" version="1">灭族者（远程）</content>
+<content contentuid="h73ac8ed9g617cg427fgbd38g5c006d21b6c7" version="4">选择两名彼此靠近的生物。先攻击第一个目标，随后可立即以一个自由动作对第二个目标进行一次额外的&lt;LSTag Tooltip="AttackRoll"&gt;攻击&lt;/LSTag&gt;。</content>
+<content contentuid="h75a771c9g1465g4ad8gb033gb5152ef8b464" version="1">灭族者（火器）</content>
+<content contentuid="h73ac8ed9g617cg427fgbd38g5c006d21b6c8" version="4">选择两名彼此靠近的生物。先攻击第一个目标，随后可立即以一个自由动作对第二个目标进行一次额外的&lt;LSTag Tooltip="AttackRoll"&gt;攻击&lt;/LSTag&gt;。</content>
+<content contentuid="ha95b80e6gfab1g47d2gb2d6g32be2f4e5f49" version="1">灭族者追击（火器）</content>
+<content contentuid="h8ec4fb9cg49deg4e8ag9f7agd6e44bf66b9f" version="1">灭族者</content>
+<content contentuid="h8d41be71g1eecg4e2cg8d5egcbfbc41c594c" version="2">受此状态影响的生物将暴露于施加该状态的游侠的一次额外免费攻击之下。</content>
+<content contentuid="h4d476cb8gfa45g4f4cga9d1gdeoeoifoidd2" version="1">鹰眼</content>
+<content contentuid="h20b19b1bg5da3g41d4g901bgd987q9wdkfw5" version="3">当你进行具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，你的伤害掷骰也同时具有优势。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">BEASTMASTER</content>
+<content contentuid="h2accac8fg28eeg4d85gb412g2f6f8ec2d756" version="1">你选择培养与野兽伙伴之间的羁绊，这一选择将同等程度地强化你们双方。</content>
+<content contentuid="hdea6e468g7f71g48f6gaf6fg36fce0dfy4f2" version="3">永不退却</content>
+<content contentuid="hdea6e468g7f71g48f6gaf6fg36fce0df6568" version="3">你不会触发借机攻击。</content>
+<content contentuid="hdea6e468g7f71g48f6gaf6fg36fce0d73jd8" version="3">幽影之羽</content>
+<content contentuid="hdea6e468g7f71g48f6gaf6fg36fce0d25d5d" version="3">创造一片黑暗区域，所有进入其中的生物都会被&lt;LSTag Type="Status" Tooltip="BLINDED"&gt;致盲&lt;/LSTag&gt;。</content>
+<content contentuid="h42fd1334g1251g4ce6gbcd8gc38a02443a74" version="3">撤离</content>
+<content contentuid="h9540ee6cg45d6g4d44g9165gd43asdf125de" version="3">荒野之矛</content>
+<content contentuid="heab073adgda32g4f3bgbd79asdfs96546588" version="3">你的游侠伙伴造成的伤害掷骰具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。然而，对其发动的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;也同样具有优势。此效果可随时切换开启或关闭。</content>
+<content contentuid="h9540ee6cg45d6g4d44g916s5453asdf125de" version="3">荒野之矛</content>
+<content contentuid="heab073adgda32g4f3bgbd6s852fs96546588" version="3">你的游侠伙伴造成的伤害掷骰具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。然而，对其发动的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;也同样具有优势。此效果可随时切换开启或关闭。</content>
+<content contentuid="h0f5c3539g18bbg4891ga824g82716a6a6885" version="2">荒野之矛</content>
+<content contentuid="h93857089gb140g4c33ga0a9g26fde3asdf88" version="7">受影响的生物在进行伤害掷骰时具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。然而，敌人在对其发动&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时也同样具有优势。</content>
+<content contentuid="h940ee6cg45d6g4d44g9165gd4asdfsfff5de" version="3">林野协同</content>
+<content contentuid="heab073adgda32g4f3bgbd79asdsdf6s54588" version="3">在战斗中，当你与你的游侠伙伴距离在[1]以内时，你们双方的伤害掷骰、&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免掷骰&lt;/LSTag&gt;均获得+1d4加值。</content>
+<content contentuid="h940ee6cg45d6g4d44g91656s9asdfsfff5de" version="3">林野协同</content>
+<content contentuid="heab073adgda32g4f3bgbd7s9ddsdf6s54588" version="3">受此状态影响的生物在其与召唤它的游侠保持[1]以内距离时，为其提供+1d4的伤害掷骰、&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免掷骰&lt;/LSTag&gt;加值。</content>
+<content contentuid="h940ee6cg45d6g4d44g91656s9asd6a9545de" version="3">林野协同</content>
+<content contentuid="heab073adgda32g4f3bgbd7s9ddsdfsds1588" version="3">受此状态影响的生物在其与自己的游侠伙伴保持[1]以内距离时，其伤害掷骰、&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免掷骰&lt;/LSTag&gt;获得+1d4加值。</content>
+<content contentuid="h9540ee6cg45d6g4d44g9165gd431ac402999" version="3">兽性狂怒</content>
+<content contentuid="heab073adgda32g4f3bgbd79g117c9d7ieijf" version="3">你的游侠伙伴每回合可额外进行一次免费攻击。</content>
+<content contentuid="h0da46890gdf01g4aafg8838g448555d029dd" version="3">兽性狂怒</content>
+<content contentuid="h02b7f6d6gab29g416dgbb6bge805faa929ee" version="3">受影响的生物每回合可额外进行一次免费攻击。</content>
+<content contentuid="h9540ee6cg45d6g4d44g9165gd431acadfd21" version="3">致命羁绊</content>
+<content contentuid="heab073adgda32g4f3bgbd79g117c9dwer987" version="3">当你击杀一个目标后，下一次你的游侠伙伴造成的伤害将视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。反之，当你的游侠伙伴击杀一个目标后，你下一次造成的伤害也将视为重击。</content>
+<content contentuid="h9540ee6cg45d6g4d44g9165gd431acadfd22" version="3">致命羁绊</content>
+<content contentuid="heab073adgda32g4f3bgbd79g117c9dwer988" version="3">当你的游侠伙伴击杀一个目标后，你下一次造成的伤害将视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h9540ee6cg45d6g4d44g9165gd431aca6a985" version="3">致命羁绊</content>
+<content contentuid="heab073adgda32g4f3bgbd79g117c9dwdfsd4" version="3">受影响的生物下一次造成伤害时，将视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h9540ee6cg45d6g4d44g9165gd431ac46a978" version="3">野兽狂暴</content>
+<content contentuid="heab073adgda32g4f3bgbd79g117c9d72345j" version="3">你的游侠伙伴获得一个额外的&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;。</content>
+<content contentuid="h0da46890gdf01g4aafg8838g448555d9292k" version="3">野兽狂暴</content>
+<content contentuid="h02b7f6d6gab29g416dgbb6bge805faamcnnc" version="3">受影响的生物获得一个额外的&lt;LSTag Tooltip="Action"&gt;动作&lt;/LSTag&gt;。</content>
+<content contentuid="h940ee6cg45d6g4d44g91655d6f8e5f22f545" version="3">群狼之首</content>
+<content contentuid="heab073adgda32g4f3bgbd66d9f8898f5f875" version="3">获得同时召唤两只相同游侠伙伴的能力。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">GLOOM STALKER</content>
+<content contentuid="hfad5bf4eg0236g4af2g970agfdc9c73a5452" version="2">追猎者先机</content>
+<content contentuid="hafc743f7g5d89g4175g80bfg869c346a9889" version="9">获得+[1]的先攻加值。此外，你能在黑暗中视物，无论该黑暗是魔法还是非魔法的，最远可达[2]。此外，在任何战斗遭遇开始时，你获得&lt;LSTag Type="Status" Tooltip="DREAD_SHOT"&gt;惧怖射击&lt;/LSTag&gt;，使你能进行一次武器攻击，该攻击必定视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h8fe2d065g37c5g4c09ga086gb6a1db243351" version="2">惧怖射击</content>
+<content contentuid="h0ed18fffge19bg4abag838fg1ed1692e591e" version="2">受影响的生物可以进行一次武器攻击，该攻击必定造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h7ce4cdaag2747g414ag9e70g89a77ab8cc20" version="2">惧怖射击（近战）</content>
+<content contentuid="hd200815fge088g41d7g9179ga61be33d8d78" version="3">对目标发动一次迅捷而精准的额外武器攻击。该攻击必定视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h38398cbag8289g448bg92f7g74f83f0c1de6" version="2">惧怖射击（远程）</content>
+<content contentuid="h6a71465dgecf3g4923g977fgb042eba92178" version="3">对目标发动一次迅捷而精准的额外武器攻击。该攻击必定视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h38398cbag8289g448bg92f7g74f83f0c1de7" version="2">惧怖射击 (火器)</content>
+<content contentuid="hae000758g2c53g402cgb846g1e5a4c39d397" version="2">追猎者欺诈</content>
+<content contentuid="hb8bf311cg5a03g46a9g888bgceed226284f5" version="2">当你的一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，你可以消耗你的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;，使其变为成功。</content>
+<content contentuid="hae000758g2c53g402cgb846g1e5a4c36a987" version="2">追猎者欺诈</content>
+<content contentuid="hb8bf311cg5a03g46a9g888bgceed2265d552" version="2">当你的一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;失败时，使其变为成功。</content>
+<content contentuid="hfad5bf4eg0236g4af2g970agfdc9c7d219e1" version="2">杀手迅捷</content>
+<content contentuid="hafc743f7g5d89g4175g80bfg869c348717ec" version="9">每回合一次，当你造成击杀时，立即刷新&lt;LSTag Type="Status" Tooltip="DREAD_SHOT"&gt;惧怖射击&lt;/LSTag&gt;。</content>
+<content contentuid="hfad5bf4eg0236g4af2g970agfdc9c70a5235" version="2">惧怖箭矢</content>
+<content contentuid="hafc743f7g5d89g4175g80bfg869c34sds687" version="9">当你对目标造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，你可以使其进入&lt;LSTag Type="Status" Tooltip="FEARED"&gt;恐惧&lt;/LSTag&gt;状态，持续一回合。</content>
+<content contentuid="hae000758g2c53g402cgb846g1e5asdfa8397" version="2">阴影追猎者残忍</content>
+<content contentuid="hb8bf311cg5a03g46a9g888bgceewersfa4f5" version="2">对处于&lt;LSTag Type="Status" Tooltip="FEARED"&gt;恐惧&lt;/LSTag&gt;状态的目标进行的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;必定视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。以此法重击时，移除目标的恐惧状态。</content>
+<content contentuid="hfad5bf4eg0236g4af2g970agfdc9c7d219e2" version="2">惧怖伏兵</content>
+<content contentuid="hafc743f7g5d89g4175g80bfg869c348717ed" version="9">战斗中每回合，你每次成功的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;都将视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="h8fe2d065g37c5g4c09ga086gb6a1db243352" version="2">惧怖伏兵</content>
+<content contentuid="h0ed18fffge19bg4abag838fg1ed1692e591f" version="9">受影响的生物在下次成功进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，都将视为&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">HUNTER</content>
+<content contentuid="h4d476cb8gfa45g4f4cga9d16a98709e9f9a2" version="2">自然猎手</content>
+<content contentuid="h20b19b1bg5da3g41d4g901b12a5113fe8115" version="2">当你使用武器造成伤害时，为目标施加一层&lt;LSTag Type="Status" Tooltip="HUNTED"&gt;猎物标记&lt;/LSTag&gt;。每层猎物标记将使目标的&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;降低[1]，最多叠加[2]层。</content>
+<content contentuid="h38ea4f90g1325g4370g88d1g28b48f722d58" version="2">猎物标记</content>
+<content contentuid="h587f4801g411bg4d92g9d70gbeef322ffss6" version="2">受此状态影响的生物正被附近的一名游侠追猎。每层猎物标记使其&lt;LSTag Tooltip="MovementSpeed"&gt;移动速度&lt;/LSTag&gt;降低[1]。此外，该生物无法使用其护甲所提供的&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;。&lt;br&gt;&lt;br&gt;若受到&lt;LSTag Type="Spell" Tooltip="Target_Help"&gt;协助&lt;/LSTag&gt;，则移除此状态。</content>
+<content contentuid="h4d476cb8gfa45g4f4cga9d13a65409e9f9a2" version="2">伺机而动</content>
+<content contentuid="h20b19b1bg5da3g41d4g901basdf813fe8115" version="2">当一名敌人对你的盟友进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，你可以消耗一点&lt;LSTag Type="ActionResource" Tooltip="NaturalRecoveryPoint"&gt;自然专注&lt;/LSTag&gt;，立即对该攻击者进行一次基于武器的攻击检定。</content>
+<content contentuid="h4d476cb8gfa45g4f4cga9d13a65409e6a988" version="2">伺机而动</content>
+<content contentuid="h20b19b1bg5da3g41d4g901basdf813f5a522" version="2">当一名敌人对你的盟友进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，对该攻击者进行一次基于武器的攻击检定。</content>
+<content contentuid="h671dedb3g21bag48d5g97998w23eyr9wyu9f" version="2">破盔者</content>
+<content contentuid="h671dedb3g21bag48d5g979eg623089r97d8f" version="5">获得使用武器攻击整群敌人的能力。</content>
+<content contentuid="h671dedb3g21bag48d5g979eg6b61817cc1e4" version="2">疾速齐射</content>
+<content contentuid="h671dedb3g21bag48d5g979eg6b61817cc1e5" version="5">向一片区域射出一阵箭雨，对每个目标分别进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。</content>
+<content contentuid="h671dedb3g21bag48d5g979eg6b61817cc1e9" version="2">豪雨弹幕</content>
+<content contentuid="h671dedb3g21bag48d5g979eg6b61817cc1e8" version="5">向一片区域射出一阵弹雨，对每个目标分别进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。</content>
+<content contentuid="ha320b97dg0f62g46a8gbf6bg983046bdc3e1" version="2">旋风斩</content>
+<content contentuid="h06746addg056dg43f1gada6g851e17ef5b22" version="5">对所有附近的敌人发动打击，对每个目标分别进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。</content>
+<content contentuid="h4d476cb8gfa45g4f4cga9d1gd0b102a255a2" version="2">神射手之眼</content>
+<content contentuid="h20b19b1bg5da3g41d4g901bgd1d616a87715" version="2">当你对一个你当前正在&lt;LSTag Type="Status" Tooltip="HUNTED"&gt;追猎&lt;/LSTag&gt;的目标造成伤害时，你的所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;获得等同于其剩余猎物标记层数的加值。</content>
+<content contentuid="h4d476cb8gfa45g4f4cga9d1gd0b109e9f9a2" version="2">狩猎之时</content>
+<content contentuid="h20b19b1bg5da3g41d4g901bgd1d613fe8115" version="2">当你对当前&lt;LSTag Type="Status" Tooltip="HUNTED"&gt;追猎&lt;/LSTag&gt;的目标造成伤害时，你的伤害掷骰具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，你在对敌人或物品造成伤害时，无视所有类型的物理&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="h4d476cb8gfa45g4f4cga9d13w5e6f5sef21e" version="2">双袭</content>
+<content contentuid="h20b19b1bg5da3g41d4g9015se46f5s4e6f8d" version="2">你的单目标边境弹道可以选择两个目标而非一个。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">SWARMKEEPER</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf00000" version="1">泥沼迷雾</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bfzzzzz" version="1">腐朽在死水中扎根。在漂浮的雾气与蔓延的腐蚀中，荒野将一切擅入者渐渐吞噬。</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf00001" version="1">蚀性泥沼</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf0000a" version="1">你和你的游侠伙伴对敌人额外造成[1]。此外，你每次造成伤害时都会施加一层&lt;LSTag Type="Status" Tooltip="ACID"&gt;强酸&lt;/LSTag&gt;。</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf00002" version="1">腐蚀绽放</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf0000b" version="1">当敌人的&lt;LSTag Type="Status" Tooltip="CORRODED"&gt;腐蚀&lt;/LSTag&gt;被移除时，其周围[1]范围内的所有敌人获得三回合的&lt;LSTag Type="Status" Tooltip="CAUSTIC_BRINE"&gt;腐蚀性卤水&lt;/LSTag&gt;。</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf00003" version="1">溶解之触</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf0000c" version="1">对敌人或物品造成伤害时，你无视所有基于强酸伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;和&lt;LSTag Tooltip="Immune"&gt;免疫&lt;/LSTag&gt;。</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf00004" version="1">灼燃辰牡</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf0000d" version="1">对受到&lt;LSTag Type="Status" Tooltip="CAUSTIC_BRINE"&gt;腐蚀性卤水&lt;/LSTag&gt;影响的生物造成伤害时，你的掷骰具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf00005" version="1">蔓延泥沼</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf0000e" version="1">&lt;LSTag Type="Status" Tooltip="Tooltip_CorrosiveBloom"&gt;腐蚀绽放&lt;/LSTag&gt;现在会无限期地对目标施加&lt;LSTag Type="Status" Tooltip="CAUSTIC_BRINE"&gt;腐蚀性卤水&lt;/LSTag&gt;，而非持续三回合。</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf00006" version="1">致命腐败</content>
+<content contentuid="5eeb4066c9f647b2909d68aabc4ac1bf0000f" version="1">对&lt;LSTag Type="Status" Tooltip="CORRODED"&gt;腐蚀&lt;/LSTag&gt;敌人造成伤害时，你必定&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。以此法重击时，移除目标的腐蚀状态。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">TWINFANG</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb0f2gb0e11e9ba758" version="1">集群牧者</content>
+<content contentuid="hf081aa54g2347g4295g85aeg8048e2e23d8d" version="1">你与周围的自然环境建立了深厚的联系，与成群的自然精魂形成了魔法纽带。</content>
+<content contentuid="hc8f4441fg5384g43e6gb731ged328dd1927e" version="1">自然的精魂向你聚集。&lt;br&gt;将你与妖精荒野相连的纽带。&lt;br&gt;将你与同伴们相连的冒险。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48000z1" version="2">召回虫群</content>
+<content contentuid="hc45663c6g382ag4c72g9678g6121ad9000za" version="2">召回你的精魂虫群，以便你可以再次使用它们。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa4800001" version="2">野蜂飞舞</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa480000a" version="6">用一群蜜蜂将自己包围。在蜜蜂环绕期间，任何对你造成&lt;LSTag Tooltip="MeleeWeaponAttack"&gt;近战武器攻击&lt;/LSTag&gt;的敌人都会受到[1]点伤害。&lt;br&gt;&lt;br&gt;此外，在该效果激活期间，你还可以驱使蜜蜂将你传送至距离你[2]范围内的一个未被占据的空间。&lt;br&gt;&lt;br&gt;或者，你可以将蜜蜂派往你选择的一个非盟友目标，在其每回合开始时对其造成穿刺伤害，数值等于其&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;乘以[3]。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa4800002" version="2">野蜂飞舞：传送</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa480000b" version="2">每回合一次，使用你的蜂群将你传送到[1]范围内的一个新位置。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa4800003" version="1">野蜂飞舞：虫咬</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa480000c" version="2">驱使你的蜂群在每个非盟友生物的回合开始时对其造成穿刺伤害，数值等于其&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;乘以[1]。&lt;br&gt;&lt;br&gt;使用此动作后，你将无法再次使用蜂灵，直至将其召回。战斗结束时，蜂灵会自动被召回。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48000z3" version="1">被蜂群包围</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48000zc" version="2">受影响的生物由于被蜂群包围，在每个回合开始时受到[1]。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48j0001" version="2">水母群舞</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48j000a" version="6">用一群水母将自己包围。在战斗中被水母环绕时，你每回合恢复的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;等于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;乘以[1]。&lt;br&gt;&lt;br&gt;此外，当你受到伤害时，你的水母会反击攻击者，对其造成[2]。&lt;br&gt;&lt;br&gt;或者，你可以将水母派往你选择的一名盟友目标，使其获得上述保护效果。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48j0002" version="2">水母群舞：保护</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48j000b" version="2">使用你的水母群在你受到伤害时反击靠近的敌人，造成[1]。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48j0003" version="1">水母群舞：抚慰</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48j000c" version="2">在战斗中驱使你的水母群抚慰一名盟友的伤口，使其每回合恢复的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;等于其&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;乘以[1]。此外，当敌人对其造成伤害时，水母会反击攻击者，造成[2]，并且该盟友可随时将水母转移至另一个由其选择的目标。&lt;br&gt;&lt;br&gt;使用此动作后，你将无法再次使用水母灵体，直至将其召回。战斗结束时，灵体会自动被召回。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48j00z3" version="1">水母抚慰</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48j00zc" version="2">受影响的生物每回合恢复的&lt;LSTag Tooltip="HitPoints"&gt;生命值&lt;/LSTag&gt;等于其&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;乘以[1]。对其造成伤害的敌人将受到[2]。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48m0001" version="2">蛾群遮月</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48m000a" version="6">用一群飞蛾将自己包围。在飞蛾环绕期间，你在所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中获得+[1]加值。&lt;br&gt;&lt;br&gt;此外，若你处于距离盟友[2]范围内，该盟友也会获得此加值。&lt;br&gt;&lt;br&gt;或者，你可以将飞蛾派往你选择的一名非盟友目标，使其及其周围[2]范围内的所有生物在这些检定中改为承受-[1]减值。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48m00z1" version="1">飞蛾庇护</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48m00za" version="2">受影响的生物在所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中获得+[1]加值。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48m0003" version="1">蛾群遮月：干扰</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48m000c" version="2">驱使你的飞蛾群干扰一名敌人，使其在所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中承受-[1]减值。&lt;br&gt;&lt;br&gt;使用此动作后，你将无法再次使用飞蛾灵体，直至将其召回。战斗结束时，灵体会自动被召回。</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48m00z3" version="1">飞蛾干扰</content>
+<content contentuid="hd96c8a80g18f3g49c6ga651gdf1fa48m00zc" version="2">受影响的生物因受到干扰，在所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和&lt;LSTag Tooltip="SavingThrow"&gt;豁免检定&lt;/LSTag&gt;中承受-[1]减值。此外，其无法使用护甲提供的元素&lt;LSTag Type="Status" Tooltip="DAMAGE_REDUCTION"&gt;伤害减免&lt;/LSTag&gt;。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb0f2gb0e11e900001" version="1">自由之灵</content>
+<content contentuid="hf081aa54g2347g4295g85aeg8048e2e0000a" version="1">当你对受你虫群影响的敌人造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一点你的&lt;LSTag Type="ActionResource" Tooltip="NaturalRecoveryPoint"&gt;自然专注&lt;/LSTag&gt;充能。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb0f2gb0e11e900002" version="1">强化虫群</content>
+<content contentuid="hf081aa54g2347g4295g85aeg8048e2e0000b" version="1">你的虫群现在可以同时影响两个目标。每当一个受你虫群影响的生物死亡时，你就可以再次使用该虫群，即使另一个受虫群影响的生物仍然存活。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb0f2gb0e11e900003" version="1">翻腾浪涌</content>
+<content contentuid="hf081aa54g2347g4295g85aeg8048e2e0000c" version="1">对受你虫群影响的敌人进行的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。此外，对受你虫群保护的盟友进行的攻击检定具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb0f2gb0e11e900004" version="1">卓越虫群</content>
+<content contentuid="hf081aa54g2347g4295g85aeg8048e2e0000d" version="1">你的虫群现在可同时以三个生物为目标。每当一个受你虫群影响的生物死亡时，即使其他受虫群影响的生物仍然存活，你也可以再次使用该虫群。</content>
+<content contentuid="hedbd9f3fgf4d8g4f16gb0f2gb0e11e900005" version="1">虫群风暴</content>
+<content contentuid="hf081aa54g2347g4295g85aeg8048e2e0000e" version="1">你的虫群造成的所有效果强度均提升为原来的两倍。</content>
+<content contentuid="0000000000000000000000000000000000000" version="1">ARROWS</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f00000" version="1">獠牙双子</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f0000z" version="1">第二道暗影在你身侧移动——沉默、耐心且致命。当你出击时，你的同伴亦随之回应，你们一同扑向猎物，如同成对的利齿精准咬合咽喉。</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f00001" version="1">咬合突袭</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f0000a" version="1">当你进行一次&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;时，你可以以一次&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;进行一次基于近战的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。此能力可随时切换启用或关闭。</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f000z1" version="1">咬合突袭</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f000za" version="1">以一次&lt;LSTag Type="ActionResource" Tooltip="BonusActionPoint"&gt;附赠动作&lt;/LSTag&gt;进行一次基于近战的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。此能力可随时切换启用或关闭。</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f00002" version="1">第二利齿</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f0000b" version="1">当你对敌人造成伤害时，你的游侠伙伴可以对该目标以一次&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;进行一次基于近战的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f000z2" version="1">第二利齿</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f000zb" version="1">对一名已被召唤你的游侠造成过伤害的目标进行一次基于近战的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。你必须位于原目标[1]范围内。</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f00003" version="1">标记猎物</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f0000c" version="1">当你进行一次&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;时，你的目标将被施加&lt;LSTag Type="Status" Tooltip="HUNTERS_MARK"&gt;猎人印记&lt;/LSTag&gt;，持续三回合。</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f00004" version="1">利齿交叠</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f0000d" version="1">当你的游侠伙伴对一个目标造成伤害时，你可以以一次&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应动作&lt;/LSTag&gt;对该目标进行一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f000z4" version="1">利齿交叠</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f000zd" version="1">对一名已被你的游侠伙伴造成过伤害的目标进行一次&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;。你必须位于原目标[1]范围内。</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f00005" version="1">锁喉之颚</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f0000e" version="1">当你和你的游侠伙伴同时对同一个生物造成伤害时，该生物将陷入&lt;LSTag Type="Status" Tooltip="CRIPPLED"&gt;跛足&lt;/LSTag&gt;状态，持续一回合。</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f00006" version="1">巅峰协同</content>
+<content contentuid="55a0054c23a247a29697b3a59e5eba7f0000f" version="1">当你或你的游侠伙伴对一个已被对方造成过伤害的生物造成伤害时，额外造成1d12点伤害。</content>
+<content contentuid="h8df46bbbg30b8g491ag835dg00ff2d5f4d64" version="4">边境弹道学</content>
+<content contentuid="hf44d4aedgce78g4700gb024gfcss6d9f7d87" version="4">消耗你的&lt;LSTag Type="ActionResource" Tooltip="NaturalRecoveryPoint"&gt;自然专注&lt;/LSTag&gt;，发射各种独特的箭矢。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700019" version="4">屠戮箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000s" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfAberrationSlaying"&gt;屠戮箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700001" version="4">强酸箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000a" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfAcid"&gt;强酸箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700014" version="4">奥术干扰箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000n" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfAntimagic"&gt;奥术干扰箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700005" version="4">追踪箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000e" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfBeastSlaying"&gt;追踪箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700006" version="4">移群箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000f" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfConstructSlaying"&gt;移群箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700007" version="4">黑暗箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000g" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfDarkness"&gt;黑暗箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700008" version="4">恶咒箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000h" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfElementalSlaying"&gt;恶咒箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700009" version="4">舒缓箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000i" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfFiendSlaying"&gt;舒缓箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700002" version="4">火焰箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000b" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfFire"&gt;火焰箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700021" version="4">锤击箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000u" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfHumanoidSlaying"&gt;锤击箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700003" version="4">寒冰箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000c" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfIce"&gt;寒冰箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700010" version="4">伊尔梅特之箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000j" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfWraithsEmbrace"&gt;伊尔梅特之箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700004" version="4">闪电箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000d" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfLightning"&gt;闪电箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700015" version="4">多靶箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000o" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfRicochet"&gt;多靶箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700011" version="4">混沌箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000k" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfMonstrositySlaying"&gt;混沌箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700022" version="4">穿刺箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000v" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfPiercing"&gt;穿刺箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700012" version="4">轰雷箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000l" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfDetonation"&gt;轰雷箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700016" version="4">慰藉箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000p" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfDispelling"&gt;慰藉箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700017" version="4">置换箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000q" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfTeleportation"&gt;置换箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca700013" version="4">虚弱箭</content>
+<content contentuid="6c50ea6af3944fc4a0bb9b1856990ca70000m" version="4">获得发射&lt;LSTag Type="Spell" Tooltip="Projectile_ArrowOfUndeadSlaying"&gt;虚弱箭&lt;/LSTag&gt;的能力。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d101999" version="4">野兽羁绊</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d183777" version="4">受影响的生物正受益于其召唤者游侠提供的一个或多个被动能力。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e00008" version="4">边境赞誉</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e0000h" version="4">你的技能揭示出广阔的成长空间。&lt;br&gt;这种专精在未被驯服的边境地带蓬勃发展，无人能及。</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e00s2d" version="4">边境弹道学</content>
+<content contentuid="9b7b811b9c3043e189f945540bf5116e6sd6f" version="4">从多种特殊箭矢中进行选择。这些箭矢通过消耗你的&lt;LSTag Type="ActionResource" Tooltip="NaturalRecoveryPoint"&gt;自然专注&lt;/LSTag&gt;来发射。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100001" version="4">破伏者</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000a" version="4">你在先攻检定上获得+2加值。你不再会处于&lt;LSTag Type="Status" Tooltip="SURPRISED"&gt;受惊&lt;/LSTag&gt;状态。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100015" version="4">弹道灌注</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000o" version="4">你可以使用&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;对你的&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;进行升环施法，每消耗一个法术位，使其额外造成[1]。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100z15" version="4">弹道灌注</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d1000zo" version="4">将&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;灌注至你的&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;中，每消耗一个法术位，使其额外造成[1]。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100002" version="4">赏金猎人</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000b" version="4">获得&lt;LSTag Type="Spell" Tooltip="Shout_BountyHunter"&gt;搜寻赏金&lt;/LSTag&gt;。在你的旅途中，你遭遇的某些生物可能会被未知势力标记为悬赏目标。击杀一名悬赏目标将奖励你50金币。击杀一名&lt;LSTag Type="Status" Tooltip="Tooltip_Dangerous_Encounter"&gt;危险&lt;/LSTag&gt;生物将奖励你250金币。击杀一名&lt;LSTag Type="Passive" Tooltip="Fatal_Encounter"&gt;致命&lt;/LSTag&gt;生物将奖励你500金币。&lt;br&gt;&lt;br&gt;你对所有带有悬赏的生物进行的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d1000z2" version="4">已被悬赏</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d1000zb" version="4">受影响的生物已被悬赏。击杀该生物将获得额外金币奖励。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100zz2" version="4">赏金已兑</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100zzb" version="4">受影响的生物已提交赏金并领取了奖励。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10zzz2" version="4">搜寻赏金</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10zzzb" version="4">观察你周围的生物，检查附近是否存在赏金目标。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100014" version="4">野性复苏</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000n" version="4">每回合一次，当你对敌人造成击杀或&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，你将恢复一个游侠等级所能施放的最高环阶的&lt;LSTag Tooltip="SpellSlot"&gt;法术位&lt;/LSTag&gt;。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100009" version="4">羁绊精准</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000i" version="4">进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时获得+4加值。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100010" version="4">血之纽带</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000j" version="4">你所召唤的生物对所有类型的物理伤害获得&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100003" version="4">近战射手</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000c" version="4">当你被一个敌人&lt;LSTag Type="Status" Tooltip="FLANKED"&gt;威胁&lt;/LSTag&gt;时，对该敌人进行远程攻击不会受到&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。只要持续被威胁，你所有的&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;在伤害骰上都具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。如果被两个或更多敌人威胁，你的攻击检定将遵循标准规则。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100004" version="2">逃脱大师</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000d" version="2">你移动时不再会引发&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100008" version="4">爆裂箭镞</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000h" version="4">当你使用远程武器造成伤害时，在[1]范围内额外造成等同于你的&lt;LSTag Tooltip="ProficiencyBonus"&gt;熟练加值&lt;/LSTag&gt;×2的力场伤害。此伤害为固定值，无法被提升。该效果可随时开启或关闭。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100006" version="4">隐秘补给</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000f" version="4">每回合一次，当你对敌人造成击杀或打出&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，恢复一次&lt;LSTag Type="ActionResource" Tooltip="NaturalRecoveryPoint"&gt;自然专注&lt;/LSTag&gt;的充能。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100007" version="4">神射手之锋</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000g" version="4">当你使用武器造成伤害时，有一定几率使目标陷入&lt;LSTag Type="Status" Tooltip="BLEEDING"&gt;流血&lt;/LSTag&gt;状态。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100011" version="2">多重攻击防御</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000k" version="5">当敌人对你发动攻击后，该敌人对你进行的任何额外&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;都将具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;，直到其下一回合开始。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100z11" version="2">多重攻击防御</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d1000zk" version="4">受影响的生物对拥有此被动能力的游侠进行的所有&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;都具有&lt;LSTag Tooltip="Disadvantage"&gt;劣势&lt;/LSTag&gt;。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100012" version="4">天生猎手</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000l" version="4">对另一个生物造成伤害后，你在本回合剩余时间内获得+1加值，作用于所造成的物理伤害。此效果可叠加。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100z12" version="4">天生猎手</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d1000zl" version="4">受影响的生物每拥有一层“天生猎手”效果，其所有造成的伤害便获得+1加值。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100013" version="4">自然机遇</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000m" version="4">获得一次额外的&lt;LSTag Type="ActionResource" Tooltip="ReactionActionPoint"&gt;反应&lt;/LSTag&gt;。此外，你发动的&lt;LSTag Tooltip="OpportunityAttack"&gt;借机攻击&lt;/LSTag&gt;将同时使用两把武器进行攻击。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100005" version="4">守护之约</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000e" version="4">你所召唤的生物获得+4加值到其&lt;LSTag Tooltip="ArmourClass"&gt;护甲等级&lt;/LSTag&gt;。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100016" version="4">狙击手</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000p" version="4">当你使用&lt;LSTag Tooltip="RangedWeaponAttack"&gt;远程武器攻击&lt;/LSTag&gt;对另一个生物造成伤害时，每相距[2]距离，额外造成一次[1]，最多叠加至[3]。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100017" version="4">高超技艺</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000q" version="4">对敌人或物体造成伤害时，你无视穿刺伤害的&lt;LSTag Tooltip="Resistant"&gt;抗性&lt;/LSTag&gt;。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100018" version="4">稳操胜券</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000r" version="4">使用武器进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时，触发&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;所需掷出的数值减少1点。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100019" version="4">双武器战斗</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000s" version="4">你使用副手武器进行的&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;和伤害骰均具有&lt;LSTag Tooltip="Advantage"&gt;优势&lt;/LSTag&gt;。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100020" version="4">肆意协同</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d10000t" version="4">每回合一次，当你造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;时，你所召唤的生物下一次造成的伤害也将视为重击。你的召唤生物必须位于你[1]范围内才能获得此效果。</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d100z20" version="4">肆意协同</content>
+<content contentuid="791a0319eeed4e25949847ad3a0dd1d1000zt" version="4">受影响的生物下一次进行&lt;LSTag Tooltip="AttackRoll"&gt;攻击检定&lt;/LSTag&gt;时将必定造成&lt;LSTag Tooltip="CriticalHit"&gt;重击&lt;/LSTag&gt;。</content>
+
+</contentList>
